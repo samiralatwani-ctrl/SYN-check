@@ -1,0 +1,44 @@
+name: Cosmetics web scanner verification
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-web-verify.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-web-verify
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Python staging and reconciliation regression
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest discover -v
+      - name: Install locked JavaScript dependencies
+        working-directory: syn
+        run: npm ci --no-audit --no-fund
+      - name: Mobile TypeScript check
+        working-directory: syn
+        run: npm run typecheck -w @syn/mobile
+      - name: Existing and new JavaScript regression tests
+        working-directory: syn
+        run: npm test
+      - name: Prepare WASM and export web bundle
+        working-directory: syn
+        run: npm run export:web -w @syn/mobile
+      - name: Verify decoder asset in exported bundle
+        working-directory: syn/apps/mobile
+        run: |
+          node -e "const f=require('node:fs'); const b=f.readFileSync('dist/zxing_reader.wasm'); if(!b.subarray(0,4).equals(Buffer.from([0,97,115,109])))throw Error('Invalid WASM'); console.log('Local WASM bytes:',b.length)"
+      - name: Retain verification bundle without deployment
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cosmetics-web-verification
+          path: syn/apps/mobile/dist/
+          retention-days: 1
+          if-no-files-found: error
