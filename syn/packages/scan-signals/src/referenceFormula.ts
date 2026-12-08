@@ -1,3 +1,4 @@
+import {previewProductAssessment,type ProductScreenInput} from '@syn/inci';
 import type {Reference,LookupResult} from './types';
 /** Enrich an exact, uniquely verified cosmetic GTIN without changing the original lookup on failure. */
 export async function enrichCosmeticReference(lookup:LookupResult,fetchReference:(ref:string)=>Promise<Reference>):Promise<Reference>{
@@ -21,4 +22,10 @@ export function selectReferenceFormula(reference:Reference|null,today:string){
  const items=[...f.ingredients].sort((a,b)=>a.position-b.position);
  if(items.some(x=>!Number.isInteger(x.position)||x.position<0||!x.inci_name.trim())||new Set(items.map(x=>x.position)).size!==items.length)return undefined;
  return {id:f.id,names:items.map(x=>x.inci_name),sourceUrl:f.source_url,sourceDate:f.source_date,validFrom:f.valid_from,packFormulaConfirmed:false as const};
+}
+
+/** Assess only the documented reference formula, not the scanned physical pack. */
+export function assessReferenceFormula(formula:NonNullable<ReturnType<typeof selectReferenceFormula>>,context:Pick<ProductScreenInput,'area'|'use'>){
+ const assessment=previewProductAssessment({identityConfirmed:true,ingredientsConfirmed:true,ingredients:formula.names.map(name=>({name})),...context});
+ return {...assessment,assessmentBasis:'reference_formula_only' as const,packFormulaConfirmed:false as const};
 }
