@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Linking } from 'react-native';
-import { assessConfirmedCosmetic, type CosmeticScreenContext } from '@syn/scan-signals';
+import { assessConfirmedCosmetic, assessReferenceFormula, type selectReferenceFormula, type CosmeticScreenContext } from '@syn/scan-signals';
 import { useI18n } from '../i18n';
 import { Card } from './Screen';
 import { T } from './T';
@@ -13,21 +13,25 @@ const words = {
  tr:{title:'İçerik mevzuat taraması — önizleme',overall:'SYN-Check — ortak sonuç',eu:'Avrupa referansı AB',us:'ABD referansı FDA',compliant:'İncelenen kapsamda uygun',caution:'Uyarı',non_compliant:'Uygun değil',unverified:'Doğrulanamadı',limited:'Mevzuat kapsamı eksiktir. Bu bir uygunluk belgesi veya orijinallik kanıtı değildir.',area:'Uygulama alanı',use:'Kullanım şekli',unknown:'Belirsiz',eye:'Göz, kirpik ve kaş',other:'Diğer alanlar',rinse:'Durulanan',leave:'Durulanmayan',missing:'Ambalajdaki tam içerik listesini onaylayın.',optional:'Olası içerikler (doğrulanmamış):',review:'İnceleme gerekli',danger:'Kullanmayın: doğrulanmış ciddi sağlık uyarısı.'},
 };
 const symbols={compliant:'✓',caution:'!',non_compliant:'✕',unverified:'?'} as const;
-export function CosmeticAssessmentCard({text,identityConfirmed}:{text?:string;identityConfirmed:boolean}){
+export function CosmeticAssessmentCard({text,identityConfirmed,formula}:{text?:string;identityConfirmed:boolean;formula?:ReturnType<typeof selectReferenceFormula>}){
  const {lang}=useI18n(), p=usePalette(), w=words[lang];
  const [area,setArea]=useState<CosmeticScreenContext['area']>('unknown');
  const [use,setUse]=useState<CosmeticScreenContext['use']>('unknown');
  const r=assessConfirmedCosmetic({text,identityConfirmed,context:{area,use}});
+ const reference = !text && identityConfirmed && formula ? assessReferenceFormula(formula,{area,use}) : undefined;
+ const shown = reference ?? r;
+ const basis = {ar:'تقييم التركيبة المرجعية المنشورة فقط؛ لم يتم تأكيد تركيبة العبوة الممسوحة.',en:'Published reference formula only; scanned pack formula is not confirmed.',tr:'Yalnızca yayımlanmış referans formül; taranan ambalajın formülü doğrulanmadı.'}[lang];
  const color=(level:typeof r.level)=>level==='compliant'?p.brand:level==='non_compliant'?p.danger:level==='caution'?p.bannerInk:p.muted;
- const findings=[...r.evidence.eu,...r.evidence.us];
+ const findings=[...shown.evidence.eu,...shown.evidence.us];
  return <Card>
    <T bold>{w.title}</T>
-   <T bold style={{color:color(r.level),fontSize:18}}>{w.overall}: {symbols[r.level]} {w[r.level]}</T>
-   <T bold style={{color:color(r.eu.level)}}>{w.eu}: {symbols[r.eu.level]} {w[r.eu.level]}</T>
-   <T bold style={{color:color(r.us.level)}}>{w.us}: {symbols[r.us.level]} {w[r.us.level]}</T>
+   {reference&&formula&&<><T bold>{basis}</T><T muted>{formula.names.join(', ')}</T><T onPress={()=>{void Linking.openURL(formula.sourceUrl).catch(()=>{});}}>{formula.sourceDate} · {formula.sourceUrl}</T></>}
+   <T bold style={{color:color(shown.level),fontSize:18}}>{w.overall}: {symbols[shown.level]} {w[shown.level]}</T>
+   <T bold style={{color:color(shown.eu.level)}}>{w.eu}: {symbols[shown.eu.level]} {w[shown.eu.level]}</T>
+   <T bold style={{color:color(shown.us.level)}}>{w.us}: {symbols[shown.us.level]} {w[shown.us.level]}</T>
    <T muted>{w.limited}</T>
    {!r.ingredientsConfirmed&&<T>{w.missing}</T>}
-   {r.ingredientsConfirmed&&<>
+   {(r.ingredientsConfirmed||!!reference)&&<>
      <T bold>{w.area}</T>
      <Button title={w.unknown} variant={area==='unknown'?'primary':'ghost'} onPress={()=>setArea('unknown')}/>
      <Button title={w.eye} variant={area==='eye_lash_brow'?'primary':'ghost'} onPress={()=>setArea('eye_lash_brow')}/>
