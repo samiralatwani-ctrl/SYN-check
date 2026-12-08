@@ -38,3 +38,15 @@ describe('product-level mercury integration',()=>{
  it('preserves dual prohibition',()=>expect(previewProductAssessment({...product,ingredients:[{name:'BITHIONOL'}],mercury:{...base,concentration:70}}).level).toBe('non_compliant'));
  it('records regulatory reference',()=>expect(previewProductAssessment({...product,mercury:{...base,concentration:70}}).evidence.us.find(f=>f.id.startsWith('US-mercury-'))?.reference).toBe('21 CFR 700.13(d)(2)'));
 });
+
+describe('SCCS mercury preservative scientific caution',()=>{
+ it.each(['THIOMERSAL','THIMEROSAL','PHENYL MERCURIC ACETATE','PHENYLMERCURIC ACETATE','PHENYL MERCURIC BROMIDE','PHENYL MERCURIC BENZOATE','PHENYL MERCURIC BORATE','PHENYL MERCURIC CHLORIDE'])('recognises %s in confirmed eye formula',name=>{
+ const r=previewProductAssessment({...product,area:'eye_lash_brow',ingredients:[{name}]});
+ const finding=r.evidence.eu.find(f=>f.id.startsWith('EU-scientific-mercury-'));
+ expect(finding?.kind).toBe('caution');expect(finding?.reference).toContain('SCCS/1686/25');expect(r.level).toBe('caution');expect(r.us.level).toBe('unverified');
+ });
+ it('unknown formula yields evidence gap',()=>expect(previewProductAssessment({...product,area:'eye_lash_brow',ingredientsConfirmed:false,ingredients:[{name:'THIMEROSAL'}]}).evidence.eu.find(f=>f.id.startsWith('EU-scientific-mercury-'))?.kind).toBe('gap'));
+ it('does not extrapolate eye opinion to other use areas',()=>expect(previewProductAssessment({...product,ingredients:[{name:'THIMEROSAL'}]}).evidence.eu.some(f=>f.id.startsWith('EU-scientific-mercury-'))).toBe(false));
+ it('does not match unrelated substrings',()=>expect(previewProductAssessment({...product,area:'eye_lash_brow',ingredients:[{name:'THIMEROSAL DERIVATIVE'}]}).evidence.eu.some(f=>f.id.startsWith('EU-scientific-mercury-'))).toBe(false));
+ it('scientific caution and US violation alone never produce dual legal rejection',()=>expect(previewProductAssessment({...product,area:'eye_lash_brow',ingredients:[{name:'THIMEROSAL'}],mercury:{...base,concentration:70}}).level).toBe('caution'));
+});
