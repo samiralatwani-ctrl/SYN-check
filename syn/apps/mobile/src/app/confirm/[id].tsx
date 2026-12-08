@@ -27,12 +27,12 @@ export default function ConfirmLabel() {
   };
   const keys: ConfirmableField[] = ['product_name', 'batch', 'manufacture_date', 'expiry_date'];
   const [values, setValues] = useState<Record<ConfirmableField, string>>(
-    () => Object.fromEntries(keys.map((k) => [k, initial(k)])) as Record<ConfirmableField, string>);
+    () => Object.fromEntries(keys.map((k) => [k, s?.labelConfirmed ? (s.confirmed[k]?.value ?? '') : initial(k)])) as Record<ConfirmableField, string>);
   const [busy, setBusy] = useState(false);
   const lock = useRef(false);
   const [submitError, setSubmitError] = useState(false);
-  const [ingredientText, setIngredientText] = useState(() => s?.label?.extraction.ingredients.raw_text ?? '');
-  const [ingredientsReviewed, setIngredientsReviewed] = useState(false);
+  const [ingredientText, setIngredientText] = useState(() => s?.confirmedIngredientText ?? s?.label?.extraction.ingredients.raw_text ?? '');
+  const [ingredientsReviewed, setIngredientsReviewed] = useState(() => !!s?.labelConfirmed && !!s.confirmedIngredientText?.trim());
   const copy = {
     ar: { title: 'مراجعة قائمة المكونات', body: 'قارن القائمة كاملة مع العبوة وصححها. إذا كانت ناقصة، لا تؤكدها.', confirm: 'أؤكد مطابقة القائمة الكاملة للعبوة', undo: 'إلغاء تأكيد القائمة', placeholder: 'المكونات كما تظهر على العبوة' },
     en: { title: 'Review ingredients', body: 'Compare the complete list with the pack and correct it. Do not confirm an incomplete list.', confirm: 'Confirm the complete list matches the pack', undo: 'Undo ingredient confirmation', placeholder: 'Ingredients as printed on the pack' },
