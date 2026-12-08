@@ -6,6 +6,7 @@ import { repo } from '../data/repo';
 import type { SearchHit } from '@syn/scan-signals';
 import { useI18n } from '../i18n';
 import { startBarcode, toSymbology } from '../scan/session';
+import WebScanner from '../ui/WebScanner';
 import { LabelCapture } from '../ui/LabelCapture';
 import { Button } from '../ui/Button';
 import { Card, Screen } from '../ui/Screen';
@@ -15,7 +16,7 @@ import { usePalette } from '../ui/theme';
 const BARCODE_TYPES = ['ean13', 'ean8', 'upc_a', 'upc_e', 'qr', 'datamatrix'] as const;
 
 export default function ScanScreen() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const p = usePalette();
   const [permission, requestPermission] = useCameraPermissions();
   const [manual, setManual] = useState('');
@@ -85,7 +86,7 @@ export default function ScanScreen() {
             <Button title={t.scan.grant} onPress={requestPermission} />
           </View>
         ) : (
-          <T muted>{t.scan.noCamera}</T>
+          <>{!busy && <WebScanner onScan={check} labels={{start:lang==='ar'?'مسح الباركود مباشرة':lang==='tr'?'Barkodu tara':'Scan barcode',stop:lang==='ar'?'إيقاف الكاميرا':lang==='tr'?'Kamerayı durdur':'Stop camera',aim:t.scan.aim,unavailable:t.scan.noCamera,error:t.scan.error}} />}<T muted>{t.scan.noCamera}</T></>
         )}
         <T bold style={{ marginTop: 6 }}>{t.scan.manual}</T>
         <View style={{ flexDirection: 'row', gap: 8 }}>
