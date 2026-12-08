@@ -1,0 +1,37 @@
+name: EU cosmetics annex inventory
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-annexes.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-annex-inventory
+  cancel-in-progress: true
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test offline importers
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest discover -v
+      - name: Retrieve dated EU consolidated regulation
+        run: |
+          mkdir -p "$RUNNER_TEMP/annexes"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 15 --max-time 120 --max-filesize 50000000 --output "$RUNNER_TEMP/annexes/source.html" 'https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng'
+          wc -c "$RUNNER_TEMP/annexes/source.html"
+      - name: Inventory annex tables for expert review only
+        run: |
+          python3 syn/tools/cosmetics_5k/inventory_eu_annexes.py "$RUNNER_TEMP/annexes/source.html" "$RUNNER_TEMP/annexes/extracted"
+          cat "$RUNNER_TEMP/annexes/extracted/report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain raw annex tables and source provenance
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: eu-annex-inventory-review
+          path: ${{ runner.temp }}/annexes/extracted/
+          retention-days: 7
+          if-no-files-found: error
