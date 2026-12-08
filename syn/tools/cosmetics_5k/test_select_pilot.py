@@ -14,6 +14,18 @@ class TestPilot(unittest.TestCase):
         self.assertEqual(classify(p('Face cream')),'skin')
         self.assertEqual(classify(p('Shampoo')),'other')
         self.assertEqual(classify(p('Unknown item')),'unclassified')
+    def test_observed_misclassifications(self):
+        for name,category in [('Hair Serum','en:hair-care'),('Lip Balm','en:face,en:lip-balms'),('ALOE','fr:creme-hydratante-pour-mains'),('Shape Tape Ultra Creamy','en:face,en:concealer'),('Crème de Soin Corps','en:body,en:face')]:
+            self.assertEqual(classify(p(name,categories_raw=category)),'other')
+        self.assertEqual(classify(p('Serum')),'unclassified')
+        self.assertEqual(classify(p('Shampoo gegen Läuse')),'excluded')
+        self.assertEqual(classify(p('Eye cream',categories_raw='en:face')),'eye_lash_brow')
+    def test_market_priority(self):
+        from select_pilot import iraq_tag
+        rows=[p('Face cream',1,market_tags='en:france'),p('Face cream',2,market_tags='en:france,en:iraq')]
+        result,report=select(rows)
+        self.assertTrue(iraq_tag(result[0]))
+        self.assertEqual(report['iraq_market_tag_present'],1)
     def test_quota(self):
         rows=[p('Mascara',i) for i in range(1,201)]
         result,report=select(rows)
