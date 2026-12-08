@@ -36,6 +36,11 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
  // Total Hg is a product-level measurement; evaluate once, not per ingredient.
  const mercury=p.mercury?screenMercuryUS({...p.mercury,confirmed:confirmed&&p.mercury.confirmed===true}):undefined;
  if(mercury&&mercury.status!=='within_single_rule')us.push({id:'US-mercury-'+mercury.reason,kind:mercury.status,confirmed:mercury.status==='violation',jurisdiction:'US',sourceUrl:mercury.sourceUrl,reference:mercury.reference,effective:true});
+ // SCCS scientific advice is a caution, not a legal prohibition.
+ const mercuryPreservativeNames=new Set(['THIOMERSAL','THIMEROSAL','PHENYL MERCURIC ACETATE','PHENYLMERCURIC ACETATE','PHENYL MERCURIC BROMIDE','PHENYL MERCURIC BENZOATE','PHENYL MERCURIC BORATE','PHENYL MERCURIC CHLORIDE']);
+ if(p.area==='eye_lash_brow')for(const [i,item] of p.ingredients.entries()){
+  if(mercuryPreservativeNames.has(item.name.normalize('NFKC').trim().toUpperCase().replace(/\s+/g,' ')))eu.push({id:'EU-scientific-mercury-'+i,kind:confirmed?'caution':'gap',confirmed,jurisdiction:'EU',sourceUrl:'https://health.ec.europa.eu/publications/sccs-scientific-advice-safety-thiomersal-cas-no-54-64-8-ec-no-200-210-4-and-phenylmercuric-salts_en',reference:'SCCS/1686/25 — scientific advice, not legal prohibition; verify concentration and use',effective:true});
+ }
  const scientific=screenEyeIngredients(p.ingredients.map(x=>x.name),p.area,confirmed);
  for(const [i,f] of scientific.findings.entries()){
   eu.push({id:'EU-scientific-'+i,kind:confirmed&&p.area==='eye_lash_brow'?'caution':'gap',confirmed,jurisdiction:'EU',sourceUrl:f.source.url,reference:f.source.id,effective:true});
