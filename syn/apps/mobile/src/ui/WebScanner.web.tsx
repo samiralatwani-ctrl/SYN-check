@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { useIsFocused } from '@react-navigation/native';
+import { useFocusEffect } from 'expo-router';
+import { useCallback } from 'react';
 import { browserFormats, browserScan, releaseTracks } from '../scan/browserBarcode';
 type Hit={format:string;rawValue:string};
 type Detector={detect(video:HTMLVideoElement):Promise<Hit[]>};
@@ -7,7 +8,7 @@ type Factory={new(options:{formats:string[]}):Detector;getSupportedFormats():Pro
 export type WebScannerProps={onScan:(type:string,data:string)=>void;labels:{start:string;stop:string;aim:string;unavailable:string;error:string}};
 /** Prefer native decoding only when all required formats are supported; otherwise use local WASM. */
 export default function WebScanner({onScan,labels}:WebScannerProps){
-  const focused=useIsFocused();
+  const focused=useRef(false);
   const video=useRef<HTMLVideoElement>(null);
   const stream=useRef<MediaStream|null>(null);
   const generation=useRef(0);
@@ -28,12 +29,12 @@ export default function WebScanner({onScan,labels}:WebScannerProps){
     window.addEventListener('pagehide',pause);
     return ()=>{document.removeEventListener('visibilitychange',visibility);window.removeEventListener('pagehide',pause);stop();};
   },[]);
-  useEffect(()=>{if(!focused){stop();setState('idle');}},[focused]);
+  useFocusEffect(useCallback(()=>{focused.current=true;return ()=>{focused.current=false;stop();setState('idle');};},[]));
   const start=async()=>{
     stop();const id=generation.current;setState('opening');
     const current=()=>id===generation.current;
     try{
-      if(!navigator.mediaDevices?.getUserMedia||!window.isSecureContext||!focused){setState('unsupported');return;}
+      if(!navigator.mediaDevices?.getUserMedia||!window.isSecureContext||!focused.current){setState('unsupported');return;}
       const Native=(globalThis as unknown as {BarcodeDetector?:Factory}).BarcodeDetector;
       let detector:Detector|null=null;
       if(Native){
