@@ -1,3 +1,4 @@
+import {screenMercuryUS,type MercuryEvidence} from './mercuryUS';
 import {screenConditionalUS,type ConditionalContext} from './conditionalUS';
 import {screenDeclaredProhibitions} from './declaredProhibitions';
 import {regulatoryScreen,type Context} from './regulatoryScreen';
@@ -8,7 +9,7 @@ import type {Evidence,Finding} from './scaf4';
 export type ProductScreenInput={
  identityConfirmed:boolean; ingredientsConfirmed:boolean;
  ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean; presence?:ConditionalContext['presence']}[];
- use:Context['use']; area:UseArea; aerosol?:boolean;
+ use:Context['use']; area:UseArea; aerosol?:boolean; mercury?:MercuryEvidence;
 };
 export function previewProductAssessment(p:ProductScreenInput,alerts:readonly SeriousAlert[]=[]){
  const eu:Finding[]=[],us:Finding[]=[];
@@ -32,10 +33,13 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    }
   }
  }
+ // Total Hg is a product-level measurement; evaluate once, not per ingredient.
+ const mercury=p.mercury?screenMercuryUS({...p.mercury,confirmed:confirmed&&p.mercury.confirmed===true}):undefined;
+ if(mercury&&mercury.status!=='within_single_rule')us.push({id:'US-mercury-'+mercury.reason,kind:mercury.status,confirmed:mercury.status==='violation',jurisdiction:'US',sourceUrl:mercury.sourceUrl,reference:mercury.reference,effective:true});
  const scientific=screenEyeIngredients(p.ingredients.map(x=>x.name),p.area,confirmed);
  for(const [i,f] of scientific.findings.entries()){
   eu.push({id:'EU-scientific-'+i,kind:confirmed&&p.area==='eye_lash_brow'?'caution':'gap',confirmed,jurisdiction:'EU',sourceUrl:f.source.url,reference:f.source.id,effective:true});
  }
  const evidence=(jurisdiction:'EU'|'US',findings:Finding[]):Evidence=>({jurisdiction,identityConfirmed:p.identityConfirmed===true,ingredientsConfirmed:p.ingredientsConfirmed===true,applicableChecksComplete:false,findings});
- return {...assessDualReference(evidence('EU',eu),evidence('US',us),alerts),evidence:{eu,us},scientific,coverage:'limited_preview' as const};
+ return {...assessDualReference(evidence('EU',eu),evidence('US',us),alerts),evidence:{eu,us},scientific,mercury,coverage:'limited_preview' as const};
 }
