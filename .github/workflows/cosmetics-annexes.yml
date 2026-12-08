@@ -22,8 +22,10 @@ jobs:
       - name: Retrieve dated EU consolidated regulation
         run: |
           mkdir -p "$RUNNER_TEMP/annexes"
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 15 --max-time 120 --max-filesize 50000000 --output "$RUNNER_TEMP/annexes/source.html" 'https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng'
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 15 --max-time 120 --max-filesize 50000000 --output "$RUNNER_TEMP/annexes/source.html" 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02009R1223-20260518'
           wc -c "$RUNNER_TEMP/annexes/source.html"
+          test -s "$RUNNER_TEMP/annexes/source.html" || { echo "Official source returned an empty body"; exit 1; }
+          grep -q "02009R1223" "$RUNNER_TEMP/annexes/source.html" || { echo "Expected dated CELEX document marker absent"; exit 1; }
       - name: Inventory annex tables for expert review only
         run: |
           python3 syn/tools/cosmetics_5k/inventory_eu_annexes.py "$RUNNER_TEMP/annexes/source.html" "$RUNNER_TEMP/annexes/extracted"
