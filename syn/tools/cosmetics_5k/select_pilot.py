@@ -9,19 +9,24 @@ EXCLUDE=r'\b(injection|injectable|filler|botulinum|medicine|drug|medicament|eye 
 EYE=r'\b(eye|eyes|eyelash|eyelashes|lash|lashes|eyebrow|eyebrows|brow|mascara|eyeliner|eyeshadow|kohl|yeux|oeil|cils|sourcils|fard a paupieres)\b'
 SKIN=r'\b(face|facial|skin care|skincare|moisturizer|moisturiser|serum|face cream|visage|creme hydratante|soins du visage|nettoyant visage)\b'
 OTHER=r'\b(shampoo|shampoing|conditioner|hair|cheveux|lipstick|lip gloss|lip balm|rouge a levres|baume a levres|body lotion|body cream|hand cream|corps|mains|perfume|parfum|deodorant|sunscreen|sun protection|solaire|nail polish|vernis|foundation|fond de teint|makeup|maquillage)\b'
+OTHER_SPECIFIC=r'\b(hair|cheveux|shampoo|shampoing|conditioner|lip|lips|levres|lipstick|body|corps|hand|hands|mains|nail|nails|ongles|concealer|foundation|fond de teint|deodorant|perfume|parfum)\b'
+MEDICAL_EXTRA=r'\b(lice|head lice|poux|lause|laeuse|antifungal|antibiotic|ophthalmic|ophthalmologique|medicated|therapeutic)\b'
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFKD',str(s or '').casefold()) if not unicodedata.combining(c)).replace('-',' ').replace('_',' ')
 def classify(p):
     raw=p.get('raw') or {}
     s=norm(' '.join(str(x or '') for x in (p.get('categories_raw'),raw.get('categories_fr'),raw.get('main_category'),p.get('name_as_listed'))))
-    if re.search(EXCLUDE,s): return 'excluded'
+    if re.search(EXCLUDE,s) or re.search(MEDICAL_EXTRA,s): return 'excluded'
     if re.search(EYE,s): return 'eye_lash_brow'
-    if re.search(SKIN,s): return 'skin'
+    if re.search(OTHER_SPECIFIC,s): return 'other'
+    if re.search(SKIN,s) and re.search(r'\b(face|facial|skin|skincare|visage|peau)\b',s): return 'skin'
     if re.search(OTHER,s): return 'other'
     return 'unclassified'
 def https(s): return isinstance(s,str) and s.startswith('https://')
+def iraq_tag(p):
+    return 'en:iraq' in {x.strip().lower() for x in str(p.get('market_tags') or '').split(',')}
 def quality(p):
-    return (bool(p.get('ingredients_raw','').strip()),https(p.get('image_reference')),https(p.get('ingredients_image_reference')),p.get('brand_field') in ('brands','brands_fr'))
+    return (bool(p.get('ingredients_raw','').strip()) and https(p.get('image_reference')) and https(p.get('ingredients_image_reference')),iraq_tag(p),bool(p.get('ingredients_raw','').strip()),https(p.get('image_reference')),https(p.get('ingredients_image_reference')),p.get('brand_field') in ('brands','brands_fr'))
 def select(rows):
     groups={k:[] for k in QUOTAS}; counts=Counter(); seen=set()
     for p in rows:
@@ -39,7 +44,7 @@ def select(rows):
         for p in chosen:
             # Project only source-linked fields; no raw contributor metadata.
             result.append({**{f:p.get(f) for f in ('gtin14','original_code','name_as_listed','brand_as_listed','brand_field','categories_raw','ingredients_raw','image_reference','ingredients_image_reference','market_tags','source_url','source','license')},'pilot_group':k,'verification_status':'candidate_unverified','scope_status':'pending_manual_review'})
-    report={'selected':len(result),'groups':by_group,'classification_counts':dict(counts),'ingredients_present':sum(bool(p.get('ingredients_raw')) for p in result),'image_links_present':sum(https(p.get('image_reference')) for p in result),'ingredient_image_links_present':sum(https(p.get('ingredients_image_reference')) for p in result),'verified_products':0,'production_writes':0}
+    report={'selected':len(result),'groups':by_group,'classification_counts':dict(counts),'ingredients_present':sum(bool(p.get('ingredients_raw')) for p in result),'image_links_present':sum(https(p.get('image_reference')) for p in result),'ingredient_image_links_present':sum(https(p.get('ingredients_image_reference')) for p in result),'iraq_market_tag_present':sum(iraq_tag(p) for p in result),'verified_products':0,'production_writes':0}
     return result,report
 def main():
     p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('output',type=Path);a=p.parse_args()
