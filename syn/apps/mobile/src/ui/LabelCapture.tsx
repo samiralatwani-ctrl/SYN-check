@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { repo } from '../data/repo';
 import { useI18n } from '../i18n';
@@ -14,19 +14,23 @@ export function LabelCapture({ sessionId }: { sessionId?: string }) {
   const { t } = useI18n();
   const p = usePalette();
   const [busy, setBusy] = useState(false);
+  const lock = useRef(false);
   const [error, setError] = useState<string | null>(null);
 
   const run = async (get: () => Promise<Photo | null>) => {
+    if (lock.current) return;
+    lock.current = true;
     setError(null);
-    const photo = await get();
-    if (!photo) return;
     setBusy(true);
     try {
+      const photo = await get();
+      if (!photo) return;
       const s = await addLabel(sessionId ?? null, photo);
       router.push({ pathname: '/confirm/[id]', params: { id: s.id } });
     } catch {
       setError(t.label.error);
     } finally {
+      lock.current = false;
       setBusy(false);
     }
   };
@@ -34,14 +38,14 @@ export function LabelCapture({ sessionId }: { sessionId?: string }) {
   return (
     <View style={{ gap: 8 }}>
       <T muted style={{ fontSize: 13 }}>{t.label.hint}</T>
-      {busy ? <T bold>{t.label.reading}</T> : (
+      {busy ? <Button title={t.label.reading} busy /> : (
         <>
           {Platform.OS !== 'web' && <Button title={t.label.take} onPress={() => run(takeLabelPhoto)} />}
           <Button title={t.label.pick} variant="ghost" onPress={() => run(pickLabelPhoto)} />
           {repo.demo && <Button title={t.label.demo} variant="ghost" onPress={() => run(async () => ({ base64: 'VEVTVF8=', mediaType: 'image/jpeg', uri: '' }))} />}
         </>
       )}
-      {error && <T style={{ color: p.danger }}>{error}</T>}
+      {error && <View accessibilityRole="alert"><T style={{ color: p.danger }}>{error}</T></View>}
     </View>
   );
 }
