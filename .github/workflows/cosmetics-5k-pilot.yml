@@ -22,7 +22,7 @@ jobs:
       - name: Download official OBF export
         run: |
           mkdir -p "$RUNNER_TEMP/cosmetics"
-          python3 syn/tools/cosmetics_5k/download_obf.py https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv "$RUNNER_TEMP/cosmetics/obf.tsv" --max-mib 128
+          python3 syn/tools/cosmetics_5k/download_obf.py https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv "$RUNNER_TEMP/cosmetics/obf.tsv" --max-mib 512
       - name: Stage candidates only
         run: |
           python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged"
