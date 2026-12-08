@@ -22,9 +22,12 @@ jobs:
       - name: Download dated eCFR parts
         run: |
           mkdir -p "$RUNNER_TEMP/ecfr/source"
+          curl --compressed --header 'Accept: application/json' --fail --silent --show-error --proto '=https' --connect-timeout 10 --max-time 35 --max-filesize 1000000 --output "$RUNNER_TEMP/ecfr/source/titles.json" 'https://www.ecfr.gov/api/versioner/v1/titles.json'
+          snapshot=$(PYTHONPATH=syn/tools/cosmetics_5k python3 -c 'import json,sys; from inventory_us_ecfr import select_date; print(select_date(json.load(open(sys.argv[1]))))' "$RUNNER_TEMP/ecfr/source/titles.json")
+          echo "Title 21 source snapshot: $snapshot"
           for part in 70 73 74 82 250 700 701 740; do
             echo "Downloading part $part"
-            curl --compressed --header 'Accept: application/xml' --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 10 --max-time 35 --max-filesize 10000000 --output "$RUNNER_TEMP/ecfr/source/$part.xml" "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-21.xml?part=$part"
+            curl --compressed --header 'Accept: application/xml' --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 10 --max-time 35 --max-filesize 10000000 --output "$RUNNER_TEMP/ecfr/source/$part.xml" "https://www.ecfr.gov/api/versioner/v1/full/$snapshot/title-21.xml?part=$part"
             test -s "$RUNNER_TEMP/ecfr/source/$part.xml"
             wc -c "$RUNNER_TEMP/ecfr/source/$part.xml"
           done
