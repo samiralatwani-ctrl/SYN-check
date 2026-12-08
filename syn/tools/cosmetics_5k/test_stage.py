@@ -1,11 +1,19 @@
 import unittest
-from stage import gtin, candidate, stage
+from stage import gtin, candidate, stage, detect_delimiter
+from io import StringIO
 
 def valid(body):
     return body+str((-sum(int(c)*(3 if i%2==0 else 1) for i,c in enumerate(reversed(body))))%10)
 
 def row(code,**kw): return {'code':code,'product_name':'Synthetic test only','brands':'Test brand',**kw}
 class TestStage(unittest.TestCase):
+    def test_delimiter(self):
+        for delim in ('\t', ',', ';'):
+            stream=StringIO(delim.join(['code','product_name','brands'])+'\n')
+            self.assertEqual(detect_delimiter(stream),delim)
+            self.assertEqual(stream.tell(),0)
+        with self.assertRaises(ValueError):
+            detect_delimiter(StringIO('not,a,product\n'))
     def test_valid(self):
         for n in (7,11,12,13):
             for i in range(25):
