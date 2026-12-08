@@ -1,0 +1,37 @@
+import {regulatoryScreen,type Context} from './regulatoryScreen';
+import {screenEyeIngredients,type UseArea} from './scientificScreen';
+import {assessDualReference,type SeriousAlert} from './dualReference';
+import type {Evidence,Finding} from './scaf4';
+/** Preview adapter. The limited rule inventory cannot establish complete product compliance. */
+export type ProductScreenInput={
+ identityConfirmed:boolean; ingredientsConfirmed:boolean;
+ ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean}[];
+ use:Context['use']; area:UseArea;
+};
+export function previewProductAssessment(p:ProductScreenInput,alerts:readonly SeriousAlert[]=[]){
+ const eu:Finding[]=[],us:Finding[]=[];
+ const confirmed=p.identityConfirmed===true&&p.ingredientsConfirmed===true;
+ for(const [i,item] of p.ingredients.entries()){
+  for(const jurisdiction of ['EU','US'] as const){
+   const name=item.name.normalize('NFKC').trim().toUpperCase();
+   const r=regulatoryScreen(name,{jurisdiction,use:p.use,eyeArea:p.area==='eye_lash_brow',confirmed,preservative:item.preservative,concentrationPct:item.concentrationPct});
+   const out=jurisdiction==='EU'?eu:us;
+   // Existing screening returns leads, not adjudicated legal violations.
+   if(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction'){
+    out.push({id:jurisdiction+'-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:true});
+   }else if(r.result!=='within_single_limit'&&r.result!=='not_assessed'){
+    out.push({id:jurisdiction+'-gap-'+i,kind:'gap',confirmed:false,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:false});
+   }
+   // Preserve legacy typo as a review lead, never infer a legal violation from it.
+   if(jurisdiction==='US'&&p.area==='eye_lash_brow'&&name==='D&C BLUE NO. 4'){
+    out.push({id:'US-color-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:'https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics',reference:'FDA color additive table; verify exact identity and intended use',effective:true});
+   }
+  }
+ }
+ const scientific=screenEyeIngredients(p.ingredients.map(x=>x.name),p.area,confirmed);
+ for(const [i,f] of scientific.findings.entries()){
+  eu.push({id:'EU-scientific-'+i,kind:confirmed&&p.area==='eye_lash_brow'?'caution':'gap',confirmed,jurisdiction:'EU',sourceUrl:f.source.url,reference:f.source.id,effective:true});
+ }
+ const evidence=(jurisdiction:'EU'|'US',findings:Finding[]):Evidence=>({jurisdiction,identityConfirmed:p.identityConfirmed===true,ingredientsConfirmed:p.ingredientsConfirmed===true,applicableChecksComplete:false,findings});
+ return {...assessDualReference(evidence('EU',eu),evidence('US',us),alerts),evidence:{eu,us},scientific,coverage:'limited_preview' as const};
+}
