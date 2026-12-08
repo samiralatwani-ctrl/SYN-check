@@ -42,7 +42,7 @@ jobs:
         run: |
           python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
           cat "$RUNNER_TEMP/cosmetics/staged/report.json" >> "$GITHUB_STEP_SUMMARY"
-      - name: Select review-only pilot cohort
+      - name: Select corrected review-only pilot cohort
         run: |
           python3 syn/tools/cosmetics_5k/select_pilot.py "$RUNNER_TEMP/cosmetics/staged/candidates.jsonl" "$RUNNER_TEMP/cosmetics/pilot"
           cat "$RUNNER_TEMP/cosmetics/pilot/pilot-report.json" >> "$GITHUB_STEP_SUMMARY"
