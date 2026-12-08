@@ -1,3 +1,4 @@
+import {screenConditionalUS,type ConditionalContext} from './conditionalUS';
 import {screenDeclaredProhibitions} from './declaredProhibitions';
 import {regulatoryScreen,type Context} from './regulatoryScreen';
 import {screenEyeIngredients,type UseArea} from './scientificScreen';
@@ -6,8 +7,8 @@ import type {Evidence,Finding} from './scaf4';
 /** Preview adapter. The limited rule inventory cannot establish complete product compliance. */
 export type ProductScreenInput={
  identityConfirmed:boolean; ingredientsConfirmed:boolean;
- ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean}[];
- use:Context['use']; area:UseArea;
+ ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean; presence?:ConditionalContext['presence']}[];
+ use:Context['use']; area:UseArea; aerosol?:boolean;
 };
 export function previewProductAssessment(p:ProductScreenInput,alerts:readonly SeriousAlert[]=[]){
  const eu:Finding[]=[],us:Finding[]=[];
@@ -18,6 +19,7 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    const r=regulatoryScreen(name,{jurisdiction,use:p.use,eyeArea:p.area==='eye_lash_brow',confirmed,preservative:item.preservative,concentrationPct:item.concentrationPct});
    const out=jurisdiction==='EU'?eu:us;
    out.push(...screenDeclaredProhibitions(name,confirmed,jurisdiction).map(f=>({...f,id:f.id+'-'+i})));
+   if(jurisdiction==='US')out.push(...screenConditionalUS(name,{confirmed,aerosol:p.aerosol,presence:item.presence??'unknown'}).map(f=>({...f,id:f.id+'-'+i})));
    // Existing screening returns leads, not adjudicated legal violations.
    if(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction'){
     out.push({id:jurisdiction+'-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:true});
