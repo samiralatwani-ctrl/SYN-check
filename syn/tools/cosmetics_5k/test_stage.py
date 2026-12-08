@@ -14,6 +14,19 @@ class TestStage(unittest.TestCase):
             self.assertEqual(stream.tell(),0)
         with self.assertRaises(ValueError):
             detect_delimiter(StringIO('not,a,product\n'))
+    def test_observed_export_schema(self):
+        for field in ('brands_fr','brands_tags'):
+            self.assertEqual(detect_delimiter(StringIO('code\tproduct_name\t'+field+'\n')),'\t')
+            p,err=candidate({'code':valid('1234567'),'product_name':'Synthetic',field:'Test brand'})
+            self.assertIsNone(err)
+            self.assertEqual(p['brand_field'],field)
+            self.assertEqual(p['brand_as_listed'],'Test brand')
+        with self.assertRaises(ValueError):
+            detect_delimiter(StringIO('code\tproduct_name\tbrand_owner\n'))
+    def test_blank_alias(self):
+        p,err=candidate({'code':valid('1234567'),'product_name':'Synthetic','brands':' ','brands_fr':'Test brand'})
+        self.assertIsNone(err)
+        self.assertEqual(p['brand_field'],'brands_fr')
     def test_valid(self):
         for n in (7,11,12,13):
             for i in range(25):
