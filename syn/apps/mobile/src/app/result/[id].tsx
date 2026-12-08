@@ -10,6 +10,7 @@ import { ReasonRow } from '../../ui/ReasonRow';
 import { Card, Screen } from '../../ui/Screen';
 import { T } from '../../ui/T';
 import { VerdictBadge } from '../../ui/VerdictCard';
+import { selectReferenceFormula } from '@syn/scan-signals';
 import { CosmeticAssessmentCard } from '../../ui/CosmeticAssessmentCard';
 import { usePalette } from '../../ui/theme';
 
@@ -58,6 +59,7 @@ export default function Result() {
 
       {variant?.regulatory_class === 'cosmetic' && (
         <CosmeticAssessmentCard key={rec.id + ':' + (rec.confirmedIngredientText ?? '')}
+          formula={selectReferenceFormula(rec.reference,new Date().toISOString().slice(0,10))}
           text={rec.labelConfirmed ? rec.confirmedIngredientText : undefined}
           identityConfirmed={!rec.demo && rec.reference?.variants.length === 1 && variant.verification_status === 'verified'
             && v.verdict !== 'mismatch' && v.verdict !== 'suspect'
