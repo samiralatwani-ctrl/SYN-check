@@ -14,7 +14,7 @@ const DATE_RE = /^\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$/;
 
 export default function ConfirmLabel() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const p = usePalette();
   const s = getSession(id);
   const f = s?.label?.extraction.fields;
@@ -29,6 +29,13 @@ export default function ConfirmLabel() {
   const [values, setValues] = useState<Record<ConfirmableField, string>>(
     () => Object.fromEntries(keys.map((k) => [k, initial(k)])) as Record<ConfirmableField, string>);
   const [busy, setBusy] = useState(false);
+  const [ingredientText, setIngredientText] = useState(() => s?.label?.extraction.ingredients.raw_text ?? '');
+  const [ingredientsReviewed, setIngredientsReviewed] = useState(false);
+  const copy = {
+    ar: { title: 'مراجعة قائمة المكونات', body: 'قارن القائمة كاملة مع العبوة وصححها. إذا كانت ناقصة، لا تؤكدها.', confirm: 'أؤكد مطابقة القائمة الكاملة للعبوة', undo: 'إلغاء تأكيد القائمة', placeholder: 'المكونات كما تظهر على العبوة' },
+    en: { title: 'Review ingredients', body: 'Compare the complete list with the pack and correct it. Do not confirm an incomplete list.', confirm: 'Confirm the complete list matches the pack', undo: 'Undo ingredient confirmation', placeholder: 'Ingredients as printed on the pack' },
+    tr: { title: 'İçindekileri kontrol edin', body: 'Tam listeyi ambalajla karşılaştırıp düzeltin. Eksik listeyi onaylamayın.', confirm: 'Tam listenin ambalajla eşleştiğini onayla', undo: 'İçindekiler onayını kaldır', placeholder: 'Ambalajdaki içindekiler' },
+  }[lang];
   if (!s || !f) return <Screen><T>—</T></Screen>;
 
   const meta: Record<ConfirmableField, { label: string; conf: number; ambiguous?: { index: number; candidates: string[] }[] }> = {
@@ -43,7 +50,7 @@ export default function ConfirmLabel() {
   const submit = async () => {
     setBusy(true);
     const confirmed = Object.fromEntries(keys.filter((k) => values[k].trim()).map((k) => [k, { value: values[k].trim() }]));
-    await confirmLabel(s.id, confirmed);
+    await confirmLabel(s.id, confirmed, ingredientsReviewed && ingredientText.trim() ? ingredientText.trim() : undefined);
     router.replace({ pathname: '/result/[id]', params: { id: s.id } });
   };
 
@@ -80,6 +87,17 @@ export default function ConfirmLabel() {
             </View>
           );
         })}
+      </Card>
+      <Card>
+        <T bold>{copy.title}</T>
+        <T muted style={{ fontSize: 13 }}>{copy.body}</T>
+        <TextInput multiline value={ingredientText}
+          onChangeText={(value) => { setIngredientText(value); setIngredientsReviewed(false); }}
+          placeholder={copy.placeholder} accessibilityLabel={copy.title} placeholderTextColor={p.muted}
+          style={{ minHeight: 120, backgroundColor: p.bg, color: p.ink, borderColor: p.line, borderWidth: 1, borderRadius: 10, padding: 12, textAlignVertical: 'top' }} />
+        <Button title={ingredientsReviewed ? copy.undo : copy.confirm} variant="ghost"
+          disabled={busy || !ingredientText.trim()} onPress={() => setIngredientsReviewed((v) => !v)} />
+        <T muted>{ingredientsReviewed ? '✓' : '—'} {copy.confirm}</T>
       </Card>
       <Button title={t.label.confirm} disabled={busy || !datesValid} onPress={submit} />
       <Button title={t.label.retake} variant="ghost" onPress={() => router.back()} />
