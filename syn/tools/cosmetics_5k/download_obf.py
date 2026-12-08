@@ -8,7 +8,7 @@ def main():
     p.add_argument("output",type=Path)
     p.add_argument("--max-mib",type=int,default=1024)
     a=p.parse_args()
-    allowed={"world.openbeautyfacts.org","static.openbeautyfacts.org","static.openfoodfacts.org"}
+    allowed={"world.openbeautyfacts.org","fr.openbeautyfacts.org","static.openbeautyfacts.org","static.openfoodfacts.org"}
     def check(url):
         u=urllib.parse.urlsplit(url)
         if u.scheme!="https" or u.hostname not in allowed or u.username or u.password:
