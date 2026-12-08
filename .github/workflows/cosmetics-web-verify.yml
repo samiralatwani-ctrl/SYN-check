@@ -25,7 +25,7 @@ jobs:
       - name: Mobile TypeScript check
         working-directory: syn
         run: npm run typecheck -w @syn/mobile
-      - name: Existing and new JavaScript regression tests including scientific, regulatory, SCAF-4 and EU FDA consensus screening, product assessment integration, corrected mobile result card and reference formula assessment plus declared prohibition safeguards and conditional US integration and product-level mercury evidence and SCCS scientific caution regression
+      - name: Existing and new JavaScript regression tests including scientific, regulatory, SCAF-4 and EU FDA consensus screening, product assessment integration, corrected mobile result card and reference formula assessment plus declared prohibition safeguards and conditional US integration and product-level mercury evidence and SCCS scientific caution regression and EU Annex II and mobile recovery
         working-directory: syn
         run: npm test
       - name: Prepare WASM and export web bundle
