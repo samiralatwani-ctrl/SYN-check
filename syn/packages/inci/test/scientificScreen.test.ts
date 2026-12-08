@@ -12,7 +12,7 @@ describe('scientific screen',()=>{
   it.each(['other','unknown'] as const)('does not extrapolate to %s',area=>expect(screenEyeIngredients(names,area,true).findings.every(x=>x.assessment==='review_intended_use')).toBe(true));
   it('normalizes case and dash',()=>expect(screenEyeIngredients([' methylamido – dihydro – noralfaprostal '],'eye_lash_brow',true).findings).toHaveLength(1));
   it('deduplicates',()=>expect(screenEyeIngredients([names[0],names[0]],'eye_lash_brow',true).findings).toHaveLength(1));
-  it.each([[],['Aqua'],['Isopropyl Cloprostenate derivative']])('does not assert safety for unmatched %j',items=>{
+  it.each([{items:[]},{items:['Aqua']},{items:['Isopropyl Cloprostenate derivative']}])('does not assert safety for unmatched $items',({items})=>{
     const r=screenEyeIngredients(items,'eye_lash_brow',true);expect(r.findings).toHaveLength(0);expect(r.overallSafety).toBe('not_assessed');
   });
   it('keeps Iraqi rules pending',()=>expect(REFERENCE_REGISTRY.find(x=>x.id==='COSQC')?.status).toBe('pending_applicable_standard'));
