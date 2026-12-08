@@ -1,7 +1,7 @@
 import { interpretScan, type ScannedCode, type Symbology } from '@syn/gs1';
 import type { ExtractionResult } from '@syn/label-extraction';
 import { evaluate, type Verdict } from '@syn/rules-engine';
-import { buildScan, type LabelInput, type Reference, type ScanBuild } from '@syn/scan-signals';
+import { buildScan, enrichCosmeticReference, type LabelInput, type Reference, type ScanBuild } from '@syn/scan-signals';
 import { repo } from '../data/repo';
 
 /**
@@ -68,7 +68,7 @@ export async function startBarcode(symbology: Symbology, data: string): Promise<
   s.barcode = interpretScan(symbology, data, new Date());
   if (s.barcode.gtin14) {
     const lookup = await repo.lookupGtin(s.barcode.gtin14);
-    s.reference = lookup;
+    s.reference = s.demo ? lookup : await enrichCosmeticReference(lookup, (ref) => repo.productReference(ref));
     s.identifiedBy = 'barcode';
   }
   reevaluate(s);
