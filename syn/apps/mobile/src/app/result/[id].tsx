@@ -10,6 +10,7 @@ import { ReasonRow } from '../../ui/ReasonRow';
 import { Card, Screen } from '../../ui/Screen';
 import { T } from '../../ui/T';
 import { VerdictBadge } from '../../ui/VerdictCard';
+import { CosmeticAssessmentCard } from '../../ui/CosmeticAssessmentCard';
 import { usePalette } from '../../ui/theme';
 
 export default function Result() {
@@ -54,6 +55,14 @@ export default function Result() {
           </View>
         ))}
       </Card>
+
+      {variant?.regulatory_class === 'cosmetic' && (
+        <CosmeticAssessmentCard key={rec.id + ':' + (rec.confirmedIngredientText ?? '')}
+          text={rec.labelConfirmed ? rec.confirmedIngredientText : undefined}
+          identityConfirmed={!rec.demo && rec.reference?.variants.length === 1 && variant.verification_status === 'verified'
+            && v.verdict !== 'mismatch' && v.verdict !== 'suspect'
+            && (rec.identifiedBy === 'barcode' ? rec.barcode?.checkDigitValid === true : rec.identifiedBy === 'label_name' && !!rec.confirmed.product_name?.value)} />
+      )}
 
       <Card>
         <T bold style={{ fontSize: 17 }}>{t.result.reasons}</T>
