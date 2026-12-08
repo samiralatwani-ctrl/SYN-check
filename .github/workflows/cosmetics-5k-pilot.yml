@@ -23,6 +23,21 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/cosmetics"
           python3 syn/tools/cosmetics_5k/download_obf.py https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv "$RUNNER_TEMP/cosmetics/obf.tsv" --max-mib 512
+      - name: Inspect actual export format
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, csv, gzip, json
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'cosmetics'/'obf.tsv'
+          with p.open('rb') as f: prefix=f.read(8)
+          print('bytes:',p.stat().st_size,'signature:',prefix.hex())
+          op=gzip.open if prefix.startswith(b'\x1f\x8b') else open
+          with op(p,'rt',encoding='utf-8-sig',errors='strict',newline='') as f:
+              h=f.readline(65536)
+          if h.lstrip().startswith('<'): raise ValueError('Unexpected markup response')
+          for delim in ('\t',',',';'):
+              fields=next(csv.reader([h],delimiter=delim))
+              print('delimiter:',repr(delim),'field_count:',len(fields),'header_names:',json.dumps([x[:120] for x in fields[:100]],ensure_ascii=True))
+          PY
       - name: Stage candidates with automatic delimiter detection
         run: |
           python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
