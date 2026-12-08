@@ -43,7 +43,9 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "preweb": "node scripts/prepare-web-wasm.mjs",
+    "export:web": "node scripts/prepare-web-wasm.mjs && expo export --platform web"
   },
   "private": true
 }
