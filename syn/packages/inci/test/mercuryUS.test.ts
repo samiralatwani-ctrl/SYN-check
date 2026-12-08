@@ -23,3 +23,18 @@ describe('US mercury evidence and regulatory boundaries',()=>{
  it('zero does not establish absence',()=>expect(screenMercuryUS({...base,concentration:0}).status).toBe('gap'));
  it('single-rule success is not product compliance',()=>expect(screenMercuryUS({...eye,concentration:65}).overallCompliance).toBe('not_assessed'));
 });
+
+import {previewProductAssessment,type ProductScreenInput} from '../src/productAssessmentPreview';
+const product:ProductScreenInput={identityConfirmed:true,ingredientsConfirmed:true,ingredients:[{name:'AQUA'}],area:'other',use:'leave_on'};
+describe('product-level mercury integration',()=>{
+ it('verified 70 ppm yields US violation and aggregate caution',()=>{const r=previewProductAssessment({...product,mercury:{...base,concentration:70}});expect(r.us.level).toBe('non_compliant');expect(r.eu.level).toBe('unverified');expect(r.level).toBe('caution')});
+ it('does not issue duplicate findings across ingredients',()=>expect(previewProductAssessment({...product,ingredients:[{name:'AQUA'},{name:'GLYCERIN'}],mercury:{...base,concentration:70}}).evidence.us.filter(f=>f.id.startsWith('US-mercury-'))).toHaveLength(1));
+ it('unknown product identity gates measurement',()=>expect(previewProductAssessment({...product,identityConfirmed:false,mercury:{...base,concentration:70}}).level).toBe('unverified'));
+ it('unknown formula gates measurement',()=>expect(previewProductAssessment({...product,ingredientsConfirmed:false,mercury:{...base,concentration:70}}).level).toBe('unverified'));
+ it('unverified measurement cannot establish violation',()=>expect(previewProductAssessment({...product,mercury:{...base,confirmed:false,concentration:70}}).us.level).toBe('unverified'));
+ it('compound concentration is not total Hg',()=>expect(previewProductAssessment({...product,mercury:{...base,basis:'compound',concentration:70}}).level).toBe('unverified'));
+ it('documented trace exception never yields green',()=>{const r=previewProductAssessment({...product,mercury:{...trace,concentration:0.5}});expect(r.mercury?.status).toBe('within_single_rule');expect(r.level).toBe('unverified')});
+ it('missing measurement remains unassessed',()=>expect(previewProductAssessment(product).mercury).toBeUndefined());
+ it('preserves dual prohibition',()=>expect(previewProductAssessment({...product,ingredients:[{name:'BITHIONOL'}],mercury:{...base,concentration:70}}).level).toBe('non_compliant'));
+ it('records regulatory reference',()=>expect(previewProductAssessment({...product,mercury:{...base,concentration:70}}).evidence.us.find(f=>f.id.startsWith('US-mercury-'))?.reference).toBe('21 CFR 700.13(d)(2)'));
+});
