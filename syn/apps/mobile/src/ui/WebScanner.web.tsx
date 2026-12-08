@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
+import { useIsFocused } from '@react-navigation/native';
 import { browserFormats, browserScan, releaseTracks } from '../scan/browserBarcode';
 type Hit={format:string;rawValue:string};
 type Detector={detect(video:HTMLVideoElement):Promise<Hit[]>};
 type Factory={new(options:{formats:string[]}):Detector;getSupportedFormats():Promise<string[]>};
 export type WebScannerProps={onScan:(type:string,data:string)=>void;labels:{start:string;stop:string;aim:string;unavailable:string;error:string}};
-/** Native browser decoder only: unsupported browsers require a separate bundled fallback. */
+/** Prefer native decoding only when all required formats are supported; otherwise use local WASM. */
 export default function WebScanner({onScan,labels}:WebScannerProps){
+  const focused=useIsFocused();
   const video=useRef<HTMLVideoElement>(null);
   const stream=useRef<MediaStream|null>(null);
   const generation=useRef(0);
@@ -26,17 +28,28 @@ export default function WebScanner({onScan,labels}:WebScannerProps){
     window.addEventListener('pagehide',pause);
     return ()=>{document.removeEventListener('visibilitychange',visibility);window.removeEventListener('pagehide',pause);stop();};
   },[]);
+  useEffect(()=>{if(!focused){stop();setState('idle');}},[focused]);
   const start=async()=>{
     stop();const id=generation.current;setState('opening');
     const current=()=>id===generation.current;
     try{
-      const C=(globalThis as unknown as {BarcodeDetector?:Factory}).BarcodeDetector;
-      if(!C||!navigator.mediaDevices?.getUserMedia||!window.isSecureContext){setState('unsupported');return;}
-      const supported=await C.getSupportedFormats();
-      if(!current())return;
-      const formats=browserFormats.filter(x=>supported.includes(x));
-      if(!formats.length){setState('unsupported');return;}
-      const detector=new C({formats});
+      if(!navigator.mediaDevices?.getUserMedia||!window.isSecureContext||!focused){setState('unsupported');return;}
+      const Native=(globalThis as unknown as {BarcodeDetector?:Factory}).BarcodeDetector;
+      let detector:Detector|null=null;
+      if(Native){
+        try{
+          const formats=await Native.getSupportedFormats();
+          if(!current())return;
+          if(browserFormats.every(x=>formats.includes(x)))detector=new Native({formats:browserFormats});
+        }catch{/* fall back to bundled decoder */}
+      }
+      if(!detector){
+        const {BarcodeDetector,prepareZXingModule}=await import('barcode-detector/ponyfill');
+        if(!current())return;
+        prepareZXingModule({overrides:{locateFile:(path:string,prefix:string)=>path.endsWith('.wasm')?new URL('./zxing_reader.wasm',document.baseURI).href:prefix+path}});
+        detector=new BarcodeDetector({formats:browserFormats});
+      }
+      const reader=detector;
       const acquired=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'}}});
       if(!current()){releaseTracks(acquired);return;}
       stream.current=acquired;
@@ -47,7 +60,7 @@ export default function WebScanner({onScan,labels}:WebScannerProps){
         if(!current())return;
         try{
           if(v.readyState>=2){
-            const hits=await detector.detect(v);if(!current())return;
+            const hits=await reader.detect(v);if(!current())return;
             for(const hit of hits){const scan=browserScan(hit.format,hit.rawValue);if(scan){stop();setState('idle');callback.current(scan.type,scan.data);return;}}
           }
           if(current())timer.current=setTimeout(tick,150);
