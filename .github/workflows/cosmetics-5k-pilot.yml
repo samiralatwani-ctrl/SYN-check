@@ -38,7 +38,7 @@ jobs:
               fields=next(csv.reader([h],delimiter=delim))
               print('delimiter:',repr(delim),'field_count:',len(fields),'header_names:',json.dumps([x[:120] for x in fields[:100]],ensure_ascii=True))
           PY
-      - name: Stage candidates with automatic delimiter detection
+      - name: Stage candidates using observed OBF schema
         run: |
           python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
           cat "$RUNNER_TEMP/cosmetics/staged/report.json" >> "$GITHUB_STEP_SUMMARY"
