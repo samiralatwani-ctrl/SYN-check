@@ -16,6 +16,7 @@ export interface ScanSession {
   label: (ExtractionResult & { photoUri?: string }) | null;
   confirmed: LabelInput['confirmed'];
   labelConfirmed: boolean;
+  confirmedIngredientText?: string;
   reference: Reference | null;
   identifiedBy: 'barcode' | 'label_name' | null;
   nameMatches: number;            // products matching the label name (0, 1 or more)
@@ -80,15 +81,17 @@ export async function addLabel(sessionId: string | null, photo: { base64: string
   const result = await repo.extractLabel(photo.base64, photo.mediaType);
   s.label = { ...result, photoUri: photo.uri };
   s.labelConfirmed = false;
+  s.confirmedIngredientText = undefined;
   s.confirmed = {};
   return s;
 }
 
 /** Called from the confirmation screen with the values the user checked (or corrected). */
-export async function confirmLabel(sessionId: string, confirmed: LabelInput['confirmed']) {
+export async function confirmLabel(sessionId: string, confirmed: LabelInput['confirmed'], ingredientText?: string) {
   const s = sessions.get(sessionId)!;
   s.confirmed = confirmed;
   s.labelConfirmed = true;
+  s.confirmedIngredientText = ingredientText?.trim() || undefined;
   if (s.identifiedBy !== 'barcode') {
     const f = s.label!.extraction.fields;
     const name = confirmed.product_name?.value ?? f.product_name.value;
