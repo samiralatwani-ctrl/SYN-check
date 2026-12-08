@@ -16,11 +16,12 @@ import { usePalette } from '../../ui/theme';
 
 export default function Result() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
+  const navigation={ar:{missing:'نتيجة الفحص غير متاحة في الجلسة الحالية.',home:'العودة إلى الفحص',fresh:'بدء فحص جديد',review:'مراجعة بيانات العبوة'},en:{missing:'Scan result is unavailable in this session.',home:'Return to scan',fresh:'Start a new scan',review:'Review pack details'},tr:{missing:'Tarama sonucu bu oturumda bulunamadı.',home:'Taramaya dön',fresh:'Yeni tarama başlat',review:'Ambalaj bilgilerini incele'}}[lang];
   const p = usePalette();
   const rec = getSession(id);
   const [, refresh] = useState(0);
-  if (!rec?.verdict || !rec.build) return <Screen><T>—</T></Screen>;
+  if (!rec?.verdict || !rec.build) return <Screen><Card><T>{navigation.missing}</T><Button title={navigation.home} onPress={()=>router.replace('/')} /></Card></Screen>;
   const v = rec.verdict;
   const variant = rec.build.variant;
   const used = rec.build.used;
@@ -123,6 +124,8 @@ export default function Result() {
         </View>
       </Card>
 
+      {rec.label && <Button title={navigation.review} variant="ghost" onPress={()=>router.push({pathname:'/confirm/[id]',params:{id:rec.id}})} />}
+      <Button title={navigation.fresh} variant="ghost" onPress={()=>router.replace('/')} />
       <Button title={t.result.whatNow} onPress={() => router.push({ pathname: '/next-steps/[id]', params: { id: rec.id } })} />
       {(v.verdict === 'mismatch' || v.verdict === 'suspect' || v.verdict === 'minor') &&
         <Button title={t.report.button} variant="ghost" onPress={() => router.push({ pathname: '/report/[id]', params: { id: rec.id } })} />}
