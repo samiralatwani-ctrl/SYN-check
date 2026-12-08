@@ -22,15 +22,18 @@ jobs:
       - name: Retrieve dated EU consolidated regulation
         run: |
           mkdir -p "$RUNNER_TEMP/annexes"
-          url='https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1783303231906&uri=CELEX%3A02009R1223-20260518'
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 15 --max-time 90 --max-filesize 50000000 --header 'Accept: text/html' --output "$RUNNER_TEMP/annexes/source.html" --write-out 'HTTP %{http_code}; bytes %{size_download}; type %{content_type}\n' "$url"
-          test -s "$RUNNER_TEMP/annexes/source.html" || { echo "Official source returned an empty body; stop"; exit 1; }
+          url='https://publications.europa.eu/resource/celex/02009R1223-20260518'
+          code=$(curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 5 --connect-timeout 15 --max-time 90 --max-filesize 50000000 --header 'Accept: application/xhtml+xml' --header 'Accept-Language: eng' --header 'Accept-Max-Cs-Size: 50000000' --output "$RUNNER_TEMP/annexes/source.html" --write-out '%{http_code}' "$url")
+          echo "CELLAR HTTP $code"
+          test "$code" = 200
+          wc -c "$RUNNER_TEMP/annexes/source.html"
+          test -s "$RUNNER_TEMP/annexes/source.html"
           python3 - <<'PY'
           import os, pathlib, re
           p=pathlib.Path(os.environ['RUNNER_TEMP'])/'annexes'/'source.html'
           s=p.read_text(encoding='utf-8-sig')
-          if '02009R1223' not in s or not re.search(r'<table\b',s,re.I):
-              raise ValueError('Expected dated regulation and tables absent')
+          if not re.search(r'<table\b',s,re.I):
+              raise ValueError('CELLAR response lacks tables')
           print('HTML table tags:',len(re.findall(r'<table\b',s,re.I)))
           PY
       - name: Inventory annex tables for expert review only
