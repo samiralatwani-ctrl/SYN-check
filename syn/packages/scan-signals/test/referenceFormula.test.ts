@@ -1,5 +1,5 @@
 import {describe,it,expect,vi} from 'vitest';
-import {enrichCosmeticReference,selectReferenceFormula} from '../src/referenceFormula';
+import {enrichCosmeticReference,selectReferenceFormula,assessReferenceFormula} from '../src/referenceFormula';
 import type {Reference,ReferenceVariant,LookupResult} from '../src/types';
 const v:ReferenceVariant={variant_id:'v1',product_id:'p1',external_ref:'ref1',official_name:'Fixture',brand:'Fixture',market:null,verification_status:'verified',regulatory_class:'cosmetic',category:null,package_text:null,concentration_text:null,gtin_source:null,gtin:'00000000000000',formula_versions:[{id:'f1',valid_from:'2025-01-01',source_url:'https://example.invalid/fixture',source_title:null,source_date:'2025-01-02',ingredients:[{position:2,inci_name:'GLYCERIN',is_active:false},{position:1,inci_name:'AQUA',is_active:false}]}]};
 const ref:Reference={variants:[v],alerts:[]};
@@ -16,4 +16,13 @@ describe('reference formula guardrails',()=>{
  it('rejects mismatched variant',async()=>expect(await enrichCosmeticReference(lookup,async()=>({...ref,variants:[{...v,variant_id:'other'}]}))).toBe(lookup));
  it('does not fetch candidate',async()=>{const fetcher=vi.fn(async()=>ref);await enrichCosmeticReference({...lookup,variants:[{...v,verification_status:'candidate_unverified'}]},fetcher);expect(fetcher).not.toHaveBeenCalled()});
  it('keeps original alerts',async()=>{const result=await enrichCosmeticReference(lookup,async()=>ref);expect(result.alerts).toBe(lookup.alerts);expect(result.variants[0]).toEqual(v)});
+});
+
+describe('reference-only assessment',()=>{
+ const formula=selectReferenceFormula(ref,today)!;
+ const context={area:'eye_lash_brow',use:'leave_on'} as const;
+ it('never confirms physical pack or authenticity',()=>{const r=assessReferenceFormula(formula,context);expect(r.packFormulaConfirmed).toBe(false);expect(r.assessmentBasis).toBe('reference_formula_only');expect(r.authenticity).toBe('not_assessed')});
+ it('incomplete reference coverage prevents green',()=>expect(assessReferenceFormula(formula,context).level).toBe('unverified'));
+ it('reference eye color lead stays a caution',()=>{const r=assessReferenceFormula({...formula,names:['HENNA']},context);expect(r.us.level).toBe('caution');expect(r.eu.level).toBe('unverified');expect(r.level).toBe('caution');expect(r.packFormulaConfirmed).toBe(false)});
+ it('scientific concern never becomes legal rejection',()=>{const r=assessReferenceFormula({...formula,names:['ISOPROPYL CLOPROSTENATE']},context);expect(r.level).toBe('caution');expect(r.scientific.legalCompliance).toBe('not_assessed')});
 });
