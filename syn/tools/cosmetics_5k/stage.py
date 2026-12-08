@@ -9,12 +9,17 @@ def gtin(code):
     if sum(int(c)*(3 if i%2 else 1) for i,c in enumerate(reversed(code)))%10: return None
     return code.zfill(14)
 
+BRAND_FIELDS=('brands','brands_fr','brands_tags')
+def valid_headers(fields):
+    fields=set(fields or [])
+    return {'code','product_name'}.issubset(fields) and bool(fields.intersection(BRAND_FIELDS))
+
 def candidate(row):
     code=(row.get('code') or '').strip(); key=gtin(code)
-    name=(row.get('product_name') or '').strip(); brand=(row.get('brands') or '').strip()
+    name=(row.get('product_name') or '').strip(); brand=next((row[k].strip() for k in BRAND_FIELDS if isinstance(row.get(k),str) and row[k].strip()),'')
     if not key: return None,'invalid_gtin'
     if not name or not brand: return None,'missing_identity'
-    return {'gtin14':key,'original_code':code,'name_as_listed':name,'brand_as_listed':brand,'categories_raw':row.get('categories_tags') or row.get('categories') or '', 'ingredients_raw':row.get('ingredients_text') or '', 'image_reference':row.get('image_url') or '', 'source_url':f'https://world.openbeautyfacts.org/product/{code}', 'source':'Open Beauty Facts contributors','license':'ODbL-1.0','verification_status':'candidate_unverified','scope_status':'pending_cosmetics_review','raw':row},None
+    return {'gtin14':key,'original_code':code,'name_as_listed':name,'brand_as_listed':brand,'categories_raw':row.get('categories_tags') or row.get('categories') or '', 'ingredients_raw':row.get('ingredients_text') or '', 'image_reference':row.get('image_url') or '', 'ingredients_image_reference':row.get('image_ingredients_url') or '', 'market_tags':row.get('countries_tags') or '', 'brand_field':next((k for k in BRAND_FIELDS if isinstance(row.get(k),str) and row[k].strip()),None), 'source_url':f'https://world.openbeautyfacts.org/product/{code}', 'source':'Open Beauty Facts contributors','license':'ODbL-1.0','verification_status':'candidate_unverified','scope_status':'pending_cosmetics_review','raw':row},None
 
 def stage(rows):
     groups={}; rejects=[]; counts=Counter()
@@ -30,14 +35,13 @@ def stage(rows):
     return accepted,conflicts,rejects,dict(counts)
 
 def detect_delimiter(stream):
-    required={'code','product_name','brands'}
     pos=stream.tell()
     header=stream.readline()
     stream.seek(pos)
     for delim in ('\t',',',';'):
         fields=next(csv.reader([header],delimiter=delim),[])
-        if required.issubset(fields): return delim
-    raise ValueError('Unexpected export headers; expected code, product_name, brands')
+        if valid_headers(fields): return delim
+    raise ValueError('Unexpected export headers; expected code, product_name and a supported brand field')
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('output',type=Path);p.add_argument('--delimiter',choices=['auto','tab','comma'],default='auto');a=p.parse_args()
@@ -50,7 +54,7 @@ def main():
         csv.field_size_limit(8*1024*1024)
         delimiter=detect_delimiter(f) if a.delimiter=='auto' else ('\t' if a.delimiter=='tab' else ',')
         reader=csv.DictReader(f,delimiter=delimiter)
-        if not {'code','product_name','brands'}.issubset(reader.fieldnames or []): raise ValueError('Unexpected export headers')
+        if not valid_headers(reader.fieldnames): raise ValueError('Unexpected export headers')
         accepted,conflicts,rejects,counts=stage(reader)
     for name,rows in [('candidates',accepted),('duplicates',conflicts),('rejected',rejects)]:
         with (a.output/(name+'.jsonl')).open('w',encoding='utf-8') as f:
