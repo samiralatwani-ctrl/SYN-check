@@ -19,7 +19,7 @@ export function CosmeticAssessmentCard({text,identityConfirmed}:{text?:string;id
  const [use,setUse]=useState<CosmeticScreenContext['use']>('unknown');
  const r=assessConfirmedCosmetic({text,identityConfirmed,context:{area,use}});
  const color=(level:typeof r.level)=>level==='compliant'?p.brand:level==='non_compliant'?p.danger:level==='caution'?p.bannerInk:p.muted;
- const findings=[...r.evidence.eu.findings,...r.evidence.us.findings];
+ const findings=[...r.evidence.eu,...r.evidence.us];
  return <Card>
    <T bold>{w.title}</T>
    <T bold style={{color:color(r.level),fontSize:18}}>{w.overall}: {symbols[r.level]} {w[r.level]}</T>
