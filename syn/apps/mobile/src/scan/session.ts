@@ -1,3 +1,4 @@
+import { rememberBarcode } from './historyStore';
 import { interpretScan, type ScannedCode, type Symbology } from '@syn/gs1';
 import type { ExtractionResult } from '@syn/label-extraction';
 import { evaluate, type Verdict } from '@syn/rules-engine';
@@ -72,6 +73,10 @@ export async function startBarcode(symbology: Symbology, data: string): Promise<
     s.identifiedBy = 'barcode';
   }
   reevaluate(s);
+  // History is opt-in; failure to store history must not invalidate a completed scan.
+  if (!s.demo && s.barcode?.gtin14 && s.barcode.checkDigitValid === true) {
+    try { await rememberBarcode({gtin14:s.barcode.gtin14,scannedAt:s.createdAt}); } catch { /* optional local history */ }
+  }
   return s;
 }
 
