@@ -1,3 +1,4 @@
+import {screenEyeColorUS,type EyeColorEvidence} from './eyeColorUS';
 import {screenMercuryUS,type MercuryEvidence} from './mercuryUS';
 import {screenConditionalUS,type ConditionalContext} from './conditionalUS';
 import {screenDeclaredProhibitions} from './declaredProhibitions';
@@ -8,7 +9,7 @@ import type {Evidence,Finding} from './scaf4';
 /** Preview adapter. The limited rule inventory cannot establish complete product compliance. */
 export type ProductScreenInput={
  identityConfirmed:boolean; ingredientsConfirmed:boolean;
- ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean; presence?:ConditionalContext['presence']}[];
+ ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean; presence?:ConditionalContext['presence']; eyeColor?:Omit<EyeColorEvidence,'confirmed'|'eyeArea'>}[];
  use:Context['use']; area:UseArea; aerosol?:boolean; mercury?:MercuryEvidence;
 };
 export function previewProductAssessment(p:ProductScreenInput,alerts:readonly SeriousAlert[]=[]){
@@ -21,6 +22,10 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    const out=jurisdiction==='EU'?eu:us;
    out.push(...screenDeclaredProhibitions(name,confirmed,jurisdiction).map(f=>({...f,id:f.id+'-'+i})));
    if(jurisdiction==='US')out.push(...screenConditionalUS(name,{confirmed,aerosol:p.aerosol,presence:item.presence??'unknown'}).map(f=>({...f,id:f.id+'-'+i})));
+   if(jurisdiction==='US'&&item.eyeColor){
+    const color=screenEyeColorUS(name,{...item.eyeColor,confirmed,eyeArea:p.area==='eye_lash_brow'});
+    if(color&&color.status!=='within_single_rule')out.push({id:'US-eye-color-'+i+'-'+color.reason,kind:color.status,confirmed:color.status==='violation',jurisdiction:'US',sourceUrl:color.sourceUrl,reference:color.reference,effective:true});
+   }
    // Annex II entries verified against consolidated 2026-05-18 text.
    // Article 17: do not infer intentional addition from residual or unknown evidence.
    if(jurisdiction==='EU'){
