@@ -23,9 +23,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/cosmetics"
           python3 syn/tools/cosmetics_5k/download_obf.py https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv "$RUNNER_TEMP/cosmetics/obf.tsv" --max-mib 512
-      - name: Stage candidates only
+      - name: Stage candidates with automatic delimiter detection
         run: |
-          python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged"
+          python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
           cat "$RUNNER_TEMP/cosmetics/staged/report.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Retain small quality report only
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
