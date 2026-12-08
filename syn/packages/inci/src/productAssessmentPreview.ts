@@ -21,6 +21,16 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    const out=jurisdiction==='EU'?eu:us;
    out.push(...screenDeclaredProhibitions(name,confirmed,jurisdiction).map(f=>({...f,id:f.id+'-'+i})));
    if(jurisdiction==='US')out.push(...screenConditionalUS(name,{confirmed,aerosol:p.aerosol,presence:item.presence??'unknown'}).map(f=>({...f,id:f.id+'-'+i})));
+   // Annex II entries verified against consolidated 2026-05-18 text.
+   // Article 17: do not infer intentional addition from residual or unknown evidence.
+   if(jurisdiction==='EU'){
+    const entries:Record<string,string>={'VINYL CHLORIDE':'334','VINYL CHLORIDE MONOMER':'334','CHLOROFORM':'366','HEXACHLOROPHENE':'371'};
+    const entry=entries[name.replace(/\s+/g,' ')];
+    if(entry && Object.prototype.hasOwnProperty.call(entries,name.replace(/\s+/g,' '))){
+     const established=confirmed&&item.presence==='declared';
+     out.push({id:'EU-annex-II-'+entry+'-'+i,kind:established?'violation':'gap',confirmed:established,jurisdiction:'EU',sourceUrl:'https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng',reference:'Annex II entry '+entry+'; Article 17 trace exception',effective:true});
+    }
+   }
    // Existing screening returns leads, not adjudicated legal violations.
    if(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction'){
     out.push({id:jurisdiction+'-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:true});
