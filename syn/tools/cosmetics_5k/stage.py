@@ -29,15 +29,27 @@ def stage(rows):
         else: accepted.append(items[0])
     return accepted,conflicts,rejects,dict(counts)
 
+def detect_delimiter(stream):
+    required={'code','product_name','brands'}
+    pos=stream.tell()
+    header=stream.readline()
+    stream.seek(pos)
+    for delim in ('\t',',',';'):
+        fields=next(csv.reader([header],delimiter=delim),[])
+        if required.issubset(fields): return delim
+    raise ValueError('Unexpected export headers; expected code, product_name, brands')
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('output',type=Path);p.add_argument('--delimiter',choices=['tab','comma'],default='tab');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('output',type=Path);p.add_argument('--delimiter',choices=['auto','tab','comma'],default='auto');a=p.parse_args()
     a.output.mkdir(parents=True,exist_ok=False)
     h=hashlib.sha256()
     with a.input.open('rb') as f:
         for chunk in iter(lambda:f.read(1048576),b''): h.update(chunk)
     opener=gzip.open if a.input.suffix=='.gz' else open
     with opener(a.input,'rt',encoding='utf-8-sig',newline='') as f:
-        reader=csv.DictReader(f,delimiter='\t' if a.delimiter=='tab' else ',')
+        csv.field_size_limit(8*1024*1024)
+        delimiter=detect_delimiter(f) if a.delimiter=='auto' else ('\t' if a.delimiter=='tab' else ',')
+        reader=csv.DictReader(f,delimiter=delimiter)
         if not {'code','product_name','brands'}.issubset(reader.fieldnames or []): raise ValueError('Unexpected export headers')
         accepted,conflicts,rejects,counts=stage(reader)
     for name,rows in [('candidates',accepted),('duplicates',conflicts),('rejected',rejects)]:
