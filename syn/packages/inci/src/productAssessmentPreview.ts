@@ -1,3 +1,4 @@
+import {screenDeclaredProhibitions} from './declaredProhibitions';
 import {regulatoryScreen,type Context} from './regulatoryScreen';
 import {screenEyeIngredients,type UseArea} from './scientificScreen';
 import {assessDualReference,type SeriousAlert} from './dualReference';
@@ -16,6 +17,7 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    const name=item.name.normalize('NFKC').trim().toUpperCase();
    const r=regulatoryScreen(name,{jurisdiction,use:p.use,eyeArea:p.area==='eye_lash_brow',confirmed,preservative:item.preservative,concentrationPct:item.concentrationPct});
    const out=jurisdiction==='EU'?eu:us;
+   out.push(...screenDeclaredProhibitions(name,confirmed,jurisdiction).map(f=>({...f,id:f.id+'-'+i})));
    // Existing screening returns leads, not adjudicated legal violations.
    if(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction'){
     out.push({id:jurisdiction+'-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:true});
