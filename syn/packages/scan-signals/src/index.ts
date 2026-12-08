@@ -3,4 +3,4 @@ export { buildScan, nameKey, normalizeBatch, type ConfirmableField, type LabelIn
 
 export { assessConfirmedCosmetic, type CosmeticScreenContext } from './cosmeticAssessment';
 
-export { enrichCosmeticReference, selectReferenceFormula } from './referenceFormula';
+export { enrichCosmeticReference, selectReferenceFormula, assessReferenceFormula } from './referenceFormula';
