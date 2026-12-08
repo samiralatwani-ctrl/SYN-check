@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
       - name: Unit tests
         working-directory: syn/tools/cosmetics_5k
-        run: python3 -m unittest -v test_stage
+        run: python3 -m unittest -v test_stage test_select_pilot
       - name: Download official OBF export
         run: |
           mkdir -p "$RUNNER_TEMP/cosmetics"
@@ -42,12 +42,18 @@ jobs:
         run: |
           python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
           cat "$RUNNER_TEMP/cosmetics/staged/report.json" >> "$GITHUB_STEP_SUMMARY"
-      - name: Retain small quality report only
+      - name: Select review-only pilot cohort
+        run: |
+          python3 syn/tools/cosmetics_5k/select_pilot.py "$RUNNER_TEMP/cosmetics/staged/candidates.jsonl" "$RUNNER_TEMP/cosmetics/pilot"
+          cat "$RUNNER_TEMP/cosmetics/pilot/pilot-report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain pilot cohort and quality reports
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: cosmetics-pilot-quality
+          name: cosmetics-pilot-review
           path: |
             ${{ runner.temp }}/cosmetics/staged/report.json
             ${{ runner.temp }}/cosmetics/obf.tsv.manifest.json
+            ${{ runner.temp }}/cosmetics/pilot/pilot.jsonl
+            ${{ runner.temp }}/cosmetics/pilot/pilot-report.json
           retention-days: 1
           if-no-files-found: error
