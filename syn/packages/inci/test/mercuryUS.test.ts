@@ -1,0 +1,25 @@
+import {describe,it,expect} from 'vitest';
+import {screenMercuryUS,mercuryPpm,type MercuryEvidence} from '../src/mercuryUS';
+const base:MercuryEvidence={confirmed:true,unit:'ppm',basis:'total_hg_as_metal'};
+const eye:MercuryEvidence={...base,eyeOnly:true,preservative:true,safeEffectiveAlternativeAvailable:false};
+const trace:MercuryEvidence={...base,eyeOnly:false,traceResidual:true,unavoidableUnderGMP:true};
+describe('US mercury evidence and regulatory boundaries',()=>{
+ it.each([0.1,0.999])('documented trace %s ppm',concentration=>expect(screenMercuryUS({...trace,concentration}).status).toBe('within_single_rule'));
+ it.each([1,1.001,65,65.001])('trace exception excludes %s ppm',concentration=>expect(screenMercuryUS({...trace,concentration}).status).toBe('violation'));
+ it.each([1,64.999,65])('documented eye exception %s ppm',concentration=>expect(screenMercuryUS({...eye,concentration}).status).toBe('within_single_rule'));
+ it.each([65.001,70,100])('exceeds eye limit %s ppm',concentration=>expect(screenMercuryUS({...eye,concentration}).status).toBe('violation'));
+ it('eye alternative available',()=>expect(screenMercuryUS({...eye,concentration:65,safeEffectiveAlternativeAvailable:true}).status).toBe('violation'));
+ it('eye alternative unknown',()=>expect(screenMercuryUS({...eye,concentration:65,safeEffectiveAlternativeAvailable:undefined}).status).toBe('gap'));
+ it('eye-only scope unknown',()=>expect(screenMercuryUS({...eye,concentration:65,eyeOnly:undefined}).status).toBe('gap'));
+ it('preservative purpose unknown',()=>expect(screenMercuryUS({...eye,concentration:65,preservative:undefined}).status).toBe('gap'));
+ it('unavoidable trace unknown',()=>expect(screenMercuryUS({...trace,concentration:0.5,unavoidableUnderGMP:undefined}).status).toBe('gap'));
+ it('avoidable trace fails outside eye',()=>expect(screenMercuryUS({...trace,concentration:0.5,unavoidableUnderGMP:false}).status).toBe('violation'));
+ it('does not treat compound mass as Hg',()=>expect(screenMercuryUS({...eye,concentration:100,basis:'compound'}).status).toBe('gap'));
+ it('unconfirmed concentration',()=>expect(screenMercuryUS({...eye,concentration:100,confirmed:false}).status).toBe('gap'));
+ it.each([undefined,NaN,Infinity,-1,1000001])('invalid concentration %s',concentration=>expect(mercuryPpm({...base,concentration})).toBeUndefined());
+ it('converts mass percent to ppm',()=>expect(mercuryPpm({...base,unit:'percent',concentration:0.0065})).toBeCloseTo(65,10));
+ it('exact percent boundary',()=>expect(screenMercuryUS({...eye,unit:'percent',concentration:0.0065}).status).toBe('within_single_rule'));
+ it('missing units rejected',()=>expect(mercuryPpm({...base,unit:undefined,concentration:65})).toBeUndefined());
+ it('zero does not establish absence',()=>expect(screenMercuryUS({...base,concentration:0}).status).toBe('gap'));
+ it('single-rule success is not product compliance',()=>expect(screenMercuryUS({...eye,concentration:65}).overallCompliance).toBe('not_assessed'));
+});
