@@ -1,9 +1,8 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { Image, Linking, View } from 'react-native';
+import { Image, Linking, Pressable, View } from 'react-native';
 import { useI18n } from '../../i18n';
 import { getSession, setPurchaseChannel, type PurchaseChannel } from '../../scan/session';
 import { useState } from 'react';
-import { Pressable } from 'react-native';
 import { LabelCapture } from '../../ui/LabelCapture';
 import { Button } from '../../ui/Button';
 import { ReasonRow } from '../../ui/ReasonRow';
@@ -13,6 +12,7 @@ import { VerdictBadge } from '../../ui/VerdictCard';
 import { selectReferenceFormula } from '@syn/scan-signals';
 import { CosmeticAssessmentCard } from '../../ui/CosmeticAssessmentCard';
 import { usePalette } from '../../ui/theme';
+import { referencePresentation } from '../../scan/referencePresentation';
 
 export default function Result() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -25,6 +25,7 @@ export default function Result() {
   const v = rec.verdict;
   const variant = rec.build.variant;
   const used = rec.build.used;
+  const scope = referencePresentation(variant, rec.reference?.variants.length ?? 0, rec.identifiedBy === 'barcode' && rec.barcode?.checkDigitValid === true, lang);
   // Not in our reference, but named by a regulator's alert: show the name exactly as the authority published it.
   const alertName = rec.reference?.alerts.find((a) => a.lot_scope === 'all_batches')?.product_text;
   const yourScan = rec.label?.photoUri ? null : rec.label ? t.label.readTitle : t.result.barcodeOnly;
@@ -48,8 +49,9 @@ export default function Result() {
         </View>
         <T bold style={{ fontSize: 18 }}>{variant?.official_name ?? used.productName ?? alertName ?? t.result.unknownProduct}</T>
         <T muted style={{ fontSize: 13 }}>
-          {[variant?.brand, variant && t.status[variant.verification_status], rec.barcode?.gtin14 ?? rec.barcode?.raw].filter(Boolean).join(' · ')}
+          {[variant?.brand, scope.status ?? (variant && t.status[variant.verification_status]), rec.barcode?.gtin14 ?? rec.barcode?.raw].filter(Boolean).join(' · ')}
         </T>
+        {scope.explanation && <T style={{ fontSize: 14 }}>{scope.explanation}</T>}
         <VerdictBadge verdict={v.verdict} />
         {banners.map((a) => (
           <View key={a} accessibilityRole="alert" style={{ backgroundColor: p.banner, borderRadius: 10, padding: 10 }}>
@@ -69,7 +71,7 @@ export default function Result() {
 
       <Card>
         <T bold style={{ fontSize: 17 }}>{t.result.reasons}</T>
-        {v.reasons.map((r, i) => <ReasonRow key={`${r.signal.type}-${i}`} reason={r} />)}
+        {v.reasons.map((r, i) => <ReasonRow key={`${r.signal.type}-${i}`} reason={r} description={r.signal.type === 'barcode_lookup' && r.signal.outcome === 'unavailable' ? scope.lookupExplanation : undefined} />)}
         {v.missing.length > 0 && (
           <View style={{ gap: 4, marginTop: 6 }}>
             <T bold>{t.result.missingTitle}</T>

@@ -7,6 +7,10 @@ export interface LookupVariant {
   brand: string | null;
   market: string | null;
   verification_status: 'verified' | 'candidate_unverified' | 'retired';
+  /** Independent scope; never used to promote pack/formula verification. */
+  identity_status?: 'verified' | 'candidate_unverified' | 'retired';
+  variant_status?: 'verified' | 'candidate_unverified' | 'retired';
+  identity_barcode_verified?: boolean;
   regulatory_class: 'cosmetic' | 'medical_device' | 'medicine' | 'unknown';
   category: string | null;
   package_text: string | null;
