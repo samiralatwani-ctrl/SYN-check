@@ -1,5 +1,5 @@
 import unittest
-from select_pilot import classify,select,QUOTAS
+from select_pilot import classify,select,QUOTAS,EXPANSION_QUOTAS
 def p(name,i=1,**kw):
     body=str(i).zfill(12); c=body+str((-sum(int(x)*(3 if j%2==0 else 1) for j,x in enumerate(reversed(body))))%10)
     return dict(original_code=c,gtin14=c.zfill(14),name_as_listed=name,verification_status='candidate_unverified',**kw)
@@ -32,6 +32,15 @@ class TestPilot(unittest.TestCase):
         self.assertEqual(len(result),150);self.assertEqual(report['groups']['skin']['shortfall'],200)
         self.assertEqual(report['verified_products'],0)
         self.assertEqual(report['production_writes'],0)
+    def test_expansion_quotas_preserve_verification_status(self):
+        self.assertEqual(sum(EXPANSION_QUOTAS.values()),5000)
+        self.assertEqual(EXPANSION_QUOTAS['eye_lash_brow'],700)
+        rows=[p('Mascara',i) for i in range(1,705)]
+        result,report=select(rows,EXPANSION_QUOTAS)
+        self.assertEqual(len(result),700)
+        self.assertEqual(report['groups']['eye_lash_brow']['complete_reference_links'],0)
+        self.assertTrue(all(row['verification_status']=='candidate_unverified' for row in result))
+
     def test_duplicate_and_ranking(self):
         rows=[p('Face cream',1),p('Face cream',1),p('Face cream',2,ingredients_raw='Aqua',image_reference='https://example.invalid/img')]
         result,report=select(rows)
