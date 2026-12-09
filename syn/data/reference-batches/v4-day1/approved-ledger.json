@@ -1,0 +1,3268 @@
+[
+  {
+    "external_ref": "IQB-0053",
+    "official_name": "CeraVe Eye Repair Cream",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875597272",
+    "market": "FR",
+    "size_value": "14",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "7470f37b-4d2b-4a2f-920d-c97133a981b9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 14 mL",
+    "sources": [
+      {
+        "url": "https://www.beautywellnessiq.com/products/cerave-eye-repair-cream-fr.js",
+        "type": "قرينة تداول تجارية",
+        "title": "CeraVe Eye Repair Cream 14 ml (FR) local catalogue",
+        "sha256": "024f5f0124ed7f11761cea29751a1455aea779382bb19de24f9a10b7303a67bb",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-reparatrice-contour-yeux",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe Eye Repair Cream",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0084",
+    "official_name": "CeraVe PM Facial Moisturizing Lotion",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875597449",
+    "market": "FR",
+    "size_value": "52",
+    "size_unit": "mL",
+    "package_text": "PM (NO SPF)",
+    "approval_evidence_id": "020fd36b-6062-4240-9167-b88ac10b2d55",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 52 mL",
+    "sources": [
+      {
+        "url": "https://uk.lorealdermatologicalbeautypartnershop.com/en_IE/facial-moisturiser-pm-no-spf/GB3337875597449.html",
+        "type": "قرينة مستقلة",
+        "title": "CeraVe PM Facial Moisturizing Lotion barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe PM Facial Moisturizing Lotion official variant listing",
+        "sha256": "88e4a17d91ddd470d77c5f308b1326ddbd0f4afde142a19ba474db4ea0ec25c1",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-creme-hydratante-visage-185497.html",
+        "type": "قرينة مستقلة",
+        "title": "CeraVe PM Facial Moisturizing Lotion barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0105",
+    "official_name": "CeraVe Hydrating Cleanser",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875597180",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4036d11c-ab44-4038-aa94-a31b2f806401",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 236 mL",
+    "sources": [
+      {
+        "url": "https://www.beautywellnessiq.com/products/cerave-hydrating-cleanser-fr.js",
+        "type": "قرينة تداول تجارية",
+        "title": "CeraVe Hydrating Cleanser (FR) local catalogue",
+        "sha256": "e14b8b57ff73041311cef5b709b88eeeace7266bae754f7ea6884308dbac740a",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/creme-lavante-hydratante",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe Hydrating Cleanser",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0120",
+    "official_name": "CeraVe Hydrating Cream-to-Foam Cleanser",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875743563",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "f2533823-dced-46f4-a158-e7cb561e8521",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 236 mL",
+    "sources": [
+      {
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/creme-moussante-nettoyante-hydratante",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe France — CeraVe Hydrating Cream-to-Foam Cleanser",
+        "sha256": "6207d2c57c85bd2635d3d4fb2af2f84ec5dd77fe50df294dd8018a22f447534a",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-creme-moussante-nettoyante-hydratante-215732.html",
+        "type": "مرجع دوائي وتجاري مستقل",
+        "title": "VIDAL — name, EAN and French pack size: CeraVe Hydrating Cream-to-Foam Cleanser",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0134",
+    "official_name": "CeraVe Hydrating Hyaluronic Acid Serum",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03606000560833",
+    "market": "FR",
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "df0f959c-6099-4bce-a3bb-4e9fb06c3787",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 30 mL",
+    "sources": [
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/serum-hydratant-acide-hyaluronique",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe France — CeraVe Hydrating Hyaluronic Acid Serum",
+        "sha256": "ddd6ebf919ee683af572dab577809a6ced443b9b2db82ceb4295743e38976ff3",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-serum-acide-hyaluronique-hydratant-246161.html",
+        "type": "مرجع دوائي وتجاري مستقل",
+        "title": "VIDAL — name, EAN and French pack size: CeraVe Hydrating Hyaluronic Acid Serum",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0142",
+    "official_name": "GEL CONTOUR DES YEUX",
+    "brand_raw": "Vichy",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875596763",
+    "market": "FR",
+    "size_value": "15",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "121c0b96-0388-4f78-836a-7dfffca07be3",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Official GTIN is tied to the 15 mL size selector; original Iraqi listing is a commercial identity witness. Pack: 15 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875596763",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/vichy-mineral-89-eyes-hyaluronic-acid-eye-gel-cream-with-caffeine",
+        "type": "قرينة مستقلة",
+        "title": "GEL CONTOUR DES YEUX corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/mineral89-gel-yeux",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — GEL CONTOUR DES YEUX",
+        "sha256": "aaf186410bd9df9c24132911dc7368f48549e011405f8da3051ee17e7549c152",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0147",
+    "official_name": "CeraVe Moisturizing Cream",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875598996",
+    "market": "FR",
+    "size_value": "177",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "ddfbd0c1-bf9c-414e-b91f-440aa605c4c6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 177 mL",
+    "sources": [
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/baume-hydratant",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe France — CeraVe Moisturizing Cream",
+        "sha256": "95152df09736066a133c027e303e4cf775fe5b5be3a039b7044f5d7ee8edb6e2",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-baume-hydratant-185499.html",
+        "type": "مرجع دوائي وتجاري مستقل",
+        "title": "VIDAL — name, EAN and French pack size: CeraVe Moisturizing Cream",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0155",
+    "official_name": "Sérum Booster quotidien fortifiant et repulpant",
+    "brand_raw": "Vichy",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875543248",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "88db2293-f933-4b3a-bc7c-8f1e0ae2388c",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875543248",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/vichy-mineral-89-hydrating-plumping-daily-booster-hyaluronic-acid-serum",
+        "type": "قرينة مستقلة",
+        "title": "Sérum Booster quotidien fortifiant et repulpant corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/serum-booster-mineral89",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — Sérum Booster quotidien fortifiant et repulpant",
+        "sha256": "d98d2e4a924f249c2f40a04fd8b52561caca2980c2abe2fde16c7849d49f8ba7",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/vichy-mineral-89-serum-176339.html",
+        "type": "قرينة مستقلة",
+        "title": "Sérum Booster quotidien fortifiant et repulpant corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0160",
+    "official_name": "CeraVe Moisturizing Lotion",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875597210",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "3f329e30-f6d1-4975-ab4b-ff900d68dd8f",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 236 mL",
+    "sources": [
+      {
+        "url": "https://www.beautywellnessiq.com/products/cerave-moisturizing-lotion.js",
+        "type": "قرينة تداول تجارية",
+        "title": "CeraVe Moisturizing Lotion Iraqi catalogue",
+        "sha256": "509056175f0f25f11e40ceee5e72e5c46dd00ac4614c647d14353c794140d52d",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.com/skincare/moisturizers/daily-moisturizing-lotion",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe Moisturizing Lotion",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/lait-hydratant",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe Moisturizing Lotion manufacturer market catalogue",
+        "sha256": "df7e097bc7f2aa74b66df66d4b5edc779e80cd0b743265b453be7da0dc4e22e0",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0252",
+    "official_name": "Huile Lavante Moussante Hydratante",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875773430",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "c4eeab64-5806-41c2-bd86-cb134decd15b",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 236 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875773430",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/cerave-hydrating-foaming-oil-cleanser",
+        "type": "قرينة مستقلة",
+        "title": "Huile Lavante Moussante Hydratante corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/huile-lavante-moussante-hydratante",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Huile Lavante Moussante Hydratante",
+        "sha256": "247c05a68bc11c0627f28d3f4330cc4444ce42bdb5099929de8c99d5c4e13de5",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-huile-lavante-moussante-hydratante-219672.html",
+        "type": "قرينة مستقلة",
+        "title": "Huile Lavante Moussante Hydratante corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0261",
+    "official_name": "TRAITEMENT ANTI-TRANSPIRANT 48H - ANTI-TRACES - ROLL-ON",
+    "brand_raw": "Vichy",
+    "category_raw": "الشعر والجسم",
+    "gtin": "03337871324599",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "51d82acb-ceb4-4d13-b64a-33741ec87084",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. The contributed pack amount is inconsistent or describes another unit. Official pack size independently confirmed at the linked corroborating source; contributed size was not used. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871324599",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/vichy-anti-marks-48hr-roll-on-deodorant-no-white-yellow-marks",
+        "type": "قرينة مستقلة",
+        "title": "TRAITEMENT ANTI-TRANSPIRANT 48H - ANTI-TRACES - ROLL-ON corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-roll-on-antitranspirant-48h-anti-traces-jaunes-et-blanches-sans-effet-carton",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — TRAITEMENT ANTI-TRANSPIRANT 48H - ANTI-TRACES - ROLL-ON",
+        "sha256": "9a5dc7e45e6f837261a9440e0598d10c0be63bd5f875cc1da13ca36e29fa19df",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-anti-transpirant-anti-trace-bille-125052.html",
+        "type": "قرينة مستقلة",
+        "title": "TRAITEMENT ANTI-TRANSPIRANT 48H - ANTI-TRACES - ROLL-ON corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0341",
+    "official_name": "SHAMPOOING ÉNERGISANT ANTI-CHUTE",
+    "brand_raw": "Vichy",
+    "category_raw": "الشعر والجسم",
+    "gtin": "03337871311292",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "93ab3313-9c83-4748-a647-8ff6fa19e380",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://alshaheera.com/en/store/products/404135/dercos-energizing-shampoo-200-ml",
+        "type": "قرينة مستقلة",
+        "title": "SHAMPOOING ÉNERGISANT ANTI-CHUTE corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871311292",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/vichy-dercos-energy-stimulatinganti-hair-loss-shampoo-with-aminexil",
+        "type": "قرينة مستقلة",
+        "title": "SHAMPOOING ÉNERGISANT ANTI-CHUTE corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-shampooing-energisant",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SHAMPOOING ÉNERGISANT ANTI-CHUTE",
+        "sha256": "17718954340853f651f23e244085f11e745b801add6ad234780bd6d8973081f5",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0364",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT 72H - ROLL-ON",
+    "brand_raw": "Vichy",
+    "category_raw": "الشعر والجسم",
+    "gtin": "03337871320362",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "1296fa24-66af-4db7-bc71-968d6e17f901",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871320362",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.beautywellnessiq.com/products/vichy-homme-extreme-control-72hr-anti-perspirant-roll-on-deodorant",
+        "type": "قرينة مستقلة",
+        "title": "DÉODORANT ANTI-TRANSPIRANT 72H - ROLL-ON corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/deodorants-homme/vichy-homme-deodorant-anti-transpirant-72heures",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — DÉODORANT ANTI-TRANSPIRANT 72H - ROLL-ON",
+        "sha256": "ccaea33e4a2b5787f8aec25425a93a5c9daec832effdbe074f70c3e47e18b5df",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0525",
+    "official_name": "Radiant Bright Underarm Serum-Cucumber & Green Tea",
+    "brand_raw": "BEESLINE",
+    "category_raw": "مستحضرات الجسم واليدين والقدمين",
+    "gtin": "05281018713556",
+    "market": "LB",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "94c5d297-0472-4d1b-8efe-2066efeecf4e",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 150 mL.",
+    "sources": [
+      {
+        "url": "https://beesline.com/en-lb/products/radiant-bright-underarm-serum-cucumber-green-tea.js",
+        "type": "الشركة المصنّعة",
+        "title": "Beesline official product catalogue — Radiant Bright Underarm Serum-Cucumber & Green Tea",
+        "sha256": "e94617b0bea1767959e417fc4399671ed53eefda14bbdb86e949a97c79b72394",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-underarm-serum-cucumber-green-tea",
+        "type": "قرينة مستقلة",
+        "title": "Radiant Bright Underarm Serum-Cucumber & Green Tea corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.elryan.com/en/beesline-radiant-bright-underarm-serum-vit-c-spray-cucumber-green-tea-150-ml-1853321.html",
+        "type": "قرينة مستقلة",
+        "title": "Radiant Bright Underarm Serum-Cucumber & Green Tea corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0526",
+    "official_name": "Radiant Bright Underarm Serum - Delays Shaving",
+    "brand_raw": "BEESLINE",
+    "category_raw": "مستحضرات الجسم واليدين والقدمين",
+    "gtin": "05281018712740",
+    "market": "LB",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "3af491ef-ab37-42d3-8add-786c0c8188da",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 150 mL.",
+    "sources": [
+      {
+        "url": "https://beesline.com/en-lb/products/radiant-bright-underarm-serum-delays-shaving.js",
+        "type": "الشركة المصنّعة",
+        "title": "Beesline official product catalogue — Radiant Bright Underarm Serum - Delays Shaving",
+        "sha256": "ab3e5933e260d1dc3fb7e0bfa45ef14b89bef9353cc46e3bfe1fee0016412dfe",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-underarm-serum-delay-shaving",
+        "type": "قرينة مستقلة",
+        "title": "Radiant Bright Underarm Serum - Delays Shaving corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.elryan.com/en/beesline-radiant-bright-underarm-serum-vit-c-spray-delays-shaving-150-ml-1853317.html",
+        "type": "قرينة مستقلة",
+        "title": "Radiant Bright Underarm Serum - Delays Shaving corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0586",
+    "official_name": "Pigmentbio Sensitive areas",
+    "brand_raw": "BIODERMA",
+    "category_raw": "العناية بالمناطق الحساسة",
+    "gtin": "03701129800096",
+    "market": "AE",
+    "size_value": "75",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "6179e5c2-5df0-4833-a131-3f785d7b092a",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 75 mL",
+    "sources": [
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/bioderma-pigmentbio-sensitive-areas.js",
+        "type": "قرينة تداول تجارية",
+        "title": "Pigmentbio Sensitive areas Iraqi catalogue",
+        "sha256": "51cddfc50c96d21c605adf0d9f07614edaa3a9b716a11c7a453cc4dc25993dc9",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.bioderma.ae/our-products/pigmentbio/sensitive-areas",
+        "type": "الشركة المصنّعة",
+        "title": "Pigmentbio Sensitive areas manufacturer market catalogue",
+        "sha256": "553de919caa921981cc7c93f3471212961fa5beccbee8671b33852fa7bd7a70b",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.bioderma.co.uk/content/bioderma/gb/en/products/product-page.html/pigmentbio-sensitive-areas.html",
+        "type": "الشركة المصنّعة",
+        "title": "Pigmentbio Sensitive areas",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0587",
+    "official_name": "Feminine Hygienic Wash",
+    "brand_raw": "BEESLINE",
+    "category_raw": "العناية بالمناطق الحساسة",
+    "gtin": "05281018007068",
+    "market": "LB",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "0d9ffc49-34b2-454e-913b-2811574dd0a9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 200 mL",
+    "sources": [
+      {
+        "url": "https://beesline.com/en-lb/products/hygienic-wash",
+        "type": "الشركة المصنّعة",
+        "title": "Feminine Hygienic Wash",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://beesline.com/en-lb/products/hygienic-wash.js",
+        "type": "الشركة المصنّعة",
+        "title": "Hygienic Wash official variant catalogue",
+        "sha256": "ad100bf4a71bf9b45edb2d405a8803b993cdbc33295dde526070799ff83a8da2",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://mohmdpharmacy.com/en/shop/401046-beesline-feminine-hygienic-intimate-wash-200ml-12759",
+        "type": "قرينة تداول تجارية",
+        "title": "Beesline 200 mL independent catalogue with exact barcode",
+        "sha256": "1a5071a3ba28a897bd61e30a8c3e26d3f6c7b7fbad20bbd80ade390445c489eb",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0886",
+    "official_name": "Lash Sensational Sky High",
+    "brand_raw": "MAYBELLINE",
+    "category_raw": "ماسكارا الرموش والحواجب",
+    "gtin": "00041554590500",
+    "market": "US",
+    "size_value": "7.2",
+    "size_unit": "mL",
+    "package_text": "Washable 801 Very Black",
+    "approval_evidence_id": "2450bd7a-09f5-4d94-a0d1-f5072471ab86",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 7.2 mL",
+    "sources": [
+      {
+        "url": "https://www.maybelline.com/eye-makeup/mascara/lash-sensational-sky-high-washable-mascara-makeup?variant=Very+Black",
+        "type": "الشركة المصنّعة",
+        "title": "Lash Sensational Sky High official variant listing",
+        "sha256": "efa2f516da1abcaa191fa538d1a05d9a8a26364c07b0cf828cd9f17d70da9474",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.target.com/p/-/A-79858546",
+        "type": "قرينة مستقلة",
+        "title": "Lash Sensational Sky High barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vitacost.com/products/maybelline-lash-sensational-sky-high-mascara-801-very-black-0-24-fl-oz-7-2-ml-104334",
+        "type": "قرينة مستقلة",
+        "title": "Lash Sensational Sky High barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0917",
+    "official_name": "The 6 Peptide Skin Booster Serum",
+    "brand_raw": "COSRX",
+    "category_raw": "كريمات ومستحضرات الوجه والتجاعيد",
+    "gtin": "08809598455658",
+    "market": null,
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "5ed8edaa-251e-4103-888a-4de5fda4d5cd",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 150 mL",
+    "sources": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0804/8974/2651/files/39_a111ad39-f3d5-48ba-8e34-cbbb34a0589e.jpg?v=1781983033",
+        "type": "صورة عبوة من متجر",
+        "title": "Vitacost COSRX back of box photo",
+        "sha256": "71871e3e660bc81a84e7b8dec65a9aeeea59f35d687c546718c858dc38d97dd2",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum",
+        "type": "الشركة المصنّعة",
+        "title": "The 6 Peptide Skin Booster Serum",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum.js",
+        "type": "الشركة المصنّعة",
+        "title": "The 6 Peptide Skin Booster Serum (Original) official variant catalogue",
+        "sha256": "cc45451293028ed0415f9087a2d2c29f6d114b028281361349e9348ae6c43e1e",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vitacost.com/products/cosrx-the-6-peptide-skin-booster-serum-5-07-fl-oz-150-ml-131351.js",
+        "type": "قرينة تداول تجارية",
+        "title": "Vitacost COSRX 150 mL variant ID",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0922",
+    "official_name": "Whitening Lifting Facial Foam",
+    "brand_raw": "BEESLINE",
+    "category_raw": "كريمات ومستحضرات الوجه والتجاعيد",
+    "gtin": "05281018881385",
+    "market": "LB",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "8c265129-32d6-4d33-84ba-633c44849e62",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 150 mL.",
+    "sources": [
+      {
+        "url": "https://beesline.com/en-lb/products/whitening-lifting-facial-foam.js",
+        "type": "الشركة المصنّعة",
+        "title": "Beesline official product catalogue — Whitening Lifting Facial Foam",
+        "sha256": "26aeef3b4ff2fa7dfe770d1de44f1fa043cd07b1f9fa3f38c425b9537c9dcecb",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-whitening-lifting-facial-foam",
+        "type": "قرينة مستقلة",
+        "title": "Whitening Lifting Facial Foam corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.elryan.com/en/whitening-lifting-facial-foam-150-ml-beesline-1255232.html",
+        "type": "قرينة مستقلة",
+        "title": "Whitening Lifting Facial Foam corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0932",
+    "official_name": "Retinol in Squalane",
+    "brand_raw": "REVOX",
+    "category_raw": "كريمات ومستحضرات الوجه والتجاعيد",
+    "gtin": "05060565103894",
+    "market": null,
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "bf6564d6-5340-4a86-894e-c80a06eb1dcf",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 30 mL.",
+    "sources": [
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-in-squalane-water-free-solution-age-control",
+        "type": "قرينة مستقلة",
+        "title": "Retinol in Squalane corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-in-squalane-water-free-solution-age-control.js",
+        "type": "قرينة مستقلة",
+        "title": "Retinol in Squalane corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.revoxb77.com/products/retinol-in-squalane.js",
+        "type": "الشركة المصنّعة",
+        "title": "REVOX B77 official product catalogue — Retinol in Squalane",
+        "sha256": "ccdce79ccd942fbd3e372c434d05a7514dc1529df8780d928339176018099809",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0933",
+    "official_name": "Marine Collagen + HA",
+    "brand_raw": "REVOX",
+    "category_raw": "كريمات ومستحضرات الوجه والتجاعيد",
+    "gtin": "05060565103870",
+    "market": null,
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "1ce2b7d9-0113-4a2e-9804-7cccfec46100",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 30 mL.",
+    "sources": [
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/revox-just-marine-collagen-ha-algae-solution",
+        "type": "قرينة مستقلة",
+        "title": "Marine Collagen + HA corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/revox-just-marine-collagen-ha-algae-solution.js",
+        "type": "قرينة مستقلة",
+        "title": "Marine Collagen + HA corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.revoxb77.com/products/marine-collagen-ha.js",
+        "type": "الشركة المصنّعة",
+        "title": "REVOX B77 official product catalogue — Marine Collagen + HA",
+        "sha256": "b8bf98b0f78d5df285996c236902d4ecf847936aad303cf01b5aaa70a63499e6",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0967",
+    "official_name": "Instant Bright Eye Cream",
+    "brand_raw": "BEESLINE",
+    "category_raw": "كريمات ومستحضرات العناية بالعين",
+    "gtin": "05281018711095",
+    "market": "LB",
+    "size_value": "15",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "16cb44fc-cc59-4f36-8deb-038a64432913",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Original IQB listing linked to the exact brand product. Exact GTIN and pack size corroborated by an independent Iraqi listing. Rounded retailer barcode fields were discarded where present. Pack: 15 mL.",
+    "sources": [
+      {
+        "url": "https://beesline.com/en-lb/products/instant-bright-eye-cream.js",
+        "type": "الشركة المصنّعة",
+        "title": "Beesline official product catalogue — Instant Bright Eye Cream",
+        "sha256": "dc7f7c6bfdaafb3fd4a09d7c8dfa752e6960243d36a4a4f7e16389b5ad19ed5c",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-instant-bright-eye-cream",
+        "type": "قرينة مستقلة",
+        "title": "Instant Bright Eye Cream corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.elryan.com/en/instant-bright-eye-cream-15-mlbeesline-1384142.html",
+        "type": "قرينة مستقلة",
+        "title": "Instant Bright Eye Cream corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0969",
+    "official_name": "RETINOL Eye Contour Gel",
+    "brand_raw": "REVOX",
+    "category_raw": "كريمات ومستحضرات العناية بالعين",
+    "gtin": "05060565103764",
+    "market": null,
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "ae49d37b-db94-49aa-815b-3b2f4b1e64c1",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 30 mL",
+    "sources": [
+      {
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-eye-gel-anti-wrinkle-concentrate-30ml.js",
+        "type": "قرينة تداول تجارية",
+        "title": "REVOX RETINOL EYE GEL ANTI-WRINKLE CONCENTRATE - 30ML local catalogue",
+        "sha256": "a8bd213aed477974b906c26e9abd9e6a625866272f2d7b53373176f1f2423de3",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.revoxb77.com/collections/retinol/products/eye-contour-gel",
+        "type": "الشركة المصنّعة",
+        "title": "RETINOL Eye Contour Gel",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.revoxb77.com/products/eye-contour-gel.js",
+        "type": "الشركة المصنّعة",
+        "title": "RETINOL Eye Contour Gel official catalogue",
+        "sha256": "2d6201e330905f0707868ca670ef2115e53338c3bb5ec7c8610e68ea9734f26a",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "IQB-0974",
+    "official_name": "Benefiance Wrinkle Smoothing Eye Cream",
+    "brand_raw": "SHISEIDO SKINCARE",
+    "category_raw": "كريمات ومستحضرات العناية بالعين",
+    "gtin": "00768614208570",
+    "market": "US",
+    "size_value": "15",
+    "size_unit": "mL",
+    "package_text": "Benefiance Eye Cream",
+    "approval_evidence_id": "5073e976-1af6-436d-9254-618d2cd74db1",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Existing V3 scope and evidence reviewed under V4. 15 mL",
+    "sources": [
+      {
+        "url": "https://eu.fragrance.com/en/shiseido-benefiance-wrinkle-smoothing-eye-cream-15-ml-1595",
+        "type": "قرينة مستقلة",
+        "title": "Benefiance Wrinkle Smoothing Eye Cream barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://shop.ethosprofumerielauda.com/products/shiseido-wrinkle-smoothing-eye-cream.js",
+        "type": "قرينة مستقلة",
+        "title": "Benefiance Wrinkle Smoothing Eye Cream barcode/variant corroboration",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.shiseido.com/us/en/benefiance-wrinkle-smoothing-eye-cream-0768614208570.html",
+        "type": "الشركة المصنّعة",
+        "title": null,
+        "sha256": null,
+        "verified_on": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03215662980011",
+    "official_name": "Gel nettoyant assainissant",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03215662980011",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "3a0825ea-c67d-4123-b2d9-76d5c410ebfe",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3215662980011",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/gel-nettoyant-assainissant",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — Gel nettoyant assainissant",
+        "sha256": "cd0fa59fd5b6f525e2c2f7c641562cc14584bd980b523e5bf73e5463fbd31520",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337871318895",
+    "official_name": "GEL DE RASAGE ANTI-IRRITATIONS - SENSI SHAVE",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337871318895",
+    "market": "FR",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "77cea09c-62b9-4432-8c68-1a6b6059ed6c",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871318895",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/cremes-a-raser/vichy-homme-sensi-shave-gel-de-rasage-anti-irritations",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — GEL DE RASAGE ANTI-IRRITATIONS - SENSI SHAVE",
+        "sha256": "644252835c981a96036a1175d15160c5cac15757951b1edd5119318406db216d",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337871320331",
+    "official_name": "Déodorant ultra-frais - Aérosol",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337871320331",
+    "market": "FR",
+    "size_value": "100",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "41b809f1-8b9d-43b8-b457-d1615ea87fed",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 100 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871320331",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/deodorants-homme/vichy-homme-deodorant-ultra-frais-aerosol",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — Déodorant ultra-frais - Aérosol",
+        "sha256": "d116281f649e692de85183013ce8ef7ff6a23988fce7bb11e8520c9600be2e73",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337871322502",
+    "official_name": "CRÈME DE NUIT H.A. ANTI-RIDES RAFFERMISSANTE",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337871322502",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "2d097f52-ea08-40de-89a6-7c9f1808f61c",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871322502",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-creme-de-nuit-anti-rides-raffermissante-ha",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — CRÈME DE NUIT H.A. ANTI-RIDES RAFFERMISSANTE",
+        "sha256": "8938346fa0e1219cc4895a008174732b3eeaddc90faca8ce974236e4b9997c6e",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337871322595",
+    "official_name": "Déodorant 24H toucher sec – Roll-on",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337871322595",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "8d4fdd03-fe51-4dce-86d4-b82be1456efd",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871322595",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-deodorant-roll-on-24heures-toucher-sec",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — Déodorant 24H toucher sec – Roll-on",
+        "sha256": "ad5c2c2a53da95f1613c7367b0a8f612946d5449d3260b53612b4eaba71b2ea2",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-24h-toucher-sec-sans-sels-d-aluminium-113019.html",
+        "type": "قرينة مستقلة",
+        "title": "Déodorant 24H toucher sec – Roll-on corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337871323332",
+    "official_name": "SOIN YEUX H.A. ANTI-RIDES RAFFERMISSANT",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337871323332",
+    "market": "FR",
+    "size_value": "15",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "1441d804-e25d-435f-86b6-18a806a5cf92",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 15 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337871323332",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/liftactiv-soin-yeux-ha-anti-rides-raffermissant",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SOIN YEUX H.A. ANTI-RIDES RAFFERMISSANT",
+        "sha256": "21075ed71004d22722089a24abc3561371d8b7616b5c9540539601d87a650021",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875486736",
+    "official_name": "SHAMPOOING ULTRA-APAISANT - CHEVEUX SECS OU COLORÉS",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875486736",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "6e18d38b-c334-4a37-bfc8-7a837fab7061",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875486736",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/dercos-shampooing-ultra-apaisant-cuirs-chevelus-sensibles-et-cheveux-secs",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SHAMPOOING ULTRA-APAISANT - CHEVEUX SECS OU COLORÉS",
+        "sha256": "b4787d6fd53589cbcb0a2679910cca1df08a7e2c0ed6562259e3e382bb7edc12",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875553155",
+    "official_name": "Déodorant Minéral - Aérosol",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875553155",
+    "market": "FR",
+    "size_value": "125",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "66ecb237-3595-41ab-acc0-2a6be65b81a7",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. The contributed pack amount is inconsistent or describes another unit. Official pack size independently confirmed at the linked corroborating source; contributed size was not used. Pack: 125 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875553155",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-deodorant-mineral-aerosol",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — Déodorant Minéral - Aérosol",
+        "sha256": "882b926bdd901ee2f3ea03b14dce6dab3f51a730923c35a2ed2133afe7a87249",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-mineral-48h-aerosol-179112.html",
+        "type": "قرينة مستقلة",
+        "title": "Déodorant Minéral - Aérosol corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875597197",
+    "official_name": "Gel Moussant",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875597197",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "017240c5-8543-4bd5-a98b-5dc4d87f5314",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 236 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875597197",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/gel-moussant",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Gel Moussant",
+        "sha256": "f8f65302716a55040de70811cac7cec4b2b59e7a362b0e3682e5674f96b0feee",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-gel-moussant-185501.html",
+        "type": "قرينة مستقلة",
+        "title": "Gel Moussant corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875647212",
+    "official_name": "SOIN GLOBAL HYDRATANT ANTI-ÂGE - STRUCTURE FORCE",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875647212",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "fff4c9bb-4340-4baa-94df-d1d4f4b669b5",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875647212",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/cremes-pour-le-visage/vichy-homme-soin-global-hydratant-anti-age-structure-force",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SOIN GLOBAL HYDRATANT ANTI-ÂGE - STRUCTURE FORCE",
+        "sha256": "9a79dba1cac3766b4c829bf6c4bcfd2dd074ed5338d73077da021122500e4716",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875660617",
+    "official_name": "SOIN QUOTIDIEN DOUBLE CORRECTION",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875660617",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "e84b0f1f-7183-4943-8e7f-007a666dce06",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875660617",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/soin-double-correction-normaderm-phytosolution",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SOIN QUOTIDIEN DOUBLE CORRECTION",
+        "sha256": "5b0fc9dc344e9adb7f49648cc5cbeabf349e36991ee8d1c4e3f967875624fa3e",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875663083",
+    "official_name": "GEL NETTOYANT PURIFIANT INTENSE",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875663083",
+    "market": "FR",
+    "size_value": "400",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "2a1ad773-cfc7-4d93-9a62-7a37d7514965",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 400 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://alshaheera.com/en/store/products/328962/normaderm-intensive-purifying-gel-400-ml",
+        "type": "قرينة مستقلة",
+        "title": "GEL NETTOYANT PURIFIANT INTENSE corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875663083",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — GEL NETTOYANT PURIFIANT INTENSE",
+        "sha256": "f3b9bc19bce716924953c3e74dc6e301ca60806ef9f5e27ca67f7d4abfe12c23",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875722520",
+    "official_name": "COLLAGEN SPECIALIST 16 Crème de nuit",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875722520",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "40d4a009-db46-4778-b8a1-0ff6433d0fb6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875722520",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-collagen-specialist-16-night-cream",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — COLLAGEN SPECIALIST 16 Crème de nuit",
+        "sha256": "5ef79893b3d1a25b16ff69445fd505a47c88643b39e4759aa39464524f254831",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875787222",
+    "official_name": "SHAMPOOING PSOLUTION",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875787222",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "f4e7e08b-8e59-4bdb-b651-3be169ba7451",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875787222",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-psolution",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — SHAMPOOING PSOLUTION",
+        "sha256": "0bbad4cdff8331e5dc221e63eb12f03a1e4214ca078e33126aa1de1d38fca3af",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875814652",
+    "official_name": "Crème Hydratante Visage SPF50",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875814652",
+    "market": "FR",
+    "size_value": "52",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "0e1595b3-61b9-43a3-b098-ce2d05a7f3b8",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 52 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875814652",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage-spf50",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Crème Hydratante Visage SPF50",
+        "sha256": "d3635014b3ae8143fa2ae9405ae38ba1721854af5e86f0a9458a59e88989b63f",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-spf-50-creme-hydratante-visage-245833.html",
+        "type": "قرينة مستقلة",
+        "title": "Crème Hydratante Visage SPF50 corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875831888",
+    "official_name": "CRÈME BOOST D’HYDRATATION 72H",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875831888",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "7748ee4b-aace-4335-a1f5-0ee09c31aba3",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. The contributed pack amount is inconsistent or describes another unit. Official pack size independently confirmed at the linked corroborating source; contributed size was not used. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875831888",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.elryan.com/en/mineral-89-72h-moisture-boosting-cream-50-ml-vichy-1404119.html",
+        "type": "قرينة مستقلة",
+        "title": "CRÈME BOOST D’HYDRATATION 72H corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/creme-boost-d-hydratation-72h-mineral-89",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — CRÈME BOOST D’HYDRATATION 72H",
+        "sha256": "81272acd8a209ef8804f5c6697ed8f87766ef5b9a6a9de78445efa56c725517a",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875840620",
+    "official_name": "Crème Hydratante Visage SPF30",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875840620",
+    "market": "FR",
+    "size_value": "52",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "9c8ff4bd-213d-45f7-9d44-4f647acccce6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 52 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875840620",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage-spf30",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Crème Hydratante Visage SPF30",
+        "sha256": "a9da407566279d526410b69df478599f9706962cc640ac8a078b2910f3f79fd7",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-spf-30-creme-hydratante-visage-243116.html",
+        "type": "قرينة مستقلة",
+        "title": "Crème Hydratante Visage SPF30 corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875895781",
+    "official_name": "FLUIDE QUOTIDIEN BOOST D HYDRATATION 72H SPF 50+",
+    "brand_raw": "Vichy",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03337875895781",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "e427c1c2-ec21-4a0f-8c39-7b3dab43e0f6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875895781",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/fluide-quotidien-boost-d-39-hydratation-72h-spf-50-mineral-89",
+        "type": "الشركة المصنّعة",
+        "title": "Vichy official product catalogue — FLUIDE QUOTIDIEN BOOST D HYDRATATION 72H SPF 50+",
+        "sha256": "639965904ac3ae5fe2da9be71c71c87dc15feba349ceed244c8d5e65ac9b7c1f",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875904285",
+    "official_name": "Lait Hydratant Intensif",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875904285",
+    "market": "FR",
+    "size_value": "236",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "69e53c58-b968-4b44-8429-1d248648418d",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 236 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875904285",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/hydratants/lait-hydratant-intensif",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Lait Hydratant Intensif",
+        "sha256": "3c71d7a46b5ebfb39bc891d2c2dd356c73e57bf53e2ed03229ba1712a7fe25a4",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-lait-hydratant-intensif-257752.html",
+        "type": "قرينة مستقلة",
+        "title": "Lait Hydratant Intensif corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875923859",
+    "official_name": "Gel Moussant Anti-Imperfections",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875923859",
+    "market": "FR",
+    "size_value": "473",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4c7dbbbc-66cc-4e1d-808d-cb895f5fe761",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 473 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875923859",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/gel-moussant-anti-imperfections",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Gel Moussant Anti-Imperfections",
+        "sha256": "2690f03eb86185432c2a36ae75201bdef83077ef797cd51a52d9fc89116d3bfe",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-gel-moussant-anti-imperfection-235086.html",
+        "type": "قرينة مستقلة",
+        "title": "Gel Moussant Anti-Imperfections corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875945622",
+    "official_name": "Fluide Invisible Toucher Sec SPF50+ Haute Protection",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875945622",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "a4c8b686-6731-4727-a2a6-494fc30b7cd6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875945622",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/soins-solaires/fluide-invisible-toucher-sec",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Fluide Invisible Toucher Sec SPF50+ Haute Protection",
+        "sha256": "22c53631e49de7a8eab79bffebdf8773da57c3e310384dfab7835449840b86c5",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.vidal.fr/parapharmacie/cerave-solaire-spf-50-fluide-invisible-toucher-sec-265827.html",
+        "type": "قرينة مستقلة",
+        "title": "Fluide Invisible Toucher Sec SPF50+ Haute Protection corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03337875945738",
+    "official_name": "Lait Solaire Invisible Hydratant SPF50+ Haute Protection",
+    "brand_raw": "CeraVe",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03337875945738",
+    "market": "FR",
+    "size_value": "177",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "9f1b9b1a-2ff1-4a76-b3e2-4139121bd1b5",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 177 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3337875945738",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cerave.fr/nos-produits/soins-solaires/lait-solaire-spf50",
+        "type": "الشركة المصنّعة",
+        "title": "CeraVe official product catalogue — Lait Solaire Invisible Hydratant SPF50+ Haute Protection",
+        "sha256": "87c86fa60ad99037425ea0093586253d59e19b7753acadd9820da584805c509b",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542525671",
+    "official_name": "Shampooing Nutrition Intense Pure Huile d’Avocat & Beurre de Karité",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03600542525671",
+    "market": "FR",
+    "size_value": "300",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4d461e08-7d6c-46e8-ac41-331ef93e55c6",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Size independently corroborated by the cited listing. Pack: 300 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542525671",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/a-lhuile-davocat-et-beurre-de-karite/shampooing",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — Shampooing Nutrition Intense Pure Huile d’Avocat & Beurre de Karité",
+        "sha256": "8565e1229a859f7dfae515174d0d5aff5cac5041b8d47907fa369c591ffa16c0",
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.lidl.fr/static/assets/Liste_des_produits_compares_16052024-998264.pdf#page=19",
+        "type": "قرينة مستقلة",
+        "title": "Shampooing Nutrition Intense Pure Huile d’Avocat & Beurre de Karité corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542525688",
+    "official_name": "SHAMPOOING À L'HUILE D'ARGAN ET CRANBERRY",
+    "brand_raw": "Garnier",
+    "category_raw": "البشرة والوجه",
+    "gtin": "03600542525688",
+    "market": "FR",
+    "size_value": "300",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "3cee7b94-7c45-4711-b9dd-659a13809011",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 300 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542525688",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.auchan.fr/garnier-ultra-doux-shampoing-couleur-pour-cheveux-colores-ou-meches-a-l-huile-d-argan-et-cranberry/pr-C1619768",
+        "type": "قرينة مستقلة",
+        "title": "SHAMPOOING À L'HUILE D'ARGAN ET CRANBERRY corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/a-lhuile-dargan-et-de-cranberry/shampooing",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — SHAMPOOING À L'HUILE D'ARGAN ET CRANBERRY",
+        "sha256": "016a8929f5ab6cbc1081476f085eabd9c5faa8f4ded6616f2d715678c7851363",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542525800",
+    "official_name": "Shampooing Réparation Intense Érable Guérisseur",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03600542525800",
+    "market": "FR",
+    "size_value": "300",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "07041d24-6f45-46b8-af7f-fdaac34f72df",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 300 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542525800",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/erable-guerisseur/shampooing-reparation-intense",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — Shampooing Réparation Intense Érable Guérisseur",
+        "sha256": "e9a97debdbced48157150723718f3e5b6d3363aa8d85c8c99e715c689620eb53",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542525817",
+    "official_name": "Après-Shampooing Érable Guérisseur",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية بالشعر",
+    "gtin": "03600542525817",
+    "market": "FR",
+    "size_value": "250",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "96993c9c-f4d3-47f4-b44e-25b4970f7085",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Size corroborated by independently listed pack with the same GTIN. Pack: 250 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542525817",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/erable-guerisseur/apres-shampooing-reparation-intense",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — Après-Shampooing Érable Guérisseur",
+        "sha256": "37f27858221da5a9e03376ca38810430d98d479f57191992885f7077c5104a20",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542572194",
+    "official_name": "APRÈS-SHAMPOOING INFUSION D’EAU DE RIZ & AMIDON",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03600542572194",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "aba9b5f8-c4bc-4d32-90c9-2b5c113772d7",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542572194",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/eau-de-riz-amidon/apres-shampooing-infusion-d-eau-de-riz-et-amidon",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — APRÈS-SHAMPOOING INFUSION D’EAU DE RIZ & AMIDON",
+        "sha256": "3e8c4099c2748503aa231e30213754917b95267f72338c2d8304126e73d48533",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-03600542586085",
+    "official_name": "Gel Nettoyant Booster D'Éclat Vitamine C",
+    "brand_raw": "Garnier",
+    "category_raw": "العناية الشخصية",
+    "gtin": "03600542586085",
+    "market": "FR",
+    "size_value": "250",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4c47fd45-f903-4be5-bac6-33cfe278668e",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 250 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/3600542586085",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/gel-nettoyant-booster-d-eclat-a-la-vitamine-c",
+        "type": "الشركة المصنّعة",
+        "title": "Garnier official product catalogue — Gel Nettoyant Booster D'Éclat Vitamine C",
+        "sha256": "f74faea0047496c3d8ef46145f70abd6745f4d458aff1945f30b157db3229778",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808130573",
+    "official_name": "GEL DOUCHE HOMME PEAU SENSIBLE",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808130573",
+    "market": "FR",
+    "size_value": "250",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "f30626da-4d02-43a5-aeea-6b48afca27b9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 250 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808130573",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/gel-douche-homme-peau-sensible-40058081305730040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — GEL DOUCHE HOMME PEAU SENSIBLE",
+        "sha256": "cf92fcc0cb0bbbfc7e4d3ddbf05f43d698e20f1039ad798dec9351407ed0e2da",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808181377",
+    "official_name": "SOIN DE JOUR MATIFIANT",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808181377",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "358f6cdc-6b6d-4431-a54f-d9389ea18ac9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808181377",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-de-jour-matifiant-40058081813770040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN DE JOUR MATIFIANT",
+        "sha256": "ea1ae5c340afa62ed34ecd67cdf1ea8fb1abdcc5a3a65ec014a764adaf643d95",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808221851",
+    "official_name": "BAUME APRÈS RASAGE HOMME PEAU SENSIBLE 24H",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808221851",
+    "market": "FR",
+    "size_value": "100",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "9e111e26-5c1d-4081-8927-3f4acd5c66b4",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 100 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808221851",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/baume-apr%c3%a8s-rasage-homme-peau-sensible-24h-40058082218510040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — BAUME APRÈS RASAGE HOMME PEAU SENSIBLE 24H",
+        "sha256": "9f18e0417a87c906c7ded976994819328a48ab4646ec459f57e08557a7fe7999",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808223039",
+    "official_name": "Gel à raser Hydrocare",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808223039",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "d06c5941-3723-47f7-9125-5cf32eab3ecb",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808223039",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/gel-%c3%a0-raser-hydrocare-40058082230390040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — Gel à raser Hydrocare",
+        "sha256": "b3f806947a20ffca5328e3471ba2c75403d0d1ee99b861e74fc40c698b553f74",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808223855",
+    "official_name": "CRÈME HYDRATANTE ANTI FATIGUE ACTIVE ENERGY",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808223855",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "c41bee4a-673a-4527-a61b-b89cd0dacd62",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808223855",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-hydratante-anti-fatigue-active-energy-40058082238550040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — CRÈME HYDRATANTE ANTI FATIGUE ACTIVE ENERGY",
+        "sha256": "9ae4682441a94c7d4544e7f5c8f2c1be67bc4938414f4365f70915702f7c93b5",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808801497",
+    "official_name": "GEL ANTI-AGE HYALURON HYDRATANT HOMME",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808801497",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "8169c01b-57df-45fd-8ce6-6987955be08b",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808801497",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/gel-anti-age-hyaluron-hydratant-homme-40058088014970040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — GEL ANTI-AGE HYALURON HYDRATANT HOMME",
+        "sha256": "2971f309d485bc106b8914a3351d9f633ff46c923284cfe009850517d143e04b",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808890576",
+    "official_name": "NIVEA SOFT CRÈME SENSATION FRAICHEUR VISAGE CORPS & MAINS",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808890576",
+    "market": "FR",
+    "size_value": "75",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "cd23d939-b5e2-446e-a1f0-3265fb3ded63",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 75 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808890576",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/creme-multiusage-hydratante-40058088905760040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — NIVEA SOFT CRÈME SENSATION FRAICHEUR VISAGE CORPS & MAINS",
+        "sha256": "e6af97f73d515f8eb8faded9dd80cf74c5fbfc788b19909ad68a7768912f10f0",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808899296",
+    "official_name": "DOUCHE SOIN CRÈME CARE",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808899296",
+    "market": "FR",
+    "size_value": "500",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "24a3bc46-b5de-457c-9f33-5486c5a0c8e5",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 500 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808899296",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/douche-soin-cr%c3%a8me-care-40058088992960040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DOUCHE SOIN CRÈME CARE",
+        "sha256": "331fa70d7d1ec456c627502041cc557adc17b4e82126a850a334ea4eb3af9b9b",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808930449",
+    "official_name": "SOIN DE JOUR APAISANT SPF15",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808930449",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "89bcf87a-ab45-4fd0-b85e-9ca40a917223",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808930449",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-de-jour-apaisant-spf15-40058089304490040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN DE JOUR APAISANT SPF15",
+        "sha256": "37608ef321d97378ec00f69327abe924696422f99b534e454f6c491e26f78439",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005808966875",
+    "official_name": "SOIN DE NUIT REGENERANT Q10 ANTI-RIDES POWER",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005808966875",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "c4bcb60a-c3d3-44e7-b21b-32d9c4382f95",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005808966875",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-de-nuit-regenerant-q10-anti-rides-power-40058089668750040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN DE NUIT REGENERANT Q10 ANTI-RIDES POWER",
+        "sha256": "bca82e59df52a952b9900ed62854d9548ce61d6d5eb85de3d1c8684b2d7c0093",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900192479",
+    "official_name": "SOIN DE JOUR EXTRA FERMETÉ Q10 ANTI-RIDES POWER SPF 30",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900192479",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "e7123b3a-ceda-4a86-8c26-482c11c0b0b9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900192479",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-de-jour-extra-fermete-q10-anti-rides-power-spf-30-40059001924790040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN DE JOUR EXTRA FERMETÉ Q10 ANTI-RIDES POWER SPF 30",
+        "sha256": "c5656b3e818b4105e57488a621269fdcf48f38bfef269d70e9785a34b17b7a18",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900242914",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY PROTECT & CARE 72H",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900242914",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "89ea3178-1e68-46b1-800a-7dad7e0e3d84",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900242914",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-femme-spray-protect-and-care-72h-40059002429140040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY PROTECT & CARE 72H",
+        "sha256": "7204f12fef5f364540e5c9653696a98a4596d9e80cfc805b44076cdbb53789f3",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900363756",
+    "official_name": "SPRAY SOLAIRE COLORÉ PROTECT & HYDRATE KIDS FPS 50+",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900363756",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "6199d8c4-5e32-401f-91c8-38d1622f92ae",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900363756",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/spray-solaire-colore-protect-and-hydrate-kids-fps-50plus-40059003637560040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SPRAY SOLAIRE COLORÉ PROTECT & HYDRATE KIDS FPS 50+",
+        "sha256": "027ee8e7f4b7e074931073d2c3e3a412341eb7360d4a7d37ceb347741cf025f8",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900485120",
+    "official_name": "EAU MICELLAIRE APAISANTE PEAUX SENSIBLES",
+    "brand_raw": "NIVEA",
+    "category_raw": "البشرة والوجه",
+    "gtin": "04005900485120",
+    "market": "FR",
+    "size_value": "400",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "8e583bab-5500-452a-943b-0ae0a7e7e561",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Catalogue market limited to FR. Pack: 400 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900485120",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/eau-micellaire-apaisante-peaux-sensibles-40059004851200040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — EAU MICELLAIRE APAISANTE PEAUX SENSIBLES",
+        "sha256": "92bca37ce3d328eaf9ce4257f25612fd562d23e8ac6d0fd4f12d9ab48ad5590c",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900516893",
+    "official_name": "DÉMAQUILLANT YEUX ECLAT WATERPROOF",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900516893",
+    "market": "FR",
+    "size_value": "125",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "7b67db4d-54b0-4f7b-bd6e-af7a94524348",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 125 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900516893",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/demaquillant-yeux-ultra-sensible-40059005168930040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DÉMAQUILLANT YEUX ECLAT WATERPROOF",
+        "sha256": "75323636955b923445a8c4becc958cb1d2835cb535fda16b0b51ba15987ad97c",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900545589",
+    "official_name": "SOIN DE NUIT APAISANT Q10 ANTI-RIDES SENSITIVE",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900545589",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "2c949eab-1c88-4ec7-9691-8d31d80d3c4c",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900545589",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-de-nuit-apaisant-q10-anti-rides-sensitive-40059005455890040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN DE NUIT APAISANT Q10 ANTI-RIDES SENSITIVE",
+        "sha256": "55f76c18acd1f2b63a9384ddf111d25ab2c2b0113d24a8bf1313d5f0a5193272",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900573032",
+    "official_name": "TONIQUE DOUCEUR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900573032",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "49671bac-7c91-4389-a0f8-9588edb3ae48",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900573032",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/tonique-douceur-40059005730320040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — TONIQUE DOUCEUR",
+        "sha256": "05fe30148952e9a4ed9d6741b6b4debf3ae21c7c450ca40f4f22358e1a62cc8a",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900573209",
+    "official_name": "SOIN JOUR FRAICHEUR PEAUX NORMALES SPF15",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900573209",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "cac8ff88-4593-4376-92ff-a8b4aceba7f7",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900573209",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-jour-fraicheur-peaux-normales-spf15-40059005732090040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN JOUR FRAICHEUR PEAUX NORMALES SPF15",
+        "sha256": "f46d84922c4cd4b9026cb27aa67c2616c667ac3c261045d1e8c1626f14a57b7c",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900573230",
+    "official_name": "DÉMAQUILLANT YEUX EFFICACITÉ WATERPROOF",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900573230",
+    "market": "FR",
+    "size_value": "125",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "ad192d82-b18d-4233-8b11-61855fe0bfcb",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 125 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900573230",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/demaquillant-yeux-sensibles-40059005732300040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DÉMAQUILLANT YEUX EFFICACITÉ WATERPROOF",
+        "sha256": "84ba7b5f3ea8760aba9913a1677e22b875e0ba2a92e0e504dc2e6a957edcf4db",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900573285",
+    "official_name": "SOIN JOUR DOUCEUR PEAUX SECHES SPF15",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900573285",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "e90769a3-3441-4261-b5f5-2a6a61e2ef71",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900573285",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-jour-douceur-peaux-seches-spf15-40059005732850040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN JOUR DOUCEUR PEAUX SECHES SPF15",
+        "sha256": "77964725e01061e25f5ab8b5e3e059511a5a39e5b9f38d62cbe7f5a168f9f4f9",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900597243",
+    "official_name": "LAIT SOLAIRE SENSITIVE PROTECTION IMMÉDIATE FPS 50+",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900597243",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "bafd200b-f00d-4d1b-84ea-4831a8239a16",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900597243",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/lait-solaire-sensitive-protection-immediate-fps-50plus-40059005972430040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — LAIT SOLAIRE SENSITIVE PROTECTION IMMÉDIATE FPS 50+",
+        "sha256": "e4601bfc50522f311d3dca77e1ce725ed5bd772693f4eb4133933770a9465376",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900683397",
+    "official_name": "CREME NETTOYANTE DOUCEUR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900683397",
+    "market": "FR",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "5a8504ed-f8ae-4073-8f25-9d33156254c8",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900683397",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/creme-nettoyante-douceur-40059006833970040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — CREME NETTOYANTE DOUCEUR",
+        "sha256": "12ccdcf9034736d38d1f60a0ed0b342abdc478aa7c6abcc57e87796c5d40d850",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900766021",
+    "official_name": "NATURALLY GOOD SOIN ANTI-ÂGE TOUS TYPES DE PEAUX",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900766021",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4e37cee9-2ce2-4719-a1f3-aee52117be49",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900766021",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-jour-anti-age-40059007660210040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — NATURALLY GOOD SOIN ANTI-ÂGE TOUS TYPES DE PEAUX",
+        "sha256": "6fe574d7b2c48f84c02f97d441b05e8f244b8269240d912d460e616c8a25dcda",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900977953",
+    "official_name": "GEL NETTOYANT DERMA SKIN CLEAR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900977953",
+    "market": "FR",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "9b93eaea-3424-451a-809f-318f41e0ff28",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900977953",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/gel-nettoyant-derma-skin-clear-40059009779530040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — GEL NETTOYANT DERMA SKIN CLEAR",
+        "sha256": "96231e21a52d843add7ad22f1c7034d4b0807feb13a8ec86d1dabf7f51f90f44",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04005900978035",
+    "official_name": "NIVEA GOMMAGE DERMA SKIN CLEAR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04005900978035",
+    "market": "FR",
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "81d51ed9-9ef4-4e3a-8c0b-acc5e2f9bf0b",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4005900978035",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/nivea-gommage-derma-skin-clear-40059009780350040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — NIVEA GOMMAGE DERMA SKIN CLEAR",
+        "sha256": "285b714890010f62ab2499718d11fc5b6e0dae07459bbe8525384d8f1e1a2f98",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000016498",
+    "official_name": "NIVEA SÉRUM EFFET LIFTANT AU BAKUCHIOL",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000016498",
+    "market": "FR",
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "04b0f674-d694-465f-be1e-52d592aa6a18",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 30 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000016498",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/nivea-serum-effet-liftant-au-bakuchiol-40060000164980040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — NIVEA SÉRUM EFFET LIFTANT AU BAKUCHIOL",
+        "sha256": "510b23d84c683672c6c049038e58670da499daf9a609a6433f280e3543526b24",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000024141",
+    "official_name": "CRÈME VISAGE POWER 2 EN 1 ANTI-TACHES ET ANTI-ÂGE SPF30",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000024141",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "bc352d5b-a476-4523-aa30-2beb76d1613d",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000024141",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-visage-power-2-en-1-anti-taches-et-anti-%c3%a2ge-spf30-40060000241410040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — CRÈME VISAGE POWER 2 EN 1 ANTI-TACHES ET ANTI-ÂGE SPF30",
+        "sha256": "d92e63d62078cf387f2dd5074184e65321e6492855b17b030592908a7ac5ea5a",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000068145",
+    "official_name": "CRÈME CORPS ANTI-VERGETURES ET TACHES LUMINOUS 630",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000068145",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "fe1132f5-55bb-4d9a-b87b-432de2f83996",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000068145",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-corps-anti-vergetures-et-taches-luminous-630-40060000681450040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — CRÈME CORPS ANTI-VERGETURES ET TACHES LUMINOUS 630",
+        "sha256": "39bc86e108bc17df25b13228bc7f2c909aea94e6aea36c95947509820ce588e7",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000078991",
+    "official_name": "LAIT CORPS NOURRISSANT",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000078991",
+    "market": "FR",
+    "size_value": "400",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "940a981d-9f56-4ab2-8f8b-a95afe7cfa8f",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 400 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000078991",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/lait-corps-nourrissant-40060000789910040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — LAIT CORPS NOURRISSANT",
+        "sha256": "92e7ee75c679cf54ad13bfc7add5a64362f8775b8158aee4681d00bd12fdd173",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000102757",
+    "official_name": "CRÈME REPAIR & CARE PEAUX SENSIBLES",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000102757",
+    "market": "FR",
+    "size_value": "400",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "86962269-df84-4a9f-a2ac-b448f95be0f5",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 400 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000102757",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-repair-and-care-peaux-sensibles-40060001027570040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — CRÈME REPAIR & CARE PEAUX SENSIBLES",
+        "sha256": "883fd51e0cde0785bcf1f260267d4345889df1d4254ec16a45d5ff20f3f02e7b",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000123257",
+    "official_name": "SÉRUM PURIFIANT & APAISANT DERMA SKIN CLEAR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000123257",
+    "market": "FR",
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "ef620d9f-2cc6-4cdd-8fb1-264d2073df81",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 30 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000123257",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/serum-purifiant-and-apaisant-derma-skin-clear-40060001232570040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SÉRUM PURIFIANT & APAISANT DERMA SKIN CLEAR",
+        "sha256": "5aac9dc92ddcf9db11358a4cb1c27f5d76a2454d8b90fe140191c26e4283fae6",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000142258",
+    "official_name": "LAIT SOLAIRE PROTECT & HYDRATE KIDS FPS 50+",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000142258",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "df4a6d4a-f8d0-4b63-b48b-63a16f0c707d",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000142258",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/lait-solaire-protect-and-hydrate-kids-fps-50plus-40060001422580040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — LAIT SOLAIRE PROTECT & HYDRATE KIDS FPS 50+",
+        "sha256": "973e3fedd43a2a1e75b169b7554b67366dc6e71f6bb73e834b75168ca9e4fbe8",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000155913",
+    "official_name": "NIVEA SOFT DAILY UV CRÈME HYDRATANTE FPS15",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000155913",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "426305bd-5cfd-4d38-a7e9-3f097001ef1f",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000155913",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/nivea-soft-daily-uv-cr%c3%a8me-hydratante-fps15-40060001559130040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — NIVEA SOFT DAILY UV CRÈME HYDRATANTE FPS15",
+        "sha256": "adb96ab695f5f4cd2ef94eb0adfa52a4f6d7175338a26a4f4203dd4ec06cadb0",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000156002",
+    "official_name": "Fluide Jour Anti UV Quotidien FPS50+ 30 ml",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000156002",
+    "market": "FR",
+    "size_value": "30",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "181cacb1-9be1-438d-8f2a-9b02a5760505",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 30 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000156002",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/fluide-jour-anti-uv-quotidien-fps50plus--30-ml-40060001560020040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — Fluide Jour Anti UV Quotidien FPS50+ 30 ml",
+        "sha256": "615cd11fe62bb5f81a787888a54e36564e76582800f3d75e60f1435cfe24b32e",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000163437",
+    "official_name": "SOIN Q10 FLUIDE ANTI-UV QUOTIDIEN FPS50 40 ML",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000163437",
+    "market": "FR",
+    "size_value": "40",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "00cc1b3f-8e8f-4e36-8d55-5e3be49235b9",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 40 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000163437",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/soin-q10-fluide-anti-uv-quotidien-fps50-40-ml-40060001634370040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — SOIN Q10 FLUIDE ANTI-UV QUOTIDIEN FPS50 40 ML",
+        "sha256": "cc2909ede31f1b06a3f43779343fddbfc885eeee3bce90b0b16a22fdd62c0e94",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000168524",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY DERMA CONTROL DEFEND",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000168524",
+    "market": "FR",
+    "size_value": "200",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "9f6842e1-4784-4f3b-a95a-bb62a5a7fed1",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 200 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000168524",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-femme-spray-derma-control-defend-40060001685240040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY DERMA CONTROL DEFEND",
+        "sha256": "6dd99988832cdf79e67df932bf214ce0b211db042899bfb3f20d4a28111cf79c",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000170886",
+    "official_name": "Gel douche soin Defend Derma Control",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000170886",
+    "market": "FR",
+    "size_value": "250",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "a8d666ee-04db-4bd0-b903-36a4b85774cc",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 250 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000170886",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/gel-douche-soin-defend-derma-control-40060001708860040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — Gel douche soin Defend Derma Control",
+        "sha256": "3eb4ae5d0891a15ff9aab4e461e476f4c77d290f61ecc5c04e675b84deda7c4d",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000172712",
+    "official_name": "EAU MICELLAIRE DERMA SKIN CLEAR",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000172712",
+    "market": "FR",
+    "size_value": "400",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "4db8d228-fab1-4034-9eb1-1ca16e141452",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 400 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000172712",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/eau-micellaire-derma-skin-clear-40060001727120040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — EAU MICELLAIRE DERMA SKIN CLEAR",
+        "sha256": "24b5a406d16bdad7ef145c2ee970d9260525528afd0f2edc1d17358e60201488",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-04006000173924",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT BILLE DERMA CONTROL DEFEND",
+    "brand_raw": "NIVEA",
+    "category_raw": "العناية الشخصية",
+    "gtin": "04006000173924",
+    "market": "FR",
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "b239f628-c552-49f0-aaaa-37189fa2293d",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN, French commercial identity and pack checked against the direct brand product page and a matching existing-catalogue lead. No Iraqi-market or formula approval. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL).",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/4006000173924",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-bille-derma-control-defend-40060001739240040.html",
+        "type": "الشركة المصنّعة",
+        "title": "NIVEA official product catalogue — DÉODORANT ANTI-TRANSPIRANT BILLE DERMA CONTROL DEFEND",
+        "sha256": "65d8fe4363bdd05502a9da0b69b98c43d1675ea86fbd26389c70984b3dc7c906",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809416470054",
+    "official_name": "BHA Blackhead Power Liquid",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809416470054",
+    "market": null,
+    "size_value": "100",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "7178d7c9-5c16-4276-8f41-126604fa3c87",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 100 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809416470054",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/bha-blackhead-power-liquid.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — BHA Blackhead Power Liquid",
+        "sha256": "7e7a086b37beeed25b1504380f253ae9a70c928daac2d5160046c15d8581db2b",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809416470184",
+    "official_name": "Hyaluronic Acid Hydra Power Essence",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809416470184",
+    "market": null,
+    "size_value": "100",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "c0576323-7f6a-4bbd-b37a-c334d6cc7449",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 100 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809416470184",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/hyaluronic-acid-hydra-power-essence.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Hyaluronic Acid Hydra Power Essence",
+        "sha256": "f0537f71b66fc7851629fd717efbfed1bab1b26766fa4b4831eda232be266745",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809416470511",
+    "official_name": "Low pH Good Morning Gel Cleanser",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809416470511",
+    "market": null,
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "58c27a15-cfcf-4139-a4ef-0bd2fa9ddd6b",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809416470511",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/low-ph-good-morning-gel-cleanser.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Low pH Good Morning Gel Cleanser",
+        "sha256": "3349b4e2ed1de56142546b4477d2598c9998929d18f7aebd174d2675578c00c5",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809416471655",
+    "official_name": "Two in One Poreless Power Liquid",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809416471655",
+    "market": null,
+    "size_value": "100",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "126c140f-6aed-4663-b7c0-ce30a01c3196",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Size corroborated by independently listed pack with the same GTIN. Pack: 100 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://alshaheera.com/en/store/products/329457/two-in-one-poreless-power-liquid-100-ml",
+        "type": "قرينة مستقلة",
+        "title": "Two in One Poreless Power Liquid corroborating catalogue",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809416471655",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/two-in-one-poreless-power-liquid.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Two in One Poreless Power Liquid",
+        "sha256": "aa32e05a413c1458c470eaf514218fa3b87fe7127314c1f8d8fc7c0538cacdd6",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809598451926",
+    "official_name": "Hydrium Triple Hyaluronic Moisturizing Cleanser",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809598451926",
+    "market": null,
+    "size_value": "150",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "147edc86-351b-4494-92fe-58337d8253b7",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 150 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809598451926",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/triple-hyaluronic-moisturizing-cleanser.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Hydrium Triple Hyaluronic Moisturizing Cleanser",
+        "sha256": "950f099cbaa860b438dd4b80af3ad45a6720e842f9cf29853950eec70ae3afbe",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809598452053",
+    "official_name": "Advanced Snail Radiance Dual Essence",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809598452053",
+    "market": null,
+    "size_value": "80",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "1f7d851e-3f68-4610-ad90-32ae183121be",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 80 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809598452053",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/advanced-snail-radiance-dual-essence.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Advanced Snail Radiance Dual Essence",
+        "sha256": "3a9e3d1fd2875c263f7d831c4eff5748ace28d6647bc220176176daa67e662f8",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809598453388",
+    "official_name": "Lip Sleep - Balancium Ceramide Lip Butter Sleeping Mask",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809598453388",
+    "market": null,
+    "size_value": "20",
+    "size_unit": "g",
+    "package_text": null,
+    "approval_evidence_id": "dfee8e58-14a8-4693-81f7-49f665afee7c",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Pack: 20 g. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809598453388",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/lip-sleep-balancium-ceramide-lip-butter-sleeping-mask.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Lip Sleep - Balancium Ceramide Lip Butter Sleeping Mask",
+        "sha256": "aad58c4cd8b357b24d341d784b3b9e9c600aecf2bfc00729f4f1f50fb466eff9",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "external_ref": "OBF-08809598453661",
+    "official_name": "Salicylic Acid Daily Gentle Cleanser",
+    "brand_raw": "COSRX",
+    "category_raw": "البشرة والوجه",
+    "gtin": "08809598453661",
+    "market": null,
+    "size_value": "50",
+    "size_unit": "mL",
+    "package_text": null,
+    "approval_evidence_id": "85b547cc-f819-4cc3-b6bf-888ce3857517",
+    "last_verified_at": "2026-12-09",
+    "partial_note": "Reference Approved — commercial identity and exact catalogue GTIN. Formula, physical lot, authenticity and Iraqi registration require separate evidence. Exact GTIN and product type manually reconciled against the existing candidate. Global official COSRX catalogue; destination market left unknown. Official selected variant label explicitly states 50 mL; undifferentiated contributed quantity not used. Pack: 50 mL. Attribution: Open Beauty Facts contributors (ODbL); candidate extract, no formula promoted.",
+    "sources": [
+      {
+        "url": "https://world.openbeautyfacts.org/product/8809598453661",
+        "type": "بيانات مفتوحة مساندة",
+        "title": "Open Beauty Facts contributors — ODbL candidate source",
+        "sha256": null,
+        "verified_on": "2026-12-09"
+      },
+      {
+        "url": "https://www.cosrx.com/products/salicylic-acid-daily-gentle-cleanser.js",
+        "type": "الشركة المصنّعة",
+        "title": "COSRX official product catalogue — Salicylic Acid Daily Gentle Cleanser",
+        "sha256": "4789b0a1085930f6e55556a6101125082e6cb763625d2b3effe7728ba3ac8f8a",
+        "verified_on": "2026-12-09"
+      }
+    ]
+  }
+]

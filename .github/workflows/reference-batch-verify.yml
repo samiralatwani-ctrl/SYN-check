@@ -1,0 +1,20 @@
+name: Reviewed reference batch integrity
+on:
+  pull_request:
+    branches: [syn/cosmetics-5k]
+    paths:
+      - 'syn/data/reference-batches/**'
+      - 'syn/tools/cosmetics_5k/check_approved_batch.py'
+      - '.github/workflows/reference-batch-verify.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 syn/tools/cosmetics_5k/check_approved_batch.py
+      - run: python3 -m unittest discover -s syn/tools/cosmetics_5k -v
