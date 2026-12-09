@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Linking, View } from 'react-native';
+import { Linking, Platform, View } from 'react-native';
 import { repo } from '../data/repo';
 import type { ExploreData } from '../data/types';
 import { useI18n } from '../i18n';
@@ -8,7 +8,16 @@ import { Card, Screen } from '../ui/Screen';
 import { T } from '../ui/T';
 import { usePalette } from '../ui/theme';
 
-const registryUrl = 'https://syn-check-iphone.samiralatwani.chatgpt.site/product-search/';
+const registryPath = '/product-search/';
+const registryUrl = 'https://syn-check-iphone.samiralatwani.chatgpt.site' + registryPath;
+
+function openRegistry() {
+  if (Platform.OS === 'web') {
+    window.location.assign(registryPath);
+    return;
+  }
+  void Linking.openURL(registryUrl);
+}
 const copy = {
   ar: {
     scope: 'مستحضرات التجميل والعناية الشخصية',
@@ -66,7 +75,7 @@ export default function Explore() {
       <Card>
         <T bold style={{ fontSize: 17 }}>{c.scope}</T>
         <T>{c.search}</T>
-        <Button title={c.open} onPress={() => void Linking.openURL(registryUrl)} />
+        <Button title={c.open} onPress={openRegistry} />
       </Card>
 
       <Card>
