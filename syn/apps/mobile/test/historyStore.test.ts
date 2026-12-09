@@ -87,6 +87,19 @@ describe('opt-in barcode history', () => {
     expect(await after).toEqual({ enabled: false, rows: [] });
   });
 
+  it('can retry the same disable after consent was revoked but deletion failed', async () => {
+    await setHistoryEnabled(true);
+    await rememberBarcode(scan);
+    storage.removeItem.mockImplementationOnce(async key => { storage.values.delete(key); });
+    storage.removeItem.mockRejectedValueOnce(new Error('deletion failed'));
+    await expect(setHistoryEnabled(false)).rejects.toThrow('deletion failed');
+    expect(await readHistorySnapshot()).toEqual({ enabled: false, rows: [] });
+    expect(storage.values.size).toBe(1);
+
+    await setHistoryEnabled(false);
+    expect(storage.values.size).toBe(0);
+  });
+
   it('recovers the queue after a failed write', async () => {
     await setHistoryEnabled(true);
     storage.setItem.mockRejectedValueOnce(new Error('write failed'));
