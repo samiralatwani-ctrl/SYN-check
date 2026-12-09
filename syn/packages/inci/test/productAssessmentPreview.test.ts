@@ -14,3 +14,44 @@ describe('product assessment preview integration',()=>{
  it('retains official serious alert separately',()=>{const r=previewProductAssessment(base,[{id:'fixture',sourceUrl:'https://example.invalid/recall',reference:'synthetic test',confirmed:true,applicableToProduct:true,current:true,kind:'recall'}]);expect(r.doNotUse).toBe(true);});
  it('never asserts authenticity',()=>expect(previewProductAssessment(base).authenticity).toBe('not_assessed'));
 });
+
+describe('eye color decision integration', () => {
+ const eye = {...base, area: 'eye_lash_brow' as const};
+ it.each(['D&C Brown No. 1', 'FD&C Green No. 3', 'D&C Green No. 6', 'D&C Orange No. 4',
+  'D&C Red No. 6', 'D&C Red No. 7', 'D&C Violet No. 2', 'FD&C Yellow No. 6'])('retains both outcomes for %s', name => {
+  const result = previewProductAssessment({...eye, ingredients: [{name, eyeColor: {colorFunction:true}}]});
+  expect(result.us.level).toBe('non_compliant');
+  expect(result.eu.level).toBe('unverified');
+  expect(result.level).toBe('caution');
+ });
+ it('uses confirmed ingredient concentration for silver nitrate', () => {
+  const result = previewProductAssessment({...eye, ingredients: [{name:'Silver nitrate', concentrationPct:4.1, eyeColor:{colorFunction:true}}]});
+  expect(result.us.level).toBe('non_compliant');
+  expect(result.eu.level).toBe('non_compliant');
+  expect(result.level).toBe('non_compliant');
+ });
+ it('retains an evidence gap at the concentration ceiling', () => {
+  const result = previewProductAssessment({...eye, ingredients: [{name:'Silver nitrate', concentrationPct:4, eyeColor:{colorFunction:true}}]});
+  expect(result.us.level).toBe('unverified');
+  expect(result.level).toBe('unverified');
+ });
+});
+
+describe('EU Annex III silver nitrate', () => {
+ const eye = {...base, area:'eye_lash_brow' as const};
+ it('identifies Annex III by exact CAS and preserves the labeling evidence gap', () => {
+  const result = previewProductAssessment({...eye, ingredients:[{name:'7761-88-8', concentrationPct:4}]});
+  expect(result.eu.level).toBe('unverified');
+  expect(result.evidence.eu).toContainEqual(expect.objectContaining({id:'EU-annex-III-48-0', kind:'gap'}));
+ });
+ it('does not adjudicate a concentration when the ingredient list is unconfirmed', () => {
+  const result = previewProductAssessment({...eye, ingredientsConfirmed:false, ingredients:[{name:'Silver nitrate', concentrationPct:4.1}]});
+  expect(result.eu.level).toBe('unverified');
+ });
+ it('keeps the US-only professional restriction separate', () => {
+  const result = previewProductAssessment({...eye, ingredients:[{name:'Silver nitrate', concentrationPct:4, eyeColor:{colorFunction:true, eyebrowOrLashDye:true, professionalOnly:false}}]});
+  expect(result.eu.level).toBe('unverified');
+  expect(result.us.level).toBe('non_compliant');
+  expect(result.level).toBe('caution');
+ });
+});

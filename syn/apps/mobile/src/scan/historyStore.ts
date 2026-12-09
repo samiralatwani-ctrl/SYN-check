@@ -8,7 +8,11 @@ function serial<T>(work:()=>Promise<T>):Promise<T>{
 }
 export const historyEnabled=()=>serial(async()=>await AsyncStorage.getItem(ENABLED)==='true');
 export const setHistoryEnabled=(enabled:boolean)=>serial(async()=>{
- if(enabled)await AsyncStorage.setItem(ENABLED,'true');
+ if(enabled){
+  // A previous disable may have revoked consent before deletion failed.
+  if(await AsyncStorage.getItem(ENABLED)!=='true')await AsyncStorage.removeItem(KEY);
+  await AsyncStorage.setItem(ENABLED,'true');
+ }
  else {await AsyncStorage.removeItem(ENABLED);await AsyncStorage.removeItem(KEY);}
 });
 async function read():Promise<HistoryEntry[]>{
