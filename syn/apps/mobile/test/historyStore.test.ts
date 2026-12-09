@@ -11,7 +11,7 @@ const storage = vi.hoisted(() => {
 });
 vi.mock('@react-native-async-storage/async-storage', () => ({ default: storage }));
 
-import { clearHistory, historyEnabled, listHistory, rememberBarcode, setHistoryEnabled } from '../src/scan/historyStore';
+import { clearHistory, historyEnabled, listHistory, readHistorySnapshot, rememberBarcode, setHistoryEnabled } from '../src/scan/historyStore';
 
 const scan = { gtin14: '05901234123457', scannedAt: '2026-12-09T10:00:00.000Z' };
 
@@ -73,6 +73,18 @@ describe('opt-in barcode history', () => {
     expect(await listHistory()).toEqual([]);
     await setHistoryEnabled(true);
     expect(await listHistory()).toEqual([]);
+  });
+
+  it('restores consent and saved rows together after a queued disable', async () => {
+    await setHistoryEnabled(true);
+    await rememberBarcode(scan);
+    const before = readHistorySnapshot();
+    const disable = setHistoryEnabled(false);
+    const after = readHistorySnapshot();
+
+    expect(await before).toEqual({ enabled: true, rows: [scan] });
+    await disable;
+    expect(await after).toEqual({ enabled: false, rows: [] });
   });
 
   it('recovers the queue after a failed write', async () => {

@@ -19,6 +19,10 @@ async function read():Promise<HistoryEntry[]>{
  const raw=await AsyncStorage.getItem(KEY);
  try{return normalizeHistory(raw?JSON.parse(raw):[]);}catch{return [];}
 }
+export const readHistorySnapshot=()=>serial(async()=>{
+ const enabled=await AsyncStorage.getItem(ENABLED)==='true';
+ return {enabled,rows:enabled?await read():[]};
+});
 export const listHistory=()=>serial(async()=>await AsyncStorage.getItem(ENABLED)==='true'?read():[]);
 export const rememberBarcode=(entry:HistoryEntry)=>serial(async()=>{
  if(await AsyncStorage.getItem(ENABLED)!=='true')return;

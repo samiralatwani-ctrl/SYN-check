@@ -2,7 +2,7 @@ import {useRef,useState,useCallback} from 'react';
 import {router,useFocusEffect} from 'expo-router';
 import {View} from 'react-native';
 import {useI18n} from '../i18n';
-import {historyEnabled,listHistory,setHistoryEnabled,clearHistory} from '../scan/historyStore';
+import {readHistorySnapshot,setHistoryEnabled,clearHistory} from '../scan/historyStore';
 import type {HistoryEntry} from '../scan/historyFormat';
 import {startBarcode} from '../scan/session';
 import {Button} from '../ui/Button';
@@ -25,9 +25,9 @@ export default function History(){
   try{
    // Revoking consent can succeed even if deleting the entries fails.
    try{await action?.();}catch{setError(true);}
-   const consent=await historyEnabled();
-   setEnabled(consent);
-   setRows(consent?await listHistory():[]);
+   const snapshot=await readHistorySnapshot();
+   setEnabled(snapshot.enabled);
+   setRows(snapshot.rows);
   }catch{
    setRows([]);
    setError(true);
