@@ -1,6 +1,6 @@
 /** Limited FDA eye-area color additive screen. No inference from ingredient presence alone. */
 export type EyeColorEvidence={confirmed:boolean;eyeArea?:boolean;colorFunction?:boolean;professionalOnly?:boolean;eyebrowOrLashDye?:boolean;viscousGel?:boolean;concentrationPct?:number;minimumAge?:number;applicationSeconds?:number;directConsumerSale?:boolean};
-const excluded:Record<string,string>={'HENNA':'73.2190','GUAIAZULENE':'73.2180','GUAI AZULENE':'73.2180','D&C BLUE NO. 4':'74.2104'};
+const excluded:Record<string,string>={'HENNA':'73.2190','GUAIAZULENE':'73.2180','GUAI AZULENE':'73.2180','D&C BLUE NO. 4':'74.2104','D&C BROWN NO. 1':'74.2151','FD&C GREEN NO. 3':'74.2203','D&C GREEN NO. 6':'74.2206','D&C ORANGE NO. 4':'74.2254','D&C RED NO. 6':'74.2306','D&C RED NO. 7':'74.2307','D&C VIOLET NO. 2':'74.2602','FD&C YELLOW NO. 6':'74.2706'};
 export function screenEyeColorUS(name:string,e:EyeColorEvidence){
  const n=name.normalize('NFKC').trim().toUpperCase().replace(/\s+/g,' ');
  const section=n==='SILVER NITRATE'?'73.2550':Object.prototype.hasOwnProperty.call(excluded,n)?excluded[n]:undefined;
