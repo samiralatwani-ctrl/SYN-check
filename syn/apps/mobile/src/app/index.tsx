@@ -51,6 +51,7 @@ export default function ScanScreen() {
 
   return (
     <Screen>
+      <Button title={lang==='ar'?'سجل الفحوصات':lang==='tr'?'Tarama geçmişi':'Scan history'} variant="ghost" disabled={busy} onPress={()=>router.push('/history')} />
       <View style={{ flexDirection: 'row', gap: 8 }}>
         {(['barcode', 'label', 'package'] as const).map((m) => {
           const enabled = m !== 'package';
