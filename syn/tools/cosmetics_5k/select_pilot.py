@@ -11,13 +11,14 @@ EYE=r'\b(eye|eyes|eyelash|eyelashes|lash|lashes|eyebrow|eyebrows|brow|mascara|ey
 SKIN=r'\b(face|facial|skin care|skincare|moisturizer|moisturiser|serum|face cream|visage|creme hydratante|soins du visage|nettoyant visage)\b'
 OTHER=r'\b(shampoo|shampoing|conditioner|hair|cheveux|lipstick|lip gloss|lip balm|rouge a levres|baume a levres|body lotion|body cream|hand cream|corps|mains|perfume|parfum|deodorant|sunscreen|sun protection|solaire|nail polish|vernis|foundation|fond de teint|makeup|maquillage)\b'
 OTHER_SPECIFIC=r'\b(hair|cheveux|shampoo|shampoing|conditioner|lip|lips|levres|lipstick|body|corps|hand|hands|mains|nail|nails|ongles|concealer|foundation|fond de teint|deodorant|perfume|parfum)\b'
+HOUSEHOLD=r'\b(wood clean(?:er|ing)|furniture polish|floor clean(?:er|ing)|laundry detergent|dishwashing liquid)\b'
 MEDICAL_EXTRA=r'\b(lice|head lice|poux|lause|laeuse|antifungal|antibiotic|ophthalmic|ophthalmologique|medicated|therapeutic)\b'
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFKD',str(s or '').casefold()) if not unicodedata.combining(c)).replace('-',' ').replace('_',' ')
 def classify(p):
     raw=p.get('raw') or {}
     s=norm(' '.join(str(x or '') for x in (p.get('categories_raw'),raw.get('categories_fr'),raw.get('main_category'),p.get('name_as_listed'))))
-    if re.search(EXCLUDE,s) or re.search(MEDICAL_EXTRA,s): return 'excluded'
+    if re.search(EXCLUDE,s) or re.search(MEDICAL_EXTRA,s) or re.search(HOUSEHOLD,s): return 'excluded'
     if re.search(EYE,s): return 'eye_lash_brow'
     if re.search(OTHER_SPECIFIC,s): return 'other'
     if re.search(SKIN,s) and re.search(r'\b(face|facial|skin|skincare|visage|peau)\b',s): return 'skin'

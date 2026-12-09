@@ -10,6 +10,10 @@ class TestPilot(unittest.TestCase):
     def test_exclude(self):
         for name in ('Eye drops','Injectable face filler','Contact lenses','Food supplement'):
             self.assertEqual(classify(p(name)),'excluded')
+    def test_household_products_with_misleading_cosmetics_categories(self):
+        self.assertEqual(classify(p('Murphy Oil Soap Multi-use Wood Cleaning Spray',categories_raw='en:face')), 'excluded')
+        self.assertEqual(classify(p('Facial cleansing oil')), 'skin')
+
     def test_scope(self):
         self.assertEqual(classify(p('Face cream')),'skin')
         self.assertEqual(classify(p('Shampoo')),'other')
