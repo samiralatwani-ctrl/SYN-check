@@ -87,7 +87,15 @@ export default function ScanScreen() {
             <Button title={t.scan.grant} onPress={requestPermission} />
           </View>
         ) : (
-          <>{!busy && <WebScanner onScan={check} labels={{start:lang==='ar'?'مسح الباركود مباشرة':lang==='tr'?'Barkodu tara':'Scan barcode',stop:lang==='ar'?'إيقاف الكاميرا':lang==='tr'?'Kamerayı durdur':'Stop camera',aim:t.scan.aim,unavailable:t.scan.noCamera,error:t.scan.error}} />}<T muted>{t.scan.noCamera}</T></>
+          !busy && <WebScanner onScan={check} labels={{
+            start:lang==='ar'?'شغّل الكاميرا لمسح الباركود':lang==='tr'?'Barkod kamerasını aç':'Open barcode camera',
+            stop:lang==='ar'?'إيقاف الكاميرا':lang==='tr'?'Kamerayı durdur':'Stop camera',
+            photo:lang==='ar'?'افحص الباركود من صورة':lang==='tr'?'Fotoğraftan barkod tara':'Scan barcode from a photo',
+            reading:lang==='ar'?'جارٍ قراءة الصورة':lang==='tr'?'Fotoğraf okunuyor':'Reading photo',
+            noBarcode:lang==='ar'?'لم يظهر باركود مقروء. جرّب صورة أوضح أو أدخل الرقم.':lang==='tr'?'Barkod okunamadı. Daha net bir fotoğraf deneyin veya numarayı girin.':'No barcode found. Try a clearer photo or enter the number.',
+            permission:lang==='ar'?'تعذّر الوصول إلى الكاميرا. اسمح بها في إعدادات الموقع في Safari، أو افحص من صورة.':lang==='tr'?'Kameraya erişilemedi. Tarayıcıda kamera izni verin veya fotoğraf kullanın.':'Camera access was blocked. Allow it in site settings or use a photo.',
+            aim:t.scan.aim,unavailable:t.scan.noCamera,error:t.scan.error,
+          }} />
         )}
         <T bold style={{ marginTop: 6 }}>{t.scan.manual}</T>
         <View style={{ flexDirection: 'row', gap: 8 }}>
