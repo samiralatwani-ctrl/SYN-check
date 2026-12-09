@@ -3,6 +3,7 @@ import {screenMercuryUS,type MercuryEvidence} from './mercuryUS';
 import {screenConditionalUS,type ConditionalContext} from './conditionalUS';
 import {screenDeclaredProhibitions} from './declaredProhibitions';
 import {regulatoryScreen,type Context} from './regulatoryScreen';
+import {normalizeName} from './parse';
 import {screenEyeIngredients,type UseArea} from './scientificScreen';
 import {assessDualReference,type SeriousAlert} from './dualReference';
 import type {Evidence,Finding} from './scaf4';
@@ -12,13 +13,40 @@ export type ProductScreenInput={
  ingredients:readonly {name:string; concentrationPct?:number; preservative?:boolean; presence?:ConditionalContext['presence']; eyeColor?:Omit<EyeColorEvidence,'confirmed'|'eyeArea'>}[];
  use:Context['use']; area:UseArea; aerosol?:boolean; mercury?:MercuryEvidence;
 };
+const miNames=new Set(['METHYLISOTHIAZOLINONE','2682-20-4','2-METHYL-2H-ISOTHIAZOL-3-ONE']);
+const mciNames=new Set(['METHYLCHLOROISOTHIAZOLINONE','26172-55-4']);
+const mixtureNames=new Set([
+ 'METHYLCHLOROISOTHIAZOLINONE/METHYLISOTHIAZOLINONE',
+ 'METHYLISOTHIAZOLINONE/METHYLCHLOROISOTHIAZOLINONE',
+ 'METHYLCHLOROISOTHIAZOLINONE (AND) METHYLISOTHIAZOLINONE',
+ '55965-84-9',
+]);
+
+const annexIIEntries=new Map([
+ ['VINYL CHLORIDE','334'],['VINYL CHLORIDE MONOMER','334'],
+ ['CHLOROFORM','366'],['HEXACHLOROPHENE','371'],
+ ['BUTYLPHENYL METHYLPROPIONAL','1666'],['LILIAL','1666'],['80-54-6','1666'],
+]);
+
 export function previewProductAssessment(p:ProductScreenInput,alerts:readonly SeriousAlert[]=[]){
  const eu:Finding[]=[],us:Finding[]=[];
  const confirmed=p.identityConfirmed===true&&p.ingredientsConfirmed===true;
+ const ingredientNames=p.ingredients.map(item=>normalizeName(item.name));
+ const mixtureLead=ingredientNames.some(name=>mixtureNames.has(name))||
+  (ingredientNames.some(name=>miNames.has(name))&&ingredientNames.some(name=>mciNames.has(name)));
+ if(mixtureLead){
+  eu.push({
+   id:'EU-annex-V-mixture-review',kind:'gap',confirmed:false,jurisdiction:'EU',effective:true,
+   sourceUrl:'https://eur-lex.europa.eu/eli/reg/2014/1003/oj',
+   reference:'Annex V entries 39 and 57; verify mixture identity, 3:1 ratio, total concentration, rinse-off use and absence of separately added MI',
+  });
+ }
  for(const [i,item] of p.ingredients.entries()){
   for(const jurisdiction of ['EU','US'] as const){
    const name=item.name.normalize('NFKC').trim().toUpperCase();
-   const r=regulatoryScreen(name,{jurisdiction,use:p.use,eyeArea:p.area==='eye_lash_brow',confirmed,preservative:item.preservative,concentrationPct:item.concentrationPct});
+   // A co-listing or compound label needs formulation evidence before selecting entry 39 or 57.
+   const mi=jurisdiction==='EU'&&miNames.has(ingredientNames[i]);
+   const r=mi&&mixtureLead?undefined:regulatoryScreen(mi?'METHYLISOTHIAZOLINONE':name,{jurisdiction,use:p.use,eyeArea:p.area==='eye_lash_brow',confirmed,preservative:item.preservative,concentrationPct:item.concentrationPct});
    const out=jurisdiction==='EU'?eu:us;
    out.push(...screenDeclaredProhibitions(name,confirmed,jurisdiction).map(f=>({...f,id:f.id+'-'+i})));
    if(jurisdiction==='US')out.push(...screenConditionalUS(name,{confirmed,aerosol:p.aerosol,presence:item.presence??'unknown'}).map(f=>({...f,id:f.id+'-'+i})));
@@ -40,17 +68,16 @@ export function previewProductAssessment(p:ProductScreenInput,alerts:readonly Se
    // Annex II entries verified against consolidated 2026-05-18 text.
    // Article 17: do not infer intentional addition from residual or unknown evidence.
    if(jurisdiction==='EU'){
-    const entries:Record<string,string>={'VINYL CHLORIDE':'334','VINYL CHLORIDE MONOMER':'334','CHLOROFORM':'366','HEXACHLOROPHENE':'371'};
-    const entry=entries[name.replace(/\s+/g,' ')];
-    if(entry && Object.prototype.hasOwnProperty.call(entries,name.replace(/\s+/g,' '))){
+    const entry=annexIIEntries.get(ingredientNames[i]);
+    if(entry){
      const established=confirmed&&item.presence==='declared';
-     out.push({id:'EU-annex-II-'+entry+'-'+i,kind:established?'violation':'gap',confirmed:established,jurisdiction:'EU',sourceUrl:'https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng',reference:'Annex II entry '+entry+'; Article 17 trace exception',effective:true});
+     out.push({id:'EU-annex-II-'+entry+'-'+i,kind:established?'violation':'gap',confirmed:established,jurisdiction:'EU',sourceUrl:entry==='1666'?'https://eur-lex.europa.eu/eli/reg/2021/1902/oj':'https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng',reference:'Annex II entry '+entry+'; Article 17 trace exception',effective:true});
     }
    }
    // Existing screening returns leads, not adjudicated legal violations.
-   if(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction'){
+   if(r&&(r.result==='potential_conflict'||r.result==='review_color_function_and_eye_restriction')){
     out.push({id:jurisdiction+'-review-'+i,kind:'caution',confirmed,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:true});
-   }else if(r.result!=='within_single_limit'&&r.result!=='not_assessed'){
+   }else if(r&&r.result!=='within_single_limit'&&r.result!=='not_assessed'){
     out.push({id:jurisdiction+'-gap-'+i,kind:'gap',confirmed:false,jurisdiction,sourceUrl:r.source??'',reference:r.reference??'',effective:false});
    }
    // Preserve legacy typo as a review lead, never infer a legal violation from it.

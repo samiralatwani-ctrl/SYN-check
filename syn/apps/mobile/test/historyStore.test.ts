@@ -83,3 +83,32 @@ describe('opt-in barcode history', () => {
     expect(await listHistory()).toEqual([scan]);
   });
 });
+
+const lookupGtin = vi.hoisted(() => vi.fn());
+vi.mock('../src/data/repo', () => ({ repo: { demo: false, lookupGtin } }));
+
+describe('re-evaluation from a saved barcode', () => {
+  it('creates a new session and uses the current reference for the saved GTIN', async () => {
+    const { startBarcode } = await import('../src/scan/session');
+    const { listHistory, setHistoryEnabled } = await import('../src/scan/historyStore');
+    const historical = { gtin: scan.gtin14, variants: [], alerts: [] };
+    const current = {
+      ...historical,
+      alerts: [{
+        authority: 'Test authority', country: 'IQ', product_text: 'Synthetic fixture',
+        lot_text: '', lot_scope: 'all_batches', decision_date: null, source_url: 'https://example.invalid/alert',
+      }],
+    };
+    lookupGtin.mockResolvedValueOnce(historical).mockResolvedValueOnce(current);
+    await setHistoryEnabled(true);
+    const initial = await startBarcode('ean13', '5901234123457');
+    const [saved] = await listHistory();
+    const rechecked = await startBarcode('unknown', saved.gtin14);
+
+    expect(lookupGtin.mock.calls).toEqual([[scan.gtin14], [scan.gtin14]]);
+    expect(rechecked.id).not.toBe(initial.id);
+    expect(initial.reference).toEqual(historical);
+    expect(rechecked.reference).toEqual(current);
+    expect(await listHistory()).toEqual([expect.objectContaining({ gtin14: scan.gtin14 })]);
+  });
+});

@@ -55,3 +55,54 @@ describe('EU Annex III silver nitrate', () => {
   expect(result.level).toBe('caution');
  });
 });
+
+describe('EU Annex V MI and MCI label evidence', () => {
+ it.each([
+  {names:['Methylchloroisothiazolinone', 'Methylisothiazolinone']},
+  {names:['Methylchloroisothiazolinone / Methylisothiazolinone']},
+  {names:['Methylisothiazolinone / Methylchloroisothiazolinone']},
+  {names:['Methylchloroisothiazolinone (and) Methylisothiazolinone']},
+  {names:['55965-84-9']},
+  {names:['26172-55-4', '2682-20-4']},
+ ])('reports a single mixture lead for $names', ({names}) => {
+  const result=previewProductAssessment({
+   ...base,use:'rinse_off',ingredients:names.map(name=>({name,preservative:true,concentrationPct:0.002})),
+  });
+  expect(result.eu.level).toBe('unverified');
+  expect(result.evidence.eu).toEqual([expect.objectContaining({
+   id:'EU-annex-V-mixture-review',kind:'gap',confirmed:false,
+  })]);
+ });
+ it('reports the mixture lead for historical listings with unconfirmed product identity', () => {
+  const result=previewProductAssessment({
+   ...base,identityConfirmed:false,ingredientsConfirmed:false,
+   ingredients:[{name:'Methylchloroisothiazolinone'},{name:'Methylisothiazolinone'}],
+  });
+  expect(result.evidence.eu).toEqual([expect.objectContaining({id:'EU-annex-V-mixture-review',kind:'gap'})]);
+ });
+ it('keeps the standalone entry for an exact MI CAS with an unrelated ingredient', () => {
+  const result=previewProductAssessment({
+   ...base,ingredients:[{name:'2682-20-4',preservative:true},{name:'Methylchloroisothiazolinone extract'}],
+  });
+  expect(result.eu.level).toBe('caution');
+  expect(result.evidence.eu[0]?.reference).toBe('Annex V entry 57');
+ });
+});
+
+describe('EU Annex II Lilial', () => {
+ it.each(['Butylphenyl Methylpropional','Lilial','80-54-6'])('recognizes the confirmed declared identity %s', name => {
+  const result=previewProductAssessment({...base,ingredients:[{name,presence:'declared'}]});
+  expect(result.eu.level).toBe('non_compliant');
+  expect(result.us.level).toBe('unverified');
+  expect(result.level).toBe('caution');
+ });
+ it('keeps an archived label or uncertain presence as an evidence gap', () => {
+  const result=previewProductAssessment({...base,identityConfirmed:false,ingredients:[{name:'Lilial',presence:'declared'}]});
+  expect(result.eu.level).toBe('unverified');
+  expect(result.evidence.eu).toEqual([expect.objectContaining({id:'EU-annex-II-1666-0',kind:'gap'})]);
+ });
+ it('does not match a substring in a different ingredient name', () => {
+  const result=previewProductAssessment({...base,ingredients:[{name:'Lilial substitute',presence:'declared'}]});
+  expect(result.evidence.eu).toEqual([]);
+ });
+});
