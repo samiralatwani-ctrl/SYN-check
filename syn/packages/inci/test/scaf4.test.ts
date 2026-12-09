@@ -1,0 +1,20 @@
+import {describe,it,expect} from 'vitest';
+import {assessScaf4,type Evidence,type Finding} from '../src/scaf4';
+const base:Evidence={jurisdiction:'EU',identityConfirmed:true,ingredientsConfirmed:true,applicableChecksComplete:true,findings:[]};
+const finding:Finding={id:'r1',kind:'violation',confirmed:true,jurisdiction:'EU',sourceUrl:'https://eur-lex.europa.eu/eli/reg/2009/1223',reference:'test fixture',effective:true};
+describe('SCAF-4 decision gates',()=>{
+ it('complete scoped screening',()=>expect(assessScaf4(base).level).toBe('compliant'));
+ it.each(['identityConfirmed','ingredientsConfirmed','applicableChecksComplete'] as const)('fails closed on %s',field=>expect(assessScaf4({...base,[field]:false}).level).toBe('unverified'));
+ it('unknown jurisdiction',()=>expect(assessScaf4({...base,jurisdiction:'unknown'}).level).toBe('unverified'));
+ it('confirmed applicable violation',()=>expect(assessScaf4({...base,findings:[finding]}).level).toBe('non_compliant'));
+ it.each([{confirmed:false},{effective:false},{jurisdiction:'US' as const},{sourceUrl:''},{reference:''},{id:''}])('rejects insufficient violation evidence %o',patch=>expect(assessScaf4({...base,findings:[{...finding,...patch}]}).level).toBe('unverified'));
+ it('does not reject unknown identity',()=>expect(assessScaf4({...base,identityConfirmed:false,findings:[finding]}).level).toBe('unverified'));
+ it('does not reject unconfirmed ingredients',()=>expect(assessScaf4({...base,ingredientsConfirmed:false,findings:[finding]}).level).toBe('unverified'));
+ const warning:Finding={...finding,id:'w1',kind:'caution'};
+ it('warning',()=>expect(assessScaf4({...base,findings:[warning]}).level).toBe('caution'));
+ it('warning retains missing data',()=>{const r=assessScaf4({...base,ingredientsConfirmed:false,findings:[warning]});expect(r.level).toBe('caution');expect(r.reasonIds).toContain('ingredients_missing')});
+ it('violation dominates warning',()=>expect(assessScaf4({...base,findings:[warning,finding]}).level).toBe('non_compliant'));
+ it('gap prevents green',()=>expect(assessScaf4({...base,findings:[{...finding,kind:'gap'}]}).level).toBe('unverified'));
+ it('no authenticity assertion',()=>expect(assessScaf4(base).authenticity).toBe('not_assessed'));
+ it('deduplicates reason IDs',()=>expect(assessScaf4({...base,findings:[finding,finding]}).reasonIds).toEqual(['r1']));
+});

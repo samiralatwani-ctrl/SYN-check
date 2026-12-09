@@ -1,0 +1,59 @@
+name: Cosmetics 5K bounded pilot
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-5k-pilot.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-5k-pilot
+  cancel-in-progress: true
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest -v test_stage test_select_pilot
+      - name: Download official OBF export
+        run: |
+          mkdir -p "$RUNNER_TEMP/cosmetics"
+          python3 syn/tools/cosmetics_5k/download_obf.py https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv "$RUNNER_TEMP/cosmetics/obf.tsv" --max-mib 512
+      - name: Inspect actual export format
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, csv, gzip, json
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'cosmetics'/'obf.tsv'
+          with p.open('rb') as f: prefix=f.read(8)
+          print('bytes:',p.stat().st_size,'signature:',prefix.hex())
+          op=gzip.open if prefix.startswith(b'\x1f\x8b') else open
+          with op(p,'rt',encoding='utf-8-sig',errors='strict',newline='') as f:
+              h=f.readline(65536)
+          if h.lstrip().startswith('<'): raise ValueError('Unexpected markup response')
+          for delim in ('\t',',',';'):
+              fields=next(csv.reader([h],delimiter=delim))
+              print('delimiter:',repr(delim),'field_count:',len(fields),'header_names:',json.dumps([x[:120] for x in fields[:100]],ensure_ascii=True))
+          PY
+      - name: Stage candidates using observed OBF schema
+        run: |
+          python3 syn/tools/cosmetics_5k/stage.py "$RUNNER_TEMP/cosmetics/obf.tsv" "$RUNNER_TEMP/cosmetics/staged" --delimiter auto
+          cat "$RUNNER_TEMP/cosmetics/staged/report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Select corrected review-only pilot cohort
+        run: |
+          python3 syn/tools/cosmetics_5k/select_pilot.py "$RUNNER_TEMP/cosmetics/staged/candidates.jsonl" "$RUNNER_TEMP/cosmetics/pilot"
+          cat "$RUNNER_TEMP/cosmetics/pilot/pilot-report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain pilot cohort and quality reports
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cosmetics-pilot-review
+          path: |
+            ${{ runner.temp }}/cosmetics/staged/report.json
+            ${{ runner.temp }}/cosmetics/obf.tsv.manifest.json
+            ${{ runner.temp }}/cosmetics/pilot/pilot.jsonl
+            ${{ runner.temp }}/cosmetics/pilot/pilot-report.json
+          retention-days: 1
+          if-no-files-found: error

@@ -1,0 +1,76 @@
+name: EU cosmetics annex inventory
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-annexes.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-annex-inventory
+  cancel-in-progress: true
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test offline importers
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest discover -v
+      - name: Retrieve dated EU consolidated regulation
+        run: |
+          mkdir -p "$RUNNER_TEMP/annexes"
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, pathlib, os, time, re
+          allowed={'publications.europa.eu','op.europa.eu','eur-lex.europa.eu','publications.europa.eu:443','op.europa.eu:443','eur-lex.europa.eu:443'}
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          url='https://publications.europa.eu/resource/celex/02009R1223-20260518'
+          deadline=time.monotonic()+90
+          for hop in range(6):
+              p=urllib.parse.urlsplit(url)
+              if p.scheme!='https' or p.netloc not in allowed: raise ValueError('Untrusted redirect destination')
+              req=urllib.request.Request(url,headers={'Accept':'application/xhtml+xml','Accept-Language':'eng'})
+              try:
+                  r=opener.open(req,timeout=max(1,min(15,deadline-time.monotonic())))
+              except urllib.error.HTTPError as e:
+                  if e.code not in (301,302,303,307,308): raise
+                  loc=e.headers.get('Location')
+                  if not loc: raise ValueError('Redirect without Location')
+                  target=urllib.parse.urlsplit(urllib.parse.urljoin(url,loc))
+                  if target.scheme not in ('http','https') or target.netloc not in allowed: raise ValueError('Untrusted redirect destination')
+                  url=urllib.parse.urlunsplit(target._replace(scheme='https'))
+                  print('Redirect',e.code,'to HTTPS host',target.netloc)
+                  if time.monotonic()>deadline: raise TimeoutError('Deadline exceeded')
+                  continue
+              with r:
+                  if r.status!=200: raise ValueError(f'Unexpected HTTP {r.status}')
+                  chunks=[]; size=0
+                  while True:
+                      if time.monotonic()>deadline: raise TimeoutError('Deadline exceeded')
+                      b=r.read(65536)
+                      if not b: break
+                      size+=len(b)
+                      if size>50000000: raise ValueError('Source exceeds size limit')
+                      chunks.append(b)
+                  data=b''.join(chunks)
+              if not re.search(rb'<table\b',data,re.I): raise ValueError('Source lacks tables')
+              pathlib.Path(os.environ['RUNNER_TEMP'],'annexes','source.html').write_bytes(data)
+              print('HTTPS download bytes:',size)
+              break
+          else: raise ValueError('Redirect limit exceeded')
+          PY
+      - name: Inventory annex tables for expert review only
+        run: |
+          python3 syn/tools/cosmetics_5k/inventory_eu_annexes.py "$RUNNER_TEMP/annexes/source.html" "$RUNNER_TEMP/annexes/extracted"
+          cat "$RUNNER_TEMP/annexes/extracted/report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain raw annex tables and source provenance
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: eu-annex-inventory-review
+          path: ${{ runner.temp }}/annexes/extracted/
+          retention-days: 7
+          if-no-files-found: error

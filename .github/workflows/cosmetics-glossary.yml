@@ -1,0 +1,37 @@
+name: EU ingredient glossary verification
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-glossary.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-glossary
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test offline importers
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest discover -v
+      - name: Retrieve official glossary with bounded download
+        run: |
+          mkdir -p "$RUNNER_TEMP/glossary"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 15 --max-time 120 --max-filesize 50000000 --output "$RUNNER_TEMP/glossary/source.html" 'https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng'
+          wc -c "$RUNNER_TEMP/glossary/source.html"
+      - name: Validate and extract numbered entries
+        run: |
+          python3 syn/tools/cosmetics_5k/import_eu_glossary.py "$RUNNER_TEMP/glossary/source.html" "$RUNNER_TEMP/glossary/extracted"
+          cat "$RUNNER_TEMP/glossary/extracted/report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain extracted names and provenance
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: eu-glossary-review
+          path: ${{ runner.temp }}/glossary/extracted/
+          retention-days: 7
+          if-no-files-found: error

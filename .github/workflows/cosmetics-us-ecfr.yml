@@ -1,0 +1,44 @@
+name: US eCFR cosmetics inventory
+on:
+  push:
+    branches: [syn/cosmetics-5k]
+    paths: ['.github/workflows/cosmetics-us-ecfr.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cosmetics-us-ecfr
+  cancel-in-progress: true
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test all offline importers
+        working-directory: syn/tools/cosmetics_5k
+        run: python3 -m unittest discover -v
+      - name: Download dated eCFR parts
+        run: |
+          mkdir -p "$RUNNER_TEMP/ecfr/source"
+          curl --compressed --header 'Accept: application/json' --fail --silent --show-error --proto '=https' --connect-timeout 10 --max-time 35 --max-filesize 1000000 --output "$RUNNER_TEMP/ecfr/source/titles.json" 'https://www.ecfr.gov/api/versioner/v1/titles.json'
+          snapshot=$(PYTHONPATH=syn/tools/cosmetics_5k python3 -c 'import json,sys; from inventory_us_ecfr import select_date; print(select_date(json.load(open(sys.argv[1]))))' "$RUNNER_TEMP/ecfr/source/titles.json")
+          echo "Title 21 source snapshot: $snapshot"
+          for part in 70 73 74 82 250 700 701 740; do
+            echo "Downloading part $part"
+            curl --compressed --header 'Accept: application/xml' --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 10 --max-time 35 --max-filesize 10000000 --output "$RUNNER_TEMP/ecfr/source/$part.xml" "https://www.ecfr.gov/api/versioner/v1/full/$snapshot/title-21.xml?part=$part"
+            test -s "$RUNNER_TEMP/ecfr/source/$part.xml"
+            wc -c "$RUNNER_TEMP/ecfr/source/$part.xml"
+          done
+      - name: Extract regulatory sections for review only
+        run: |
+          python3 syn/tools/cosmetics_5k/inventory_us_ecfr.py "$RUNNER_TEMP/ecfr/source" "$RUNNER_TEMP/ecfr/extracted"
+          cat "$RUNNER_TEMP/ecfr/extracted/report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain section inventory and provenance
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: us-ecfr-review
+          path: ${{ runner.temp }}/ecfr/extracted/
+          retention-days: 7
+          if-no-files-found: error
