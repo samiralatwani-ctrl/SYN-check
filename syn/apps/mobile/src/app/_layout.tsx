@@ -7,7 +7,7 @@ import { T } from '../ui/T';
 import { font, usePalette } from '../ui/theme';
 
 function Nav() {
-  const { t } = useI18n();
+  const { t,lang } = useI18n();
   const p = usePalette();
   const headerLinks = () => (
     <View style={{ flexDirection: 'row', gap: 14, paddingHorizontal: 8 }}>
@@ -28,6 +28,7 @@ function Nav() {
         <Stack.Screen name="report/[id]" options={{ title: t.report.title }} />
         <Stack.Screen name="explore" options={{ title: t.explore.title }} />
         <Stack.Screen name="about-method" options={{ title: t.about.title }} />
+        <Stack.Screen name="history" options={{ title: lang==='ar'?'سجل الفحوصات':lang==='tr'?'Tarama geçmişi':'Scan history' }} />
         <Stack.Screen name="settings" options={{ title: t.tabs.settings }} />
       </Stack>
     </>
