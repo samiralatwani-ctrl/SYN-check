@@ -1,0 +1,28 @@
+{
+  "environment": "isolated PostgreSQL reference-slice restoration",
+  "before": {
+    "products": 1075,
+    "verified_products": 102,
+    "identity_day2": 0,
+    "gtin_variants": 100,
+    "ingredients": 115,
+    "pending_formulas": 4,
+    "approved_formulas": 0,
+    "sources": 280
+  },
+  "after": {
+    "products": 1075,
+    "verified_products": 118,
+    "identity_day2": 16,
+    "gtin_variants": 100,
+    "ingredients": 115,
+    "pending_formulas": 11,
+    "approved_formulas": 0,
+    "sources": 295
+  },
+  "replay_unchanged": true,
+  "identity_retrieval_passed": 16,
+  "pending_formulas_withheld": 7,
+  "production_modified": false,
+  "limitations": "Affected reference tables restored with captured columns and selected constraints; not a full Supabase/auth/production-clone test."
+}

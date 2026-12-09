@@ -1,0 +1,422 @@
+[
+  {
+    "external_ref": "IQB-0226",
+    "official_name": "Baby Moisturizing Cream",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-moisturizing-cream",
+    "imported": {
+      "external_ref": "IQB-0226",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Cream 8 oz (226 g)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-cream-8-oz-226-g"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0236",
+    "official_name": "Baby Moisturizing Lotion",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-moisturizing-lotion",
+    "imported": {
+      "external_ref": "IQB-0236",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Lotion 16 oz (473 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-lotion-16-oz-473-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0313",
+    "official_name": "Baby Wash & Shampoo",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-wash-shampoo",
+    "imported": {
+      "external_ref": "IQB-0313",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Body Wash & Shampoo 16 oz (473 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-body-wash-16-oz-473-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0340",
+    "official_name": "Gentle Hydrating Conditioner",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/haircare/conditioner/gentle-hydrating-conditioner",
+    "imported": {
+      "external_ref": "IQB-0340",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Gentle Hydrating Conditioner 9 oz (266 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-gentle-hydrating-conditioner"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0352",
+    "official_name": "Gentle Hydrating Shampoo",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/haircare/shampoo/gentle-hydrating-shampoo",
+    "imported": {
+      "external_ref": "IQB-0352",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Gentle Hydrating Shampoo 12 oz (355 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-gentle-hydrating-shampoo"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0248",
+    "official_name": "Balancing Air Foam Facial Cleanser",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/cleansers/air-foam-foaming-facial-cleanser",
+    "imported": {
+      "external_ref": "IQB-0248",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Balancing Air Foam Cleanser 8 oz (247 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-balancing-air-foam-cleanser"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0363",
+    "official_name": "SA Body Wash for Rough & Bumpy Skin",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/cleansers/sa-body-wash-for-rough-and-bumpy-skin",
+    "imported": {
+      "external_ref": "IQB-0363",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Sa Body Wash For Rough And Bumpy Skin 10 oz (296 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-sa-body-wash-for-rough-and-bumpy-skin"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0208",
+    "official_name": "Resurfacing Retinol Serum",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum",
+    "imported": {
+      "external_ref": "IQB-0208",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Acne Resurfacing Serum",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-acne-resurfacing-serum"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "identity_review": "pending_evidence",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "external_ref": "IQB-0851",
+    "official_name": "Double Serum Foundation",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+    "imported": {
+      "external_ref": "IQB-0851",
+      "official_name": "Double Serum",
+      "brand_raw": "CLARINS MAKE-UP",
+      "name_as_listed": "CLARINS DOUBLE SERUM FOUNDATION L1C",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/clarins-double-serum-foundation-l1c"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+    "page_sha256": "2083668c70888b9adc2d93eb869b3e7d9ed2ecaf718ac3f44a99eb04fe040656",
+    "byte_count": 317926,
+    "official_headings": [
+      "DOUBLE SERUM® Foundation: Luminous Foundation with Skincare Benefits"
+    ],
+    "formula_candidates": [
+      "AQUA/WATER/EAU. GLYCERIN. C15-19 ALKANE. CI 77891/TITANIUM DIOXIDE. CI 77492/IRON OXIDES. DIMETHICONE. DICAPRYLYL CARBONATE. LAURYL PEG-9 POLYDIMETHYLSILOXYETHYL DIMETHICONE. BUTYLENE GLYCOL. UNDECANE. PENTYLENE GLYCOL. ACRYLATES/DIMETHICONE COPOLYMER. SQUALANE. DIMETHICONE/PEG-10/15 CROSSPOLYMER. CI 77491/IRON OXIDES. TRIDECANE. PARFUM/FRAGRANCE. SODIUM CHLORIDE. SILICA. CI 77499/IRON OXIDES. FRUCTOSE. STEARALKONIUM HECTORITE. GLYCERYL CAPRYLATE. TROMETHAMINE. TOCOPHERYL ACETATE. ETHYLHEXYLGLYCERIN. TRIETHOXYCAPRYLYLSILANE. ESCIN. CARBOMER. PROPYLENE CARBONATE. ALUMINUM HYDROXIDE. ALOE BARBADENSIS LEAF JUICE POWDER. SODIUM ACETYLATED HYALURONATE. DISODIUM EDTA. CAPRYLIC/CAPRIC TRIGLYCERIDE. HYDROXYACETOPHENONE. AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT. PAPAIN. CURCUMA LONGA (TURMERIC) ROOT EXTRACT. MICA. SODIUM LACTATE. XANTHAN GUM. MUSA SAPIENTUM (BANANA) FRUIT EXTRACT. DIPROPYLENE GLYCOL. 1,2-HEXANEDIOL. CAPRYLYL GLYCOL. MARRUBIUM VULGARE EXTRACT. SODIUM CITRATE. CARAMEL. COCO-GLUCOSIDE. ALGIN. DIPSACUS SYLVESTRIS EXTRACT. PHENETHYL ALCOHOL. TOCOPHEROL. FURCELLARIA LUMBRICALIS EXTRACT. CITRIC ACID. ARBUTUS UNEDO FRUIT EXTRACT. POTASSIUM SORBATE. PALMITOYL TRIPEPTIDE-1. MARIS SAL/SEA SALT/SEL MARIN. PALMITOYL TETRAPEPTIDE-7. HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL. CI 14700/RED 4. [01M4520]"
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:42.516879+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0651",
+    "official_name": "Multi-Peptide Lash and Brow Serum",
+    "brand": "The Ordinary",
+    "market": "GB",
+    "source_url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html",
+    "imported": {
+      "external_ref": "IQB-0651",
+      "official_name": null,
+      "brand_raw": "THE ORDINARY",
+      "name_as_listed": "THE ORDINARY MULTI-PEPTIDE LASH AND BROW SERUM 5ML",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/the-ordinary-multi-peptide-lash-and-brow-serum-5ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html",
+    "page_sha256": "94343ddcb0bcecaabe5c1ef5eec7d8237326d0791bb5800cdaead74bcc65290b",
+    "byte_count": 467644,
+    "official_headings": [
+      "Promotional Terms & Conditions",
+      "Multi-Peptide Lash and Brow Serum",
+      "Multi-Peptide Lash and Brow Serum"
+    ],
+    "formula_candidates": [
+      "Aqua/Water/Eau, Glycerin, Butylene Glycol, Myristoyl Pentapeptide-17, Biotinoyl Tripeptide-1, Oligopeptide-2, Acetyl Tetrapeptide-3, Caffeine, Panthenol, Arginine, Glycine, Glycoproteins, Larix Europaea Wood Extract, Trifolium Pratense (Clover) Flower Extract, Camellia Sinensis Leaf Extract, Dextran, Maltodextrin, Zinc Chloride, Hydroxyethylcellulose, Xanthan Gum, Trisodium Ethylenediamine Disuccinate, Polysorbate 20, Sodium Metabisulfite, Salicylic Acid, Caprylyl Glycol, 1,2-Hexanediol, Sodium Benzoate, Benzoic Acid, Ethylhexylglycerin, Phenoxyethanol, Chlorphenesin."
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:42.824642+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0920",
+    "official_name": "Multi-Peptide + Copper Peptides 1% Serum",
+    "brand": "The Ordinary",
+    "market": "SA",
+    "source_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+    "imported": {
+      "external_ref": "IQB-0920",
+      "official_name": "Multi-Peptide + Copper Peptides 1% Serum",
+      "brand_raw": "THE ORDINARY",
+      "name_as_listed": "The Ordinary Multi-Peptide + Copper Peptides 1% Serum",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/the-ordinary-multi-peptide-copper-peptides-1-serum"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+    "page_sha256": "dbeeb5bc3fad731f022e9ce10a6399ef9e7ec023b35899b4ed80223ac28599f3",
+    "byte_count": 467266,
+    "official_headings": [
+      "Promotional Terms & Conditions",
+      "Multi-Peptide + Copper Peptides 1% Serum",
+      "Multi-Peptide + Copper Peptides 1% Serum"
+    ],
+    "formula_candidates": [
+      "Aqua (Water), Glycerin, Lactococcus Ferment Lysate, Copper Tripeptide-1, Acetyl Hexapeptide-8, Pentapeptide-18, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-38, Dipeptide Diaminobutyroyl Benzylamide Diacetate, Acetylarginyltryptophyl Diphenylglycine, Sodium Hyaluronate Crosspolymer, Sodium Hyaluronate, Allantoin, Glycine, Alanine, Serine, Valine, Isoleucine, Proline, Threonine, Histidine, Phenylalanine, Arginine, Aspartic Acid, Trehalose, Fructose, Glucose, Maltose, Urea, Sodium Pca, Pca, Sodium Lactate, Citric Acid, Hydroxypropyl Cyclodextrin, Sodium Chloride, Sodium Hydroxide, Butylene Glycol, Pentylene Glycol, Acacia Senegal Gum, Xanthan Gum, Carbomer, Polysorbate 20, Dimethyl Isosorbide, Sodium Benzoate, Caprylyl Glycol, Ethylhexylglycerin, Phenoxyethanol, Chlorphenesin."
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:47.318515+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0953",
+    "official_name": "Retinol 0.5% in Squalane",
+    "brand": "The Ordinary",
+    "market": "US",
+    "source_url": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html",
+    "imported": {
+      "external_ref": "IQB-0953",
+      "official_name": null,
+      "brand_raw": "The Ordinary",
+      "name_as_listed": "سيروم ريتينول 0.5% إن سكوالان من ذا أورديناري",
+      "listing_url": "https://khatuna.beauty/product/the-ordinary-the-ordinary-retinol-0-5-in-squalane"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html",
+    "page_sha256": "8ca9471b6c34f2bf34de0833910beb284bc525e7c8d7a63756f0c076dec55c68",
+    "byte_count": 459561,
+    "official_headings": [
+      "Promotional Terms & Conditions",
+      "Retinol 0.5% in Squalane",
+      "Retinol 0.5% in Squalane"
+    ],
+    "formula_candidates": [],
+    "retrieved_at_utc": "2026-12-09T22:18:47.346388+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0918",
+    "official_name": "Double Serum",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html",
+    "imported": {
+      "external_ref": "IQB-0918",
+      "official_name": "Double Serum",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum – Complete Age Control Concentrate",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/double-serum-9-30ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html",
+    "page_sha256": "b7c8c1ba82e1adf2b9ddb03f0cc154524148dae4789144fbdabb1665762f47d9",
+    "byte_count": 302724,
+    "official_headings": [
+      "DOUBLE SERUM® - Anti-Aging + Anti-Wrinkle Serum"
+    ],
+    "formula_candidates": [
+      "AQUA/WATER/EAU. SQUALANE. HEXYL LAURATE. GLYCERIN. PENTYLENE GLYCOL. PROPANEDIOL. SILYBUM MARIANUM SEED OIL. BUTYLENE GLYCOL. ETHYLENE/PROPYLENE/STYRENE COPOLYMER. PARFUM/FRAGRANCE. FRUCTOSE. TROMETHAMINE. CARBOMER. HYDROXYACETOPHENONE. AVENA SATIVA (OAT) KERNEL EXTRACT. ESCIN. TOCOPHERYL ACETATE. ETHYLHEXYLGLYCERIN. ALOE BARBADENSIS LEAF JUICE POWDER. SODIUM ACETYLATED HYALURONATE. THEOBROMA CACAO (COCOA) EXTRACT. CAPRYLIC/CAPRIC TRIGLYCERIDE. AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT. LEONTOPODIUM ALPINUM FLOWER/LEAF EXTRACT. DISODIUM EDTA. MALTODEXTRIN. XANTHAN GUM. BUTYLENE/ETHYLENE/STYRENE COPOLYMER. CURCUMA LONGA (TURMERIC) ROOT EXTRACT. PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES. MELISSA OFFICINALIS LEAF EXTRACT. CARAMEL. HIPPOPHAE RHAMNOIDES KERNEL EXTRACT. SODIUM LACTATE. MUSA SAPIENTUM (BANANA) FRUIT EXTRACT. OENOTHERA BIENNIS (EVENING PRIMROSE) FLOWER/LEAF/STEM EXTRACT. HARUNGANA MADAGASCARIENSIS EXTRACT. KALANCHOE PINNATA LEAF EXTRACT. MANGIFERA INDICA (MANGO) LEAF EXTRACT. SODIUM BENZOATE. CITRIC ACID. CENTAUREA CYANUS FLOWER EXTRACT. TOCOPHEROL. HEDYCHIUM CORONARIUM ROOT EXTRACT. COCO-GLUCOSIDE. PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE. DIPSACUS SYLVESTRIS EXTRACT. GLYCINE SOJA (SOYBEAN) OIL. ARUNDO DONAX STEM EXTRACT. JANIA RUBENS EXTRACT. POTASSIUM SORBATE. SODIUM CITRATE. MALPIGHIA EMARGINATA (ACEROLA) SEED EXTRACT. ARBUTUS UNEDO FRUIT EXTRACT. PALMITOYL TRIPEPTIDE-1. CI 14700/RED 4. PALMITOYL TETRAPEPTIDE-7. [V4234A]"
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:51.186169+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0923",
+    "official_name": "Double Serum Light Texture",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html",
+    "imported": {
+      "external_ref": "IQB-0923",
+      "official_name": "Double Serum Light Texture",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum Light - 50 ML",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/clarins-diuble-serum-light-50-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html",
+    "page_sha256": "03221eef915137733d0e5d9d6767297369aae1def23cb8498ed4cb2849e97100",
+    "byte_count": 300968,
+    "official_headings": [
+      "DOUBLE SERUM® Light Texture - Firming + Smoothing Anti-Aging Concentrate"
+    ],
+    "formula_candidates": [
+      "AQUA/WATER/EAU. C9-12 ALKANE. GLYCERIN. UNDECANE. CETEARYL ISONONANOATE. ISONONYL ISONONANOATE. PENTYLENE GLYCOL. TRIDECANE. PROPANEDIOL. SILYBUM MARIANUM SEED OIL. SQUALANE. BUTYLENE GLYCOL. FRUCTOSE. ETHYLENE/PROPYLENE/STYRENE COPOLYMER. PARFUM/FRAGRANCE. TROMETHAMINE. HYDROXYACETOPHENONE. AVENA SATIVA (OAT) KERNEL EXTRACT. TOCOPHERYL ACETATE. ESCIN. CARBOMER. ETHYLHEXYLGLYCERIN. ALOE BARBADENSIS LEAF JUICE POWDER. SODIUM ACETYLATED HYALURONATE. THEOBROMA CACAO (COCOA) EXTRACT. CAPRYLIC/CAPRIC TRIGLYCERIDE. AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT. LEONTOPODIUM ALPINUM FLOWER/LEAF EXTRACT. BUTYLENE/ETHYLENE/STYRENE COPOLYMER. DISODIUM EDTA. MALTODEXTRIN. XANTHAN GUM. CURCUMA LONGA (TURMERIC) ROOT EXTRACT. PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES. MELISSA OFFICINALIS LEAF EXTRACT. CARAMEL. HIPPOPHAE RHAMNOIDES KERNEL EXTRACT. SODIUM LACTATE. MUSA SAPIENTUM (BANANA) FRUIT EXTRACT. OENOTHERA BIENNIS (EVENING PRIMROSE) FLOWER/LEAF/STEM EXTRACT. HARUNGANA MADAGASCARIENSIS EXTRACT. KALANCHOE PINNATA LEAF EXTRACT. MANGIFERA INDICA (MANGO) LEAF EXTRACT. SODIUM BENZOATE. TOCOPHEROL. CITRIC ACID. CENTAUREA CYANUS FLOWER EXTRACT. HEDYCHIUM CORONARIUM ROOT EXTRACT. COCO-GLUCOSIDE. DIPSACUS SYLVESTRIS EXTRACT. ARUNDO DONAX STEM EXTRACT. JANIA RUBENS EXTRACT. PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE. POTASSIUM SORBATE. SODIUM CITRATE. MALPIGHIA EMARGINATA (ACEROLA) SEED EXTRACT. ARBUTUS UNEDO FRUIT EXTRACT. HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL. PALMITOYL TRIPEPTIDE-1. CI 14700/RED 4. PALMITOYL TETRAPEPTIDE-7. [V4467A]"
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:51.153561+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0621",
+    "official_name": "Hand and Nail Moisturizing Treatment Cream",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html",
+    "imported": {
+      "external_ref": "IQB-0621",
+      "official_name": null,
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Hand and Nail Treatment Cream",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/hand-nail-treatment-cream-100ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html",
+    "page_sha256": "19c0d38d17d60a3ed0c40d81a70761fb2fdb43ba9aeb8479961b368d55fa98f3",
+    "byte_count": 200775,
+    "official_headings": [
+      "Hand and Nail Moisturizing Treatment Cream"
+    ],
+    "formula_candidates": [
+      "AQUA/WATER/EAU. C12-15 ALKYL BENZOATE. PENTYLENE GLYCOL. BUTYLENE GLYCOL. DIMETHICONE. POTASSIUM CETYL PHOSPHATE. HYDROGENATED COCO-GLYCERIDES. CETEARYL ALCOHOL. GLYCERYL MYRISTATE. CETYL ALCOHOL. STEARYL ALCOHOL. STEARYL HEPTANOATE. GLYCERIN. ADANSONIA DIGITATA SEED OIL. CETEARYL GLUCOSIDE. PARFUM/FRAGRANCE. ALLANTOIN. SESAMUM INDICUM (SESAME) SEED OIL. TETRASODIUM EDTA. BUTYROSPERMUM PARKII (SHEA) BUTTER. DEHYDROACETIC ACID. LECITHIN. SODIUM PCA. TAPIOCA STARCH. LIMONENE. BUTYROSPERMUM PARKII (SHEA) BUTTER UNSAPONIFIABLES. PALMITOYL MYRISTYL SERINATE. CARAMEL. MORUS ALBA ROOT EXTRACT. CITRONELLOL. LINALOOL. TOCOPHEROL. CITRAL. EUGENOL. BENZYL BENZOATE [C1473G]"
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:54.907540+00:00",
+    "identity_review": "pending_manual_heading_review"
+  },
+  {
+    "external_ref": "IQB-0966",
+    "official_name": "Double Serum Eye",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html",
+    "imported": {
+      "external_ref": "IQB-0966",
+      "official_name": "Double Serum Eye",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum Eye – Under Eye Tightening Cream",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/double-serum-eye-20ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified",
+    "http_status": 200,
+    "resolved_url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html",
+    "page_sha256": "78f86a5700618932d845b802eff1663fa64867b88ba17cd9d1dad58505268189",
+    "byte_count": 248098,
+    "official_headings": [
+      "DOUBLE SERUM® Eye Brightening + Depuffing Anti-Aging Concentrate"
+    ],
+    "formula_candidates": [
+      "AQUA/WATER/EAU. PROPANEDIOL. SQUALANE. NIACINAMIDE. PENTYLENE GLYCOL. GLYCERIN. BORON NITRIDE. MALTODEXTRIN. C14-22 ALCOHOLS. CAFFEINE. CAPRYLYL/CAPRYL GLUCOSIDE. HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER. POLYACRYLATE CROSSPOLYMER-6. 1,2-HEXANEDIOL. PARFUM/FRAGRANCE. TOCOPHERYL ACETATE. ETHYLHEXYLGLYCERIN. ORIGANUM MAJORANA LEAF EXTRACT. C12-20 ALKYL GLUCOSIDE. ESCIN. CAPRYLHYDROXAMIC ACID. AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER. CURCUMA LONGA (TURMERIC) ROOT EXTRACT. PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES. POLYSORBATE 60. SORBITAN ISOSTEARATE. CARAMEL. MARRUBIUM VULGARE EXTRACT. PHENETHYL ALCOHOL. ANTHRISCUS SYLVESTRIS EXTRACT. FURCELLARIA LUMBRICALIS EXTRACT. T-BUTYL ALCOHOL. SODIUM HYDROXIDE. CITRIC ACID. MARIS SAL/SEA SALT/SEL MARIN. [01V4621]"
+    ],
+    "retrieved_at_utc": "2026-12-09T22:18:54.899167+00:00",
+    "identity_review": "pending_manual_heading_review"
+  }
+]
