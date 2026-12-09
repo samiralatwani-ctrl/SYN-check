@@ -5,12 +5,12 @@ import { useI18n } from '../i18n';
 import { T } from './T';
 import { SEVERITY_DOT, usePalette } from './theme';
 
-export function ReasonRow({ reason }: { reason: Reason }) {
+export function ReasonRow({ reason, description }: { reason: Reason; description?: string }) {
   const { t } = useI18n();
   const p = usePalette();
   const [open, setOpen] = useState(false);
   const s = reason.signal;
-  const text = t.signal[s.type]?.[s.outcome] || s.type;
+  const text = description ?? t.signal[s.type]?.[s.outcome] ?? s.type;
   const experimental = s.type === 'packaging_similarity' || s.type === 'print_quality';
   const dotKey = reason.ignored ? 'ignored' : s.outcome === 'mismatch' ? reason.severity ?? 'minor' : s.outcome;
   const ev = s.evidence;

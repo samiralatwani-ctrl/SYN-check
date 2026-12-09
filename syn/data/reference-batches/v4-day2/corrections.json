@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "supersedes": "G3-Evidence-2026-12-10 duplicate hypothesis for IQB-0851",
+  "decision": "not_a_duplicate_of_IQB-0918",
+  "reason": "Imported listing explicitly says DOUBLE SERUM FOUNDATION L1C; official Foundation page confirms a separate product. Exact shade and GTIN pending.",
+  "source_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+  "size_aliases_not_counted": [
+    "IQB-0240",
+    "IQB-0244",
+    "IQB-0327"
+  ],
+  "formula_mapping": "No transfer of formulas between Foundation, Double Serum and Light Texture."
+}

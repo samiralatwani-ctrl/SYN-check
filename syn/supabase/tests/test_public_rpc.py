@@ -144,3 +144,29 @@ def test_delete_my_data_removes_only_own_rows(conn):
     assert as_user(conn, b, 'select count(*) from scans') == [(1,)]
     with pytest.raises(psycopg.errors.InsufficientPrivilege):
         anon(conn, 'select delete_my_data()')
+
+
+@pytest.mark.parametrize('case,expected', [
+    ('approved', True), ('wrong_gtin', False), ('partial', False),
+    ('no_source', False), ('retired_variant', False), ('unverified_identity', False),
+])
+def test_identity_barcode_scope_is_independent_and_evidence_bound(conn, case, expected):
+    with conn.cursor() as cur:
+        cur.execute("select p.id,v.id,v.gtin,v.gtin_source_id from products p join product_variants v on v.product_id=p.id where p.external_ref='TEST_1'")
+        pid, vid, gtin, sid = cur.fetchone()
+        cur.execute("update product_variants set verification_status=%s where id=%s",
+                    ('retired' if case == 'retired_variant' else 'candidate_unverified', vid))
+        if case == 'unverified_identity':
+            cur.execute("update products set verification_status='candidate_unverified' where id=%s", (pid,))
+        cur.execute("insert into evidence(product_id,variant_id,authority_label,field,status,value_text) values (%s,%s,'TEST_SCOPE','reference_approved_v4',%s,%s) returning id",
+                    (pid, vid, 'partial' if case == 'partial' else 'yes', '00000000000000' if case == 'wrong_gtin' else gtin))
+        eid = cur.fetchone()[0]
+        if case != 'no_source':
+            cur.execute("insert into evidence_sources(evidence_id,source_id) values (%s,%s)", (eid, sid))
+    (result,), = anon(conn, "select lookup_gtin('04006381333931')")
+    v = result['variants'][0]
+    assert v['identity_barcode_verified'] is expected
+    assert v['identity_status'] == ('candidate_unverified' if case == 'unverified_identity' else 'verified')
+    assert v['variant_status'] == ('retired' if case == 'retired_variant' else 'candidate_unverified')
+    # Scope metadata must not promote the existing conservative pack status.
+    assert v['verification_status'] != 'verified'

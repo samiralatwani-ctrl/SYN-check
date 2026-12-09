@@ -1,0 +1,306 @@
+[
+  {
+    "external_ref": "IQB-0226",
+    "official_name": "Baby Moisturizing Cream",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-moisturizing-cream",
+    "imported": {
+      "external_ref": "IQB-0226",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Cream 8 oz (226 g)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-cream-8-oz-226-g"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0236",
+    "official_name": "Baby Moisturizing Lotion",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-moisturizing-lotion",
+    "imported": {
+      "external_ref": "IQB-0236",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Lotion 16 oz (473 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-lotion-16-oz-473-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0313",
+    "official_name": "Baby Wash & Shampoo",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/baby/baby-wash-shampoo",
+    "imported": {
+      "external_ref": "IQB-0313",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Baby Body Wash & Shampoo 16 oz (473 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-baby-body-wash-16-oz-473-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0340",
+    "official_name": "Gentle Hydrating Conditioner",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/haircare/conditioner/gentle-hydrating-conditioner",
+    "imported": {
+      "external_ref": "IQB-0340",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Gentle Hydrating Conditioner 9 oz (266 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-gentle-hydrating-conditioner"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0352",
+    "official_name": "Gentle Hydrating Shampoo",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/haircare/shampoo/gentle-hydrating-shampoo",
+    "imported": {
+      "external_ref": "IQB-0352",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Gentle Hydrating Shampoo 12 oz (355 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-gentle-hydrating-shampoo"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0248",
+    "official_name": "Balancing Air Foam Facial Cleanser",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/cleansers/air-foam-foaming-facial-cleanser",
+    "imported": {
+      "external_ref": "IQB-0248",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Balancing Air Foam Cleanser 8 oz (247 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-balancing-air-foam-cleanser"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0363",
+    "official_name": "SA Body Wash for Rough & Bumpy Skin",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/cleansers/sa-body-wash-for-rough-and-bumpy-skin",
+    "imported": {
+      "external_ref": "IQB-0363",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Sa Body Wash For Rough And Bumpy Skin 10 oz (296 ml)",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-sa-body-wash-for-rough-and-bumpy-skin"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0208",
+    "official_name": "Resurfacing Retinol Serum",
+    "brand": "CeraVe",
+    "market": "US",
+    "source_url": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum",
+    "imported": {
+      "external_ref": "IQB-0208",
+      "official_name": null,
+      "brand_raw": "CeraVe",
+      "name_as_listed": "CeraVe Acne Resurfacing Serum",
+      "listing_url": "https://www.beautywellnessiq.com/products/cerave-acne-resurfacing-serum"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0851",
+    "official_name": "Double Serum Foundation",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+    "imported": {
+      "external_ref": "IQB-0851",
+      "official_name": "Double Serum",
+      "brand_raw": "CLARINS MAKE-UP",
+      "name_as_listed": "CLARINS DOUBLE SERUM FOUNDATION L1C",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/clarins-double-serum-foundation-l1c"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0651",
+    "official_name": "Multi-Peptide Lash and Brow Serum",
+    "brand": "The Ordinary",
+    "market": "GB",
+    "source_url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html",
+    "imported": {
+      "external_ref": "IQB-0651",
+      "official_name": null,
+      "brand_raw": "THE ORDINARY",
+      "name_as_listed": "THE ORDINARY MULTI-PEPTIDE LASH AND BROW SERUM 5ML",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/the-ordinary-multi-peptide-lash-and-brow-serum-5ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0920",
+    "official_name": "Multi-Peptide + Copper Peptides 1% Serum",
+    "brand": "The Ordinary",
+    "market": "SA",
+    "source_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+    "imported": {
+      "external_ref": "IQB-0920",
+      "official_name": "Multi-Peptide + Copper Peptides 1% Serum",
+      "brand_raw": "THE ORDINARY",
+      "name_as_listed": "The Ordinary Multi-Peptide + Copper Peptides 1% Serum",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/the-ordinary-multi-peptide-copper-peptides-1-serum"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0953",
+    "official_name": "Retinol 0.5% in Squalane",
+    "brand": "The Ordinary",
+    "market": "US",
+    "source_url": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html",
+    "imported": {
+      "external_ref": "IQB-0953",
+      "official_name": null,
+      "brand_raw": "The Ordinary",
+      "name_as_listed": "سيروم ريتينول 0.5% إن سكوالان من ذا أورديناري",
+      "listing_url": "https://khatuna.beauty/product/the-ordinary-the-ordinary-retinol-0-5-in-squalane"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0918",
+    "official_name": "Double Serum",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html",
+    "imported": {
+      "external_ref": "IQB-0918",
+      "official_name": "Double Serum",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum – Complete Age Control Concentrate",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/double-serum-9-30ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0923",
+    "official_name": "Double Serum Light Texture",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html",
+    "imported": {
+      "external_ref": "IQB-0923",
+      "official_name": "Double Serum Light Texture",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum Light - 50 ML",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/clarins-diuble-serum-light-50-ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0621",
+    "official_name": "Hand and Nail Moisturizing Treatment Cream",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html",
+    "imported": {
+      "external_ref": "IQB-0621",
+      "official_name": null,
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Hand and Nail Treatment Cream",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/hand-nail-treatment-cream-100ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  },
+  {
+    "external_ref": "IQB-0966",
+    "official_name": "Double Serum Eye",
+    "brand": "Clarins",
+    "market": "US",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html",
+    "imported": {
+      "external_ref": "IQB-0966",
+      "official_name": "Double Serum Eye",
+      "brand_raw": "CLARINS",
+      "name_as_listed": "Clarins Double Serum Eye – Under Eye Tightening Cream",
+      "listing_url": "https://cosmeticca-iraq.com/en/products/double-serum-eye-20ml"
+    },
+    "scope": "commercial_identity_only",
+    "gtin": null,
+    "formula_status": "pending",
+    "regulatory_status": "not_reviewed",
+    "iraqi_registration": "not_verified"
+  }
+]
