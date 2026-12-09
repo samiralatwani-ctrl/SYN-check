@@ -111,4 +111,18 @@ describe('re-evaluation from a saved barcode', () => {
     expect(rechecked.reference).toEqual(current);
     expect(await listHistory()).toEqual([expect.objectContaining({ gtin14: scan.gtin14 })]);
   });
+
+  it('keeps the saved barcode available when lookup fails and retries the same GTIN', async () => {
+    const { startBarcode } = await import('../src/scan/session');
+    lookupGtin.mockRejectedValueOnce(new Error('network unavailable'))
+      .mockResolvedValueOnce({ gtin: scan.gtin14, variants: [], alerts: [] });
+    await setHistoryEnabled(true);
+    await rememberBarcode(scan);
+
+    await expect(startBarcode('unknown', scan.gtin14)).rejects.toThrow('network unavailable');
+    const [saved] = await listHistory();
+    expect(saved).toEqual(scan);
+    expect((await startBarcode('unknown', saved.gtin14)).barcode?.gtin14).toBe(scan.gtin14);
+    expect(lookupGtin.mock.calls).toEqual([[scan.gtin14], [scan.gtin14]]);
+  });
 });
