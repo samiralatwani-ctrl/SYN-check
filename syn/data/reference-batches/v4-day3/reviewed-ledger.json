@@ -52,7 +52,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "5c72f34b-9cc3-5021-bc4b-e6272a028d2e"
   },
   {
     "source_url": "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100426.html",
@@ -107,7 +108,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "f7c8d72d-99ed-5f70-b3e9-2a1f62d86042"
   },
   {
     "source_url": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
@@ -162,7 +164,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "6cdc6695-1bf3-50bb-b887-e1dafb8f0c8b"
   },
   {
     "source_url": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
@@ -217,7 +220,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "db45e36a-939b-583d-b93f-0fd8f77d541b"
   },
   {
     "source_url": "https://theordinary.com/en-us/granactive-retinoid-5-in-squalane-serum-100421.html",
@@ -272,7 +276,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "71c9f6ac-55d2-51e3-9d98-5f053011aea5"
   },
   {
     "external_ref": "OBF-00020714015459",
@@ -316,7 +321,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "e5b08b3e-9e25-5c96-aafc-f510007ebf2f"
   },
   {
     "external_ref": "OBF-00020714382742",
@@ -360,7 +366,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "14a6f48a-64d0-560f-aa0b-86a0807cfdde"
   },
   {
     "external_ref": "OBF-00192333102749",
@@ -404,7 +411,8 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "7f0da7a9-474a-5a3f-a286-e6b583453abc"
   },
   {
     "external_ref": "OBF-00062600621757",
@@ -448,6 +456,7 @@
     "reference_approved_scope": "commercial_identity_only",
     "reviewed_on": "2026-12-10",
     "deployment_state": "not_inserted_into_application",
-    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion."
+    "identity_note": "Manufacturer product-family identity only. Imported GTIN, pack market, size and formula generation are not verified. Manufacturer names were normalized only for trademark glyphs and optional brand prefix. No authenticity or safety conclusion.",
+    "approval_evidence_id": "9bca3247-e3b5-5bf0-a7c4-cc986383f82c"
   }
 ]

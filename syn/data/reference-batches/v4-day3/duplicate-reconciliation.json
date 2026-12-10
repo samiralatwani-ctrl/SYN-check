@@ -1,0 +1,225 @@
+{
+  "checked_on": "2026-12-10",
+  "production_product_rows": 1075,
+  "preimage_sha256": "c910d24176b58722fdac288471270825e1fedc2f162b212444b16e6e7e1a2e86",
+  "scope": "official names and imported listing names of all products; fuzzy scores are review aids only",
+  "checks": [
+    {
+      "external_ref": "OBF-00769915190045",
+      "official_name": "Granactive Retinoid 2% Emulsion",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.5091,
+          "external_ref": "IQB-0208",
+          "label": "Resurfacing Retinol Serum"
+        },
+        {
+          "score": 0.4872,
+          "external_ref": "IQB-0379",
+          "label": "Nivea Men Active Clean 3In1 Body Wash Deep Clean"
+        },
+        {
+          "score": 0.4583,
+          "external_ref": "IQB-0057",
+          "label": "Nivea Crème Tin Jar"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00769915190373",
+      "official_name": "Lactic Acid 10% + HA",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.4815,
+          "external_ref": "OBF-08809598453661",
+          "label": "Salicylic Acid Daily Gentle Cleanser"
+        },
+        {
+          "score": 0.4706,
+          "external_ref": "IQB-0273",
+          "label": "Monistat Boric Acid Feminine Wash"
+        },
+        {
+          "score": 0.44,
+          "external_ref": "IQB-0654",
+          "label": "Ardell Magnetic Lash 053 - 1 Pair"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00769915190588",
+      "official_name": "Azelaic Acid Suspension 10%",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.4848,
+          "external_ref": "IQB-0667",
+          "label": "Ardell Lash Kit Naked Extension – 2 Weeks"
+        },
+        {
+          "score": 0.459,
+          "external_ref": "OBF-08809416470184",
+          "label": "Hyaluronic Acid Hydra Power Essence"
+        },
+        {
+          "score": 0.459,
+          "external_ref": "IQB-0851",
+          "label": "CLARINS DOUBLE SERUM FOUNDATION L1C"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00769915190670",
+      "official_name": "Caffeine Solution 5% + EGCG Eye Serum",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.5373,
+          "external_ref": "IQB-0975",
+          "label": "Clarins Total Eye Lift Eye Serum"
+        },
+        {
+          "score": 0.5312,
+          "external_ref": "IQB-0208",
+          "label": "CeraVe Acne Resurfacing Serum"
+        },
+        {
+          "score": 0.5205,
+          "external_ref": "IQB-0974",
+          "label": "Benefiance Wrinkle Smoothing Eye Cream"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00769915193954",
+      "official_name": "Granactive Retinoid 5% in Squalane",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.7273,
+          "external_ref": "IQB-0953",
+          "label": "Retinol 0.5% in Squalane"
+        },
+        {
+          "score": 0.6923,
+          "external_ref": "IQB-0932",
+          "label": "Retinol in Squalane"
+        },
+        {
+          "score": 0.4938,
+          "external_ref": "IQB-0379",
+          "label": "Nivea Men Active Clean 3In1 Body Wash Deep Clean"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00020714015459",
+      "official_name": "All About Clean Rinse-Off Foaming Cleanser",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.5897,
+          "external_ref": "IQB-0252",
+          "label": "CeraVe Hydrating Foaming Oil Cleanser"
+        },
+        {
+          "score": 0.5854,
+          "external_ref": "IQB-0234",
+          "label": "Cetaphil Hydrating Foaming Cream Cleanser"
+        },
+        {
+          "score": 0.5833,
+          "external_ref": "IQB-0172",
+          "label": "CeraVe Acne Clay-To-Foam Cleanser"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00020714382742",
+      "official_name": "Clinique For Men Anti-Age Eye Cream",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.6269,
+          "external_ref": "IQB-0967",
+          "label": "Beesline Instant Bright Eye Cream"
+        },
+        {
+          "score": 0.5862,
+          "external_ref": "IQB-0967",
+          "label": "Instant Bright Eye Cream"
+        },
+        {
+          "score": 0.5753,
+          "external_ref": "IQB-0971",
+          "label": "Clarins Skin Care Multi Active Eye Care"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00192333102749",
+      "official_name": "Clinique Smart Clinical Repair Wrinkle Correcting Eye Cream",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.5361,
+          "external_ref": "IQB-0974",
+          "label": "Benefiance Wrinkle Smoothing Eye Cream"
+        },
+        {
+          "score": 0.4906,
+          "external_ref": "IQB-0974",
+          "label": "SHISEIDO BENEFIANCE WRINKLE SMOOTHING EYE CREAM"
+        },
+        {
+          "score": 0.4874,
+          "external_ref": "IQB-0118",
+          "label": "Clinique Dramatically Different Hydrating Jelly 6.7 oz (200 ml)"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    },
+    {
+      "external_ref": "OBF-00062600621757",
+      "official_name": "Stubborn Texture Niacinamide Serum",
+      "exact_matches": [],
+      "nearest_text_candidates": [
+        {
+          "score": 0.4857,
+          "external_ref": "IQB-0101",
+          "label": "The InKey List Hyaluronic Acid Serum"
+        },
+        {
+          "score": 0.4746,
+          "external_ref": "IQB-0208",
+          "label": "Resurfacing Retinol Serum"
+        },
+        {
+          "score": 0.4722,
+          "external_ref": "IQB-0134",
+          "label": "CeraVe Hydrating Hyaluronic Acid Serum"
+        }
+      ],
+      "manual_decision": "distinct_identity",
+      "reason": "Reviewed all same-brand imported listing names and official names; no matching product family. Similar tokens in different brands or retinol strengths are not identity proof."
+    }
+  ],
+  "production_writes": 0
+}
