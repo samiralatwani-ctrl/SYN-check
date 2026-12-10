@@ -114,10 +114,10 @@ export default function ScanScreen() {
         <T muted style={{ fontSize: 13 }}>{t.scan.searchHint}</T>
         {hits?.length === 0 && <T muted>{t.scan.noResults}</T>}
         {hits?.map((h) => (
-          <View key={h.external_ref} style={{ paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: p.line }}>
+          <Pressable key={h.external_ref} accessibilityRole="link" onPress={() => router.push({ pathname: '/reference/[ref]', params: { ref: h.external_ref } })} style={{ paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: p.line }}>
             <T bold>{h.official_name ?? h.external_ref}</T>
             <T muted style={{ fontSize: 13 }}>{[h.brand, t.status[h.verification_status]].filter(Boolean).join(' · ')}</T>
-          </View>
+          </Pressable>
         ))}
       </Card>
     </Screen>

@@ -48,6 +48,39 @@ def test_lookup_known_gtin(conn):
     assert 'TEST_SELLER' not in str(r)
 
 
+def test_verified_identity_retrievable_without_inventing_variant(conn):
+    conn.execute("insert into products(external_ref,official_name,brand_raw,verification_status) values ('TEST_NO_VARIANT','TEST identity only','TEST brand','verified')")
+    (r,), = anon(conn, "select product_reference('TEST_NO_VARIANT')")
+    assert r['product']['official_name'] == 'TEST identity only'
+    assert r['product']['brand'] == 'TEST brand'
+    assert r['product']['scope'] == 'commercial_identity_only'
+    assert r['variants'] == []
+
+
+def test_identity_reference_exposes_approved_source_metadata_not_private_notes(conn):
+    pid = conn.execute("select id from products where external_ref='TEST_1'").fetchone()[0]
+    sid = conn.execute("select id from sources where url='https://example.test/gtin'").fetchone()[0]
+    eid = conn.execute("insert into evidence(product_id,authority_label,field,status,partial_note) values (%s,'TEST','reference_identity_approved_v4','yes','TEST_PRIVATE_NOTE') returning id", (pid,)).fetchone()[0]
+    conn.execute('insert into evidence_sources(evidence_id,source_id) values (%s,%s)', (eid,sid))
+    (r,), = anon(conn, "select product_reference('TEST_1')")
+    assert r['product']['sources'][0]['url'] == 'https://example.test/gtin'
+    assert set(r['product']['sources'][0]) == {'url','title','last_verified_at'}
+    assert 'TEST_PRIVATE_NOTE' not in str(r)
+    conn.execute("update evidence set status='partial' where id=%s",(eid,))
+    (r,), = anon(conn, "select product_reference('TEST_1')")
+    assert r['product']['sources'] == []
+
+
+def test_unknown_candidate_and_retired_identity_not_presented_as_verified(conn):
+    (r,), = anon(conn, "select product_reference('TEST_UNKNOWN')")
+    assert r['product'] is None
+    for status in ['candidate_unverified','retired']:
+        conn.execute('update products set verification_status=%s where external_ref=\'TEST_1\'',(status,))
+        (r,), = anon(conn, "select product_reference('TEST_1')")
+        assert r['product'] is None
+        assert len(r['variants']) == 1
+
+
 def test_lookup_unknown_gtin_is_empty(conn):
     (r,), = anon(conn, "select lookup_gtin('05901234123457')")
     assert r == {'gtin': '05901234123457', 'variants': [], 'alerts': []}

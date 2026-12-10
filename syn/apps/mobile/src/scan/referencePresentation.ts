@@ -1,4 +1,19 @@
-import type { ReferenceVariant } from '@syn/scan-signals';
+import type { ReferenceProduct, ReferenceVariant } from '@syn/scan-signals';
+
+/** Independent identity display; never supplies rule-engine or formula inputs. */
+export function retrievedIdentity(product: ReferenceProduct | null | undefined, lang: 'ar' | 'en' | 'tr') {
+  if (product?.identity_status !== 'verified') return null;
+  return {
+    ...product,
+    status: { ar: 'هوية المنتج موثّقة', en: 'Product identity documented', tr: 'Ürün kimliği belgelenmiş' }[lang],
+    explanation: {
+      ar: 'استُرجع مرجع هوية المنتج. توثيق الهوية وحده لا يثبت الباركود أو التركيبة أو أصالة العبوة أو سلامتها.',
+      en: 'Product identity reference retrieved. Identity alone does not verify its barcode, formula, pack authenticity or safety.',
+      tr: 'Ürün kimlik kaydı getirildi. Kimlik tek başına barkodu, formülü, ambalajın orijinalliğini veya güvenliğini doğrulamaz.',
+    }[lang],
+    sources: product.sources.filter(s => /^https:\/\//i.test(s.url)),
+  };
+}
 
 const copy = {
   ar: {

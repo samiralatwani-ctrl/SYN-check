@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#103a2d">
+  <title>SYN Check | بحث المنتجات الموثّقة</title>
+  <style>
+    :root {color-scheme:light; font:16px/1.65 system-ui,sans-serif}
+    * {box-sizing:border-box}
+    body {margin:0;background:#edf4ef;color:#17352a}
+    main {width:min(100%,48rem);margin:auto;padding:18px 16px 30px}
+    header {background:#103a2d;color:#fff;border-radius:22px;padding:clamp(19px,5vw,32px)}
+    header p,h1 {margin:0}
+    h1 {font-size:clamp(1.55rem,5vw,2.3rem)}
+    header a {display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:4px}
+    section {background:white;border:1px solid #d6e6dd;border-radius:16px;padding:16px;margin-top:12px}
+    label {display:block;font-weight:700;margin-bottom:5px}
+    input {width:100%;font:inherit;min-height:46px;padding:8px 12px;border-radius:9px;border:1px solid #94b3a4}
+    :focus-visible {outline:3px solid #986019;outline-offset:2px}
+    #search-status {color:#4a6458;margin:8px 0 0}
+    ul {list-style:none;padding:0;margin:0}
+    li+li {border-top:1px solid #d6e6dd}
+    li a {display:flex;align-items:center;min-height:46px;color:#0b6149;overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+  <main>
+    <header><p>SYN Check</p><h1>بحث المنتجات الموثّقة</h1><a href="/reference-packages/">فحص العبوة بالكاميرا</a></header>
+    <section aria-label="بحث المنتجات الموثّقة">
+      <label for="query">اسم المنتج أو الباركود</label>
+      <input id="query" dir="auto" type="search" autocomplete="off" spellcheck="false">
+      <p id="search-status" role="status"></p>
+      <ul id="product-list"></ul>
+    </section>
+    <noscript><p>يحتاج البحث إلى JavaScript.</p></noscript>
+  </main>
+  <script type="module">
+    const input = document.getElementById('query');
+    const list = document.getElementById('product-list');
+    const status = document.getElementById('search-status');
+    let registry;
+    let generation = 0;
+    const normalize = value => value.normalize('NFKC').toLowerCase()
+      .replace(/[٠-٩۰-۹]/g, digit => String((digit.codePointAt(0) - (digit >= '۰' ? 0x06f0 : 0x0660))))
+      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const recordPath = /^\/verified-products\/[a-z0-9-]+\.html$/;
+
+    function loadRegistry() {
+      registry ??= fetch('/verified-products/index-v20.json')
+        .then(response => {
+          if (!response.ok) throw new Error('Registry unavailable');
+          return response.json();
+        })
+        .then(rows => {
+          if (!Array.isArray(rows)) throw new Error('Invalid registry');
+          return rows.filter(row => row?.status === 'verified' && typeof row.name === 'string' &&
+            typeof row.profile === 'string' && recordPath.test(row.profile) &&
+            ((row.scope === 'commercial_identity_and_barcode' && typeof row.gtin14 === 'string' && /^\d{14}$/.test(row.gtin14)) ||
+             (row.scope === 'commercial_identity_only' && row.gtin14 === null)));
+        })
+        .catch(error => { registry = undefined; throw error; });
+      return registry;
+    }
+
+    async function search() {
+      const request = ++generation;
+      const query = normalize(input.value);
+      list.replaceChildren();
+      status.textContent = '';
+      if (!query) return;
+      status.textContent = 'جارٍ البحث…';
+      try {
+        const products = await loadRegistry();
+        if (request !== generation) return;
+        const compact = query.replaceAll(' ', '');
+        const numeric = /^\d+$/.test(compact);
+        const words = query.split(' ');
+        const matches = products.filter(product => numeric
+          ? product.gtin14 === compact.padStart(14, '0')
+          : words.every(word => normalize(product.name).includes(word)));
+        status.textContent = matches.length
+          ? 'المنتجات الموثّقة المطابقة: ' + matches.length
+          : 'لا توجد مطابقة في سجل المنتجات الموثّقة.';
+        list.replaceChildren(...matches.slice(0, 50).map(product => {
+          const row = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = product.profile;
+          link.textContent = product.name;
+          link.dir = 'auto';
+          row.append(link);
+          return row;
+        }));
+      } catch {
+        if (request === generation) status.textContent = 'تعذّر تحميل سجل المنتجات. أعد إدخال عبارة البحث للمحاولة.';
+      }
+    }
+    input.addEventListener('input', search);
+  </script>
+</body>
+</html>

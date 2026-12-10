@@ -1,0 +1,642 @@
+{
+  "tables": [
+    {
+      "tab": "category_map",
+      "rows": [
+        {
+          "category": "filler",
+          "mapped_at": "2026-11-09T14:23:12.505411+00:00",
+          "mapped_by": "spec §8",
+          "category_raw": "الفلر",
+          "regulatory_class": "medical_device"
+        },
+        {
+          "category": "botulinum",
+          "mapped_at": "2026-11-09T14:23:12.505411+00:00",
+          "mapped_by": "spec §8",
+          "category_raw": "مستحضرات بوتولينوم حسب إعلان البائع",
+          "regulatory_class": "medicine"
+        }
+      ]
+    },
+    {
+      "tab": "regulatory_alerts",
+      "rows": [
+        {
+          "id": "5773d7ea-fa82-4211-95c6-6e6680d87090",
+          "note": "الرقم مطابق للأصلي؛ الفرق في التواريخ فقط",
+          "country": "AT",
+          "batch_id": "208e7d71-9656-4340-942b-6aaefe016b1d",
+          "authority": "BASG، النمسا",
+          "source_id": "305c0a5b-4d81-4da1-b878-bf9225c9a215",
+          "alert_date": "2026-05-27",
+          "channel_text": "حساب على إنستغرام"
+        },
+        {
+          "id": "a1afb47e-18b7-47da-b143-081e5af0efcf",
+          "note": "تبليغ من AbbVie إسبانيا. الرقمان المنشوران لدى الجهتين مختلفان بترتيب الأرقام، ويحتاج ذلك مطابقة مع الوثيقة الأصلية",
+          "country": "ES",
+          "batch_id": "208e7d71-9656-4340-942b-6aaefe016b1d",
+          "authority": "AEMPS، إسبانيا",
+          "source_id": "55e57334-7c59-463e-bc02-9830490072d7",
+          "alert_date": "2025-07-11",
+          "channel_text": "موقع مرتبط بحساب إنستغرام"
+        }
+      ]
+    },
+    {
+      "tab": "alert_items",
+      "rows": [
+        {
+          "id": "ee9dba33-4661-4df8-969e-8e098bd864fc",
+          "alert_id": "5773d7ea-fa82-4211-95c6-6e6680d87090",
+          "alert_kind": "copied_genuine_batch",
+          "product_id": "ec8e8e34-4e09-409f-9feb-5f7aae1e9f8f",
+          "genuine_exp": "2024-12-01",
+          "genuine_mfg": "2023-01-01",
+          "product_code": "96667JR",
+          "date_precision": "month",
+          "counterfeit_exp": "2027-01-01",
+          "counterfeit_mfg": "2025-02-01",
+          "product_name_raw": "Juvéderm ULTRA 4",
+          "genuine_dates_raw": "01.2023 / 12.2024",
+          "batch_as_published": "1005654957",
+          "counterfeit_dates_raw": "02.2025 / 01.2027"
+        },
+        {
+          "id": "b71c803d-aeef-4e14-8fb9-20518a05d70a",
+          "alert_id": "a1afb47e-18b7-47da-b143-081e5af0efcf",
+          "alert_kind": "copied_genuine_batch",
+          "product_id": "ec8e8e34-4e09-409f-9feb-5f7aae1e9f8f",
+          "genuine_exp": "2024-12-01",
+          "genuine_mfg": "2023-01-01",
+          "product_code": "96667JR",
+          "date_precision": "month",
+          "counterfeit_exp": "2027-01-01",
+          "counterfeit_mfg": "2025-02-01",
+          "product_name_raw": "Juvéderm ULTRA 4",
+          "genuine_dates_raw": "01.2023 / 12.2024",
+          "batch_as_published": "1000565497",
+          "counterfeit_dates_raw": "02.2025 / 01.2027"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "b85d7fa5-75e5-4dff-8d92-b478d25fa86b",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "1a21acc1-d0f0-420b-adb0-b6721ee71cb3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f64cd32a-9afc-4544-b09b-5f073bd4a7ba",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "595b27f6-0ee9-4968-968e-3c4c012e994e",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c020af60-ce05-4554-8b96-c9d519783dcf",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c407e04a-e5d2-4c8b-9a0b-323027f03f52",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "e8c7cafe-4333-4fd8-8a8c-1d28b9e160a0",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "35e368c6-0283-4cad-a2b3-4d7f5240e4fc",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "310ab0df-ed5c-4304-a5ad-3fc2881fd419",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "2344ee6c-2e37-4cf0-8d09-193ad5148781",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "afbd77ba-04e1-4820-8f69-c8dba2f854b2",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "bc3c4795-4791-4f0a-ad2f-6618bec18da0",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "5d4b7a68-ea79-48f9-a479-14f5adbb3361",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "894801e5-dc3d-4514-939a-1248c08c8f02",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "e49a7644-1942-40ac-8859-1e42a0dc350d",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d5a83926-59bf-4e4c-877c-9fef436c4873",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9c0da0d9-151a-45c0-8120-bbf91795ef31",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c94f14bf-b434-4a3e-92cc-820334c3ebd3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "38847751-948d-4b4f-980d-3f80d861bc67",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b4662b29-55bd-430b-bee9-1c7fa001e59d",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f5832c91-ff79-4459-bd0c-c1fd20e5636d",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d5c317c3-2b70-4be5-a32b-8c8863f37f56",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8bca8a2a-680f-4180-aec3-3dd08fe05101",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "0bf37348-17c2-4f69-88cd-cdeea5d4abc7",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8ff7ab02-9f78-4c32-9f2e-8ed2fc273b0e",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "94222754-1543-466e-9ffe-97c0cec0b9ef",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "72a952e4-450f-4386-a6ea-37817c2f2da8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "dce299a1-764f-46fa-b733-79ac75988bbe",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "24b91e98-2da6-4320-95c6-121cfe16e6e8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "ac13f876-9272-4c2e-95f6-3914f0a9fad6",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c834f652-276a-4e5e-8944-9780adacd145",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "7f692300-a667-4daa-88a5-c002b8dbacc5",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9ae9b626-3111-45c7-9129-e6c809d3a599",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "3588807a-7e3d-4d6d-8ef6-a4d11de506a9",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "99970754-2995-40e1-b308-0023f9e8d6d3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "a1dfa309-b816-444e-9378-5f7554114ab4",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "ee7a6aed-71b7-4ef5-a1d2-5e66e7cb7f61",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "ef705ce4-b3cf-4387-b17b-cc65036e6038",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "e42e41ce-53ff-46c1-b2ba-f0a520092246",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8d95caed-c225-40db-abfe-63e7fa5c9357",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "acf4f839-3df9-434b-9054-64baf75a10b7",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "cd0118c0-7a26-4951-ba08-a9770e76eb41",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "e3087775-9c4a-45f6-b972-24aeb1c8e414",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f05bbb94-5b32-466b-8e34-ed94c4945e5f",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c29a1d90-d116-483e-acdc-7322b5b2a7fa",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d7c0ebd6-1bf9-4b10-866d-3cb5c9bfd71e",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "2d0e0202-73a1-4fb7-823a-07bb3450f6ed",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "3e36e8fc-0f27-43b5-8112-59c71c7b8dad",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "6ad5b4fe-dc79-4a7a-a974-828352fe584a",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b8b926cb-f7a7-41e5-bcf7-307f7b127663",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d3829c5f-ceb6-4ae9-8e2f-9f924f367381",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "fad2887e-e76d-4cf1-a07f-d01d969e1af8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "38ce50a5-2575-4270-935b-c0903f483e9f",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "52bc0417-09b6-4793-b5d5-12c3a1a2d3c3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "db47046e-7dbf-493f-8626-2ccffc99d451",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "cf025dd5-e897-4ad6-be58-51ba201453ab",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "44238c7a-4217-4bc7-b5ac-270323b5755d",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "ac0f189b-5f58-4e11-8278-47da0843ddba",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f7899603-60bc-4044-bf3d-ea343736aa43",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "fdeeeeb9-5582-43a5-9352-a5736c2c09ad",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b75ef72a-2a2a-4bb5-90f6-4ee7ed045df1",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9ad1d1f6-7f82-49d2-85d8-24441e48004c",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8e4256ec-62c4-45f5-84f3-6c28b9a99db6",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "74151832-b73d-40f0-8d57-c67868837a5a",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "a8a2cf5f-bb3e-4b5b-8a0a-414e300bb1c5",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8d9f2d5a-2351-4d02-9fab-f958a7a7c6e3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f0b776a1-e696-461e-9008-297924ffe8a3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "460d7c22-6b2e-47d7-ad3f-469b676e1f0b",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "eb29ba06-f43c-41e7-b1da-b020df9ffd85",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c979654b-e14f-4975-9846-6dfb3e59f8d8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "93d65a27-8a50-452b-b507-36a3271d02c9",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9ce30599-5d63-4e51-9124-21831b13ba28",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b11ec971-b630-44c1-8ffa-13c096e4f65d",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b43f7443-535c-423d-80e2-0bcc0d52016c",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "ac24bb75-08df-40a3-ade6-fc793db7a566",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "e7a91dae-ceab-4b0a-a893-bb14a9bcd7b4",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "dd3be069-7a8a-4a02-8388-07154a896739",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "442e839b-169f-4222-9711-7b21702ffebc",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "45e726de-2822-47ee-bedb-d1af844046d6",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "3b45f31a-13dc-43e5-9a57-a8c7781d64fb",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "2ad71dbc-86aa-4ece-a0ba-c04cd4fd0550",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "07260acb-bff1-44fb-b22c-2be86a7e90b1",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9b35d488-a1dd-4726-bcb0-4068e80675f3",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b464ccd6-61cb-49f4-a175-9b959dfb4169",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "243ed673-00fe-4a1b-96e9-b3ee56d94be6",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c9c412de-8d28-4669-87a6-88a08057c887",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "27bac390-fa4a-424b-ab4e-6b6dc7d56cb1",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "cc7cb2c6-4c92-4200-8b09-441d6a6ee243",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f5bfbb25-e681-428f-aed4-765b258c952e",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d91cca62-938f-4c17-a2a4-e837a69d45b9",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "8f874477-e050-4e80-bd01-cf605967f342",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d795036d-213d-419c-bc68-a6c35c3289d1",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "518d801b-2fbc-446a-acec-a40b64c36fdb",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "0fb5df0c-7d7f-41c1-a058-e7b3bbaf91f8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d8c03177-e584-4d83-ba4d-5aa5a7478957",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c5c4ac91-ef48-4d90-8fce-0fa9f99e2e40",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "85c17258-3c96-4e90-88a4-afc5a11731b8",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "dcd282ae-5f7c-4b6d-9d2a-9fe33b7a7a38",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "2d43f8ac-2cd0-4834-98ed-a23eed94078a",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "9f209986-0d3e-49db-ac09-93eb33d2bded",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "6dc0b56b-c6f5-4e82-a0d9-104abdac167c",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "dc53e3ae-a6e6-4d2d-b023-d4569f205b44",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d48d4ee5-a2cc-48c4-81f0-0fe09ac7960f",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "2faed5c8-c8bc-4f88-8953-5e0d6002de96",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "c4c58b53-6f7d-4566-9bee-656c311076da",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "d97727b9-ea4f-4c50-a96c-14f6087ec0fb",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "f8ddc9fc-5524-489f-a112-7b7cce693e92",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "7df5ab74-54dc-441e-8278-fc57a39f9116",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "b90a240a-4244-41cc-b2c9-a76d33913ec4",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "1519d606-1540-4a93-8c53-6dab6172c461",
+      "formula_versions": [],
+      "reference_images": []
+    },
+    {
+      "id": "cb79ca58-6788-42d7-bbe3-3c460e74515b",
+      "formula_versions": [],
+      "reference_images": []
+    }
+  ]
+}

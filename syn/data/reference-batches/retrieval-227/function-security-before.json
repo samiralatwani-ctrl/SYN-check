@@ -1,0 +1,6 @@
+{
+  "owner": "postgres",
+  "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}",
+  "observed_date": "2026-12-10",
+  "production_mutations": 0
+}
