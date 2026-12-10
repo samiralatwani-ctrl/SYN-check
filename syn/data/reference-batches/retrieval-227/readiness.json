@@ -1,0 +1,3748 @@
+[
+  {
+    "external_ref": "IQB-0001",
+    "official_name": "Juvéderm® ULTRA 3",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "product_evidence",
+        "url": "https://www.allerganaesthetics.gr/content/dam/aa-corporate/gr/pdfs/Juvederm_ULTRA_3_Directions_for_use.pdf"
+      },
+      {
+        "field": "product_evidence",
+        "url": "https://www.moph.gov.lb/userfiles/files/Drugs/DrugsTechnicalCommittee2019/Pharmaceuticals-like%20approved%20by%20MoPH%20december%202019.pdf"
+      },
+      {
+        "field": "product_evidence",
+        "url": "https://www.MoPH.gov.lb/userfiles/files/Drugs/DrugsTechnicalCommittee-2022/Pharmaceutical%20likes%2019-4-2022.pdf"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0002",
+    "official_name": "Juvéderm® ULTRA 4",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "product_evidence",
+        "url": "https://www.allerganaesthetics.gr/content/dam/aa-corporate/gr/pdfs/Juvederm_ULTRA_4_Directions_for_use.pdf"
+      },
+      {
+        "field": "product_evidence",
+        "url": "https://www.moph.gov.lb/userfiles/files/Drugs/DrugsTechnicalCommittee2019/Pharmaceuticals-like%20approved%20by%20MoPH%20december%202019.pdf"
+      },
+      {
+        "field": "product_evidence",
+        "url": "https://www.MoPH.gov.lb/userfiles/files/Drugs/DrugsTechnicalCommittee-2022/Pharmaceutical%20likes%2019-4-2022.pdf"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0053",
+    "official_name": "CeraVe Eye Repair Cream",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-reparatrice-contour-yeux"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/cerave-eye-repair-cream-fr.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0064",
+    "official_name": "Acne Facial Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/acne-facial-cleanser.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0065",
+    "official_name": "After Makeup Cleansing Balm",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://ofracosmetics.com/products/after-makeup-cleansing-balm.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0072",
+    "official_name": "Clarifying Lotion 2 For Dry Combination Skin",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clarifying-lotion-2.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0074",
+    "official_name": "Caffeine Eye Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.theinkeylist.com/products/caffeine-eye-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0076",
+    "official_name": "moisturizing hair bath",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://oway.com/en-eu/products/moisturizing-hair-bath-new.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0084",
+    "official_name": "CeraVe PM Facial Moisturizing Lotion",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-creme-hydratante-visage-185497.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://uk.lorealdermatologicalbeautypartnershop.com/en_IE/facial-moisturiser-pm-no-spf/GB3337875597449.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0101",
+    "official_name": "Hyaluronic Acid Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.theinkeylist.com/products/hyaluronic-acid-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0105",
+    "official_name": "CeraVe Hydrating Cleanser",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/cerave-hydrating-cleanser-fr.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/creme-lavante-hydratante"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0112",
+    "official_name": "Aloe Vera Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/aloe-vera-toner.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0118",
+    "official_name": "Dramatically Different Hydrating Jelly",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/dramatically-different-hydrating-jelly.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0120",
+    "official_name": "CeraVe Hydrating Cream-to-Foam Cleanser",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-creme-moussante-nettoyante-hydratante-215732.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/creme-moussante-nettoyante-hydratante"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0126",
+    "official_name": "Alpha Grapefruit Cleansing Lotion Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/alpha-grapefruit-cleansing-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0134",
+    "official_name": "CeraVe Hydrating Hyaluronic Acid Serum",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-serum-acide-hyaluronique-hydratant-246161.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/serum-hydratant-acide-hyaluronique"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0140",
+    "official_name": "Cucumber Cleansing Lotion Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/cucumber-cleansing-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0142",
+    "official_name": "GEL CONTOUR DES YEUX",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/vichy-mineral-89-eyes-hyaluronic-acid-eye-gel-cream-with-caffeine"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875596763"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/mineral89-gel-yeux"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0145",
+    "official_name": "Clarifying Lotion 3 For Combination Oily Skin",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clarifying-lotion-3-16-5-fl-oz.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0147",
+    "official_name": "CeraVe Moisturizing Cream",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/baume-hydratant"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-baume-hydratant-185499.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0153",
+    "official_name": "Drying Mask",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/drying-mask.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0155",
+    "official_name": "Sérum Booster quotidien fortifiant et repulpant",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/serum-booster-mineral89"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875543248"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/vichy-mineral-89-hydrating-plumping-daily-booster-hyaluronic-acid-serum"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/vichy-mineral-89-serum-176339.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0158",
+    "official_name": "Moisture Surge 100H Auto-Replenishing Hydrator",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/moisture-surge-100h-auto-replenishing-hydrator.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0160",
+    "official_name": "CeraVe Moisturizing Lotion",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.com/skincare/moisturizers/daily-moisturizing-lotion"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/cerave-moisturizing-lotion.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/lait-hydratant"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0166",
+    "official_name": "Facial Spray With Aloe, Chamomile and Lavender",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-chamomile-and-lavender.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0178",
+    "official_name": "Facial Spray With Aloe, Cucumber And Green Tea",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-cucumber-and-green-tea.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0189",
+    "official_name": "Facial Spray With Aloe, Herbs And Rosewater",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-herbs-and-rosewater.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0190",
+    "official_name": "4oz Vitamin C Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://ofracosmetics.com/products/4oz-vitamin-c-cleanser.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0198",
+    "official_name": "Facial Spray With Aloe, Sage And Orange Blossom",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-sage-and-orange.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0205",
+    "official_name": "Glycolic Acid Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/glycolic-acid-toner.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0208",
+    "official_name": "Resurfacing Retinol Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0212",
+    "official_name": "Glycolic Foaming Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/glycolic-foaming-cleanser.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0218",
+    "official_name": "Hydro Moisturizer with Vitamin C",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/hydro-moisturizer-with-vitamin-c.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0224",
+    "official_name": "Orange Cleansing Soap",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/orange-cleansing-soap.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0226",
+    "official_name": "Baby Moisturizing Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/baby/baby-moisturizing-cream"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0230",
+    "official_name": "Seaweed Cleansing Lotion Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/seaweed-cleansing-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0235",
+    "official_name": "Special Cleansing Lotion \"C\" Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/special-cleansing-lotion-c.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0236",
+    "official_name": "Baby Moisturizing Lotion",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/baby/baby-moisturizing-lotion"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0248",
+    "official_name": "Balancing Air Foam Facial Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/cleansers/air-foam-foaming-facial-cleanser"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0252",
+    "official_name": "Huile Lavante Moussante Hydratante",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-huile-lavante-moussante-hydratante-219672.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875773430"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/huile-lavante-moussante-hydratante"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/cerave-hydrating-foaming-oil-cleanser"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0261",
+    "official_name": "TRAITEMENT ANTI-TRANSPIRANT 48H - ANTI-TRACES - ROLL-ON",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871324599"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-roll-on-antitranspirant-48h-anti-traces-jaunes-et-blanches-sans-effet-carton"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/vichy-anti-marks-48hr-roll-on-deodorant-no-white-yellow-marks"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-anti-transpirant-anti-trace-bille-125052.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0275",
+    "official_name": "A.H.A Botanical Body Soap",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/aha-botanical-body-soap.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0313",
+    "official_name": "Baby Wash & Shampoo",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/baby/baby-wash-shampoo"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0340",
+    "official_name": "Gentle Hydrating Conditioner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/haircare/conditioner/gentle-hydrating-conditioner"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0341",
+    "official_name": "SHAMPOOING ÉNERGISANT ANTI-CHUTE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-shampooing-energisant"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871311292"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://alshaheera.com/en/store/products/404135/dercos-energizing-shampoo-200-ml"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/vichy-dercos-energy-stimulatinganti-hair-loss-shampoo-with-aminexil"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0352",
+    "official_name": "Gentle Hydrating Shampoo",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/haircare/shampoo/gentle-hydrating-shampoo"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0363",
+    "official_name": "SA Body Wash for Rough & Bumpy Skin",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.cerave.com/skincare/cleansers/sa-body-wash-for-rough-and-bumpy-skin"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0364",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT 72H - ROLL-ON",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.beautywellnessiq.com/products/vichy-homme-extreme-control-72hr-anti-perspirant-roll-on-deodorant"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/deodorants-homme/vichy-homme-deodorant-anti-transpirant-72heures"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871320362"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0402",
+    "official_name": "Blush Mallow Soft Blusher",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/blush-mallow-soft-blusher.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0426",
+    "official_name": "Crystal Burst Liquid Lipstick",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/crystal-burst-liquid-lipstick.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0435",
+    "official_name": "Blush - Radiant",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://ofracosmetics.com/products/blush-radiant.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0442",
+    "official_name": "Eyebrow Contouring 4-Tip Pen",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/eyebrow-contouring-4-tip-pen.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0452",
+    "official_name": "Freedom Creator Lip Palette",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/freedom-creator-lip-palette-1.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0460",
+    "official_name": "Glitter Dazzle Eye Topper",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/glitter-dazzle-eye-topper.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0467",
+    "official_name": "H20 Fresh Dewy Hydrating Face Primer",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/hydrating-mattifying-face-primer-1.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0469",
+    "official_name": "Highlighter - All of the Lights",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://ofracosmetics.com/products/all-of-the-lights-highlighter.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0483",
+    "official_name": "Love Struck Blusher + Bronzer",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/love-struck-blusher-bronzer.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0488",
+    "official_name": "Luxe Pro Powder",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/luxe-pro-powder-1.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0498",
+    "official_name": "Prime Time Makeup Primer Spray",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://jcatbeauty.com/products/prime-time-makeup-primer-spray-1.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0502",
+    "official_name": "British Rose Body Butter",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/british-rose-body-butter.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0505",
+    "official_name": "British Rose Shower Gel",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/british-rose-shower-gel.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0507",
+    "official_name": "Glowing Cherry Blossom Body Mist",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/glowing-cherry-blossom-body-mist.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0515",
+    "official_name": "British Rose Hand Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/british-rose-hand-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0525",
+    "official_name": "Radiant Bright Underarm Serum-Cucumber & Green Tea",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.elryan.com/en/beesline-radiant-bright-underarm-serum-vit-c-spray-cucumber-green-tea-150-ml-1853321.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/radiant-bright-underarm-serum-cucumber-green-tea.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-underarm-serum-cucumber-green-tea"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0526",
+    "official_name": "Radiant Bright Underarm Serum - Delays Shaving",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.elryan.com/en/beesline-radiant-bright-underarm-serum-vit-c-spray-delays-shaving-150-ml-1853317.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-underarm-serum-delay-shaving"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/radiant-bright-underarm-serum-delays-shaving.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0551",
+    "official_name": "Coconut Shower Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/coconut-shower-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0552",
+    "official_name": "White Musk Body Lotion",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/white-musk-r-body-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0562",
+    "official_name": "British Rose Body Yogurt",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/british-rose-body-yogurt.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0586",
+    "official_name": "Pigmentbio Sensitive areas",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.bioderma.co.uk/content/bioderma/gb/en/products/product-page.html/pigmentbio-sensitive-areas.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.bioderma.ae/our-products/pigmentbio/sensitive-areas"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/bioderma-pigmentbio-sensitive-areas.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0587",
+    "official_name": "Feminine Hygienic Wash",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/hygienic-wash"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/hygienic-wash.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://mohmdpharmacy.com/en/shop/401046-beesline-feminine-hygienic-intimate-wash-200ml-12759"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0621",
+    "official_name": "Hand and Nail Moisturizing Treatment Cream",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0651",
+    "official_name": "Multi-Peptide Lash and Brow Serum",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0702",
+    "official_name": "Camomile Gentle Eye Makeup Remover",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/camomile-gentle-eye-makeup-remover.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0720",
+    "official_name": "Almost Lipstick in Black Honey, Pink Honey and Nude Honey",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/almost-lipstick-in-black-honey-pink-honey-and-nude-honey.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0819",
+    "official_name": "Moisture Surge Lip Hydro-Plump Treatment",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/moisture-surge-lip-hydro-plump-treatment.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0851",
+    "official_name": "Double Serum Foundation",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0885",
+    "official_name": "Superbalanced Makeup",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/superbalanced-makeup.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0886",
+    "official_name": "Lash Sensational Sky High",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.target.com/p/-/A-79858546"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vitacost.com/products/maybelline-lash-sensational-sky-high-mascara-801-very-black-0-24-fl-oz-7-2-ml-104334"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.maybelline.com/eye-makeup/mascara/lash-sensational-sky-high-washable-mascara-makeup?variant=Very+Black"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0917",
+    "official_name": "The 6 Peptide Skin Booster Serum",
+    "variants": 2,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vitacost.com/products/cosrx-the-6-peptide-skin-booster-serum-5-07-fl-oz-150-ml-131351.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cdn.shopify.com/s/files/1/0804/8974/2651/files/39_a111ad39-f3d5-48ba-8e34-cbbb34a0589e.jpg?v=1781983033"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0918",
+    "official_name": "Double Serum",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0920",
+    "official_name": "Multi-Peptide + Copper Peptides 1% Serum",
+    "variants": 2,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0922",
+    "official_name": "Whitening Lifting Facial Foam",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.elryan.com/en/whitening-lifting-facial-foam-150-ml-beesline-1255232.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/whitening-lifting-facial-foam.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-whitening-lifting-facial-foam"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0923",
+    "official_name": "Double Serum Light Texture",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0932",
+    "official_name": "Retinol in Squalane",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.revoxb77.com/products/retinol-in-squalane.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-in-squalane-water-free-solution-age-control.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-in-squalane-water-free-solution-age-control"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0933",
+    "official_name": "Marine Collagen + HA",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/revox-just-marine-collagen-ha-algae-solution.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/revox-just-marine-collagen-ha-algae-solution"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.revoxb77.com/products/marine-collagen-ha.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0940",
+    "official_name": "Super Peptide Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/super-peptide-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0953",
+    "official_name": "Retinol 0.5% in Squalane",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0966",
+    "official_name": "Double Serum Eye",
+    "variants": 1,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0967",
+    "official_name": "Instant Bright Eye Cream",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.elryan.com/en/instant-bright-eye-cream-15-mlbeesline-1384142.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/beesline-instant-bright-eye-cream"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://beesline.com/en-lb/products/instant-bright-eye-cream.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0969",
+    "official_name": "RETINOL Eye Contour Gel",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.revoxb77.com/products/eye-contour-gel.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://cosmeticca-iraq.com/en/products/revox-retinol-eye-gel-anti-wrinkle-concentrate-30ml.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.revoxb77.com/collections/retinol/products/eye-contour-gel"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0972",
+    "official_name": "Brightening Eye Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/brightening-eye-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0974",
+    "official_name": "Benefiance Wrinkle Smoothing Eye Cream",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://shop.ethosprofumerielauda.com/products/shiseido-wrinkle-smoothing-eye-cream.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.shiseido.com/us/en/benefiance-wrinkle-smoothing-eye-cream-0768614208570.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://eu.fragrance.com/en/shiseido-benefiance-wrinkle-smoothing-eye-cream-15-ml-1595"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0978",
+    "official_name": "Vitamin E Eye Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/vitamin-e-eye-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0984",
+    "official_name": "Hyaluronic Eye Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/hyaluronic-eye-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "IQB-0990",
+    "official_name": "Vitamin C Eye Glow Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/vitamin-c-eye-glow-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00000096045138",
+    "official_name": "Coconut Lip Butter",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/coconut-lip-butter.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714015459",
+    "official_name": "All About Clean Rinse-Off Foaming Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/all-about-clean-rinse-off-foaming-cleanser"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714236274",
+    "official_name": "Clinique For Men Face Wash",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clinique-for-men-face-wash.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714258511",
+    "official_name": "Take The Day Off Cleansing Oil",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/take-the-day-off-cleansing-oil.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714382742",
+    "official_name": "Clinique For Men Anti-Age Eye Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clinique-for-men-anti-age-eye-cream"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714598907",
+    "official_name": "Dramatically Different Moisturizing Lotion+",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/dramatically-different-moisturizing-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714744762",
+    "official_name": "Clinique For Men Charcoal Face Wash",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clinique-for-men-charcoal-face-wash.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714821234",
+    "official_name": "Take The Day Off Cleansing Balm",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/take-the-day-off-cleansing-balm.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00020714922689",
+    "official_name": "Dramatically Different Lipstick Shaping Lip Colour",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/dramatically-different-lipstick-shaping-lip-colour.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00062600621757",
+    "official_name": "Stubborn Texture Niacinamide Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.neutrogena.com/products/stubborn-texture-niacinamide-face-and-neck-serum/6806429"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00192333102749",
+    "official_name": "Clinique Smart Clinical Repair Wrinkle Correcting Eye Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clinique-smart-clinical-repair-wrinkle-correcting-eye-cream"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00192333164587",
+    "official_name": "High Impact High-Fi Full Volume Mascara",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/high-impact-high-fi-full-volume-mascara.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00695652145638",
+    "official_name": "All About Clean Liquid Facial Soap Mild for Dry Combination Skin Types",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/all-about-clean-liquid-facial-soap-mild-for-dry-combination-skin-types.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190045",
+    "official_name": "Granactive Retinoid 2% Emulsion",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/granactive-retinoid-2-emulsion-serum-100419.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190342",
+    "official_name": "100% Organic Cold-Pressed Rose Hip Seed Oil",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/100-organic-cold-pressed-rose-hip-seed-face-oil-100394.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190373",
+    "official_name": "Lactic Acid 10% + HA",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100426.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190588",
+    "official_name": "Azelaic Acid Suspension 10%",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190670",
+    "official_name": "Caffeine Solution 5% + EGCG Eye Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915190731",
+    "official_name": "Natural Moisturizing Factors + HA",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915193954",
+    "official_name": "Granactive Retinoid 5% in Squalane",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/granactive-retinoid-5-in-squalane-serum-100421.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915233551",
+    "official_name": "Saccharomyces Ferment 30% Milky Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/saccharomyces-ferment-30-milky-toner-100647.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00769915234411",
+    "official_name": "GF 15% Solution",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/gf-15-solution-growth-factors-serum-100702.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00785364010017",
+    "official_name": "Botanical Facial Gel",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/botanical-facial-gel.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00785364010178",
+    "official_name": "Cleansing Oil",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/cleansing-oil.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00785364010277",
+    "official_name": "Seaweed Cleansing Soap",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/seaweed-cleansing-soap.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00785364010321",
+    "official_name": "Enzyme Cleansing Gel",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/enzyme-cleansing-gel.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00885238268473",
+    "official_name": "Drying Lotion",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.mariobadescu.com/products/drying-lotion.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-00885257132847",
+    "official_name": "Clinique For Men Face Scrub",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.clinique.com/products/clinique-for-men-face-scrub.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03215662980011",
+    "official_name": "Gel nettoyant assainissant",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3215662980011"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/gel-nettoyant-assainissant"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337871318895",
+    "official_name": "GEL DE RASAGE ANTI-IRRITATIONS - SENSI SHAVE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/cremes-a-raser/vichy-homme-sensi-shave-gel-de-rasage-anti-irritations"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871318895"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337871320331",
+    "official_name": "Déodorant ultra-frais - Aérosol",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/deodorants-homme/vichy-homme-deodorant-ultra-frais-aerosol"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871320331"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337871322502",
+    "official_name": "CRÈME DE NUIT H.A. ANTI-RIDES RAFFERMISSANTE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-creme-de-nuit-anti-rides-raffermissante-ha"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871322502"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337871322595",
+    "official_name": "Déodorant 24H toucher sec – Roll-on",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871322595"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-deodorant-roll-on-24heures-toucher-sec"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-24h-toucher-sec-sans-sels-d-aluminium-113019.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337871323332",
+    "official_name": "SOIN YEUX H.A. ANTI-RIDES RAFFERMISSANT",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337871323332"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/liftactiv-soin-yeux-ha-anti-rides-raffermissant"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875486736",
+    "official_name": "SHAMPOOING ULTRA-APAISANT - CHEVEUX SECS OU COLORÉS",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875486736"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/dercos-shampooing-ultra-apaisant-cuirs-chevelus-sensibles-et-cheveux-secs"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875553155",
+    "official_name": "Déodorant Minéral - Aérosol",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/vichy-deodor-mineral-48h-aerosol-179112.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/deodorants/deodorants-deodorant-mineral-aerosol"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875553155"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875597197",
+    "official_name": "Gel Moussant",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875597197"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-gel-moussant-185501.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/gel-moussant"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875647212",
+    "official_name": "SOIN GLOBAL HYDRATANT ANTI-ÂGE - STRUCTURE FORCE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/hommes/cremes-pour-le-visage/vichy-homme-soin-global-hydratant-anti-age-structure-force"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875647212"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875660617",
+    "official_name": "SOIN QUOTIDIEN DOUBLE CORRECTION",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875660617"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/soin-double-correction-normaderm-phytosolution"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875663083",
+    "official_name": "GEL NETTOYANT PURIFIANT INTENSE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875663083"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://alshaheera.com/en/store/products/328962/normaderm-intensive-purifying-gel-400-ml"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875722520",
+    "official_name": "COLLAGEN SPECIALIST 16 Crème de nuit",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-collagen-specialist-16-night-cream"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875722520"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875787222",
+    "official_name": "SHAMPOOING PSOLUTION",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-psolution"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875787222"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875814652",
+    "official_name": "Crème Hydratante Visage SPF50",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage-spf50"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-spf-50-creme-hydratante-visage-245833.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875814652"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875831888",
+    "official_name": "CRÈME BOOST D’HYDRATATION 72H",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875831888"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.elryan.com/en/mineral-89-72h-moisture-boosting-cream-50-ml-vichy-1404119.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/creme-boost-d-hydratation-72h-mineral-89"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875840620",
+    "official_name": "Crème Hydratante Visage SPF30",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875840620"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/creme-hydratante-visage-spf30"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-spf-30-creme-hydratante-visage-243116.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875895781",
+    "official_name": "FLUIDE QUOTIDIEN BOOST D HYDRATATION 72H SPF 50+",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/fluide-quotidien-boost-d-39-hydratation-72h-spf-50-mineral-89"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875895781"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875904285",
+    "official_name": "Lait Hydratant Intensif",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/hydratants/lait-hydratant-intensif"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875904285"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-lait-hydratant-intensif-257752.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875923859",
+    "official_name": "Gel Moussant Anti-Imperfections",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/nettoyants/gel-moussant-anti-imperfections"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875923859"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-gel-moussant-anti-imperfection-235086.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875945622",
+    "official_name": "Fluide Invisible Toucher Sec SPF50+ Haute Protection",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875945622"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/soins-solaires/fluide-invisible-toucher-sec"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.vidal.fr/parapharmacie/cerave-solaire-spf-50-fluide-invisible-toucher-sec-265827.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03337875945738",
+    "official_name": "Lait Solaire Invisible Hydratant SPF50+ Haute Protection",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3337875945738"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cerave.fr/nos-produits/soins-solaires/lait-solaire-spf50"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542525671",
+    "official_name": "Shampooing Nutrition Intense Pure Huile d’Avocat & Beurre de Karité",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/a-lhuile-davocat-et-beurre-de-karite/shampooing"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542525671"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.lidl.fr/static/assets/Liste_des_produits_compares_16052024-998264.pdf#page=19"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542525688",
+    "official_name": "SHAMPOOING À L'HUILE D'ARGAN ET CRANBERRY",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542525688"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.auchan.fr/garnier-ultra-doux-shampoing-couleur-pour-cheveux-colores-ou-meches-a-l-huile-d-argan-et-cranberry/pr-C1619768"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/a-lhuile-dargan-et-de-cranberry/shampooing"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542525800",
+    "official_name": "Shampooing Réparation Intense Érable Guérisseur",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542525800"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/erable-guerisseur/shampooing-reparation-intense"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542525817",
+    "official_name": "Après-Shampooing Érable Guérisseur",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542525817"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/erable-guerisseur/apres-shampooing-reparation-intense"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542572194",
+    "official_name": "APRÈS-SHAMPOOING INFUSION D’EAU DE RIZ & AMIDON",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542572194"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/cheveux/ultra-doux/eau-de-riz-amidon/apres-shampooing-infusion-d-eau-de-riz-et-amidon"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-03600542586085",
+    "official_name": "Gel Nettoyant Booster D'Éclat Vitamine C",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.garnier.fr/nos-marques/soin-du-visage/pure-active/gel-nettoyant-booster-d-eclat-a-la-vitamine-c"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/3600542586085"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808130573",
+    "official_name": "GEL DOUCHE HOMME PEAU SENSIBLE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/gel-douche-homme-peau-sensible-40058081305730040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808130573"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808181377",
+    "official_name": "SOIN DE JOUR MATIFIANT",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-de-jour-matifiant-40058081813770040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808181377"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808221851",
+    "official_name": "BAUME APRÈS RASAGE HOMME PEAU SENSIBLE 24H",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808221851"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/baume-apr%c3%a8s-rasage-homme-peau-sensible-24h-40058082218510040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808223039",
+    "official_name": "Gel à raser Hydrocare",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808223039"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/gel-%c3%a0-raser-hydrocare-40058082230390040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808223855",
+    "official_name": "CRÈME HYDRATANTE ANTI FATIGUE ACTIVE ENERGY",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-hydratante-anti-fatigue-active-energy-40058082238550040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808223855"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808801497",
+    "official_name": "GEL ANTI-AGE HYALURON HYDRATANT HOMME",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/gel-anti-age-hyaluron-hydratant-homme-40058088014970040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808801497"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808890576",
+    "official_name": "NIVEA SOFT CRÈME SENSATION FRAICHEUR VISAGE CORPS & MAINS",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/creme-multiusage-hydratante-40058088905760040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808890576"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808899296",
+    "official_name": "DOUCHE SOIN CRÈME CARE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/douche-soin-cr%c3%a8me-care-40058088992960040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808899296"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808930449",
+    "official_name": "SOIN DE JOUR APAISANT SPF15",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808930449"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-de-jour-apaisant-spf15-40058089304490040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005808966875",
+    "official_name": "SOIN DE NUIT REGENERANT Q10 ANTI-RIDES POWER",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005808966875"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-de-nuit-regenerant-q10-anti-rides-power-40058089668750040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900192479",
+    "official_name": "SOIN DE JOUR EXTRA FERMETÉ Q10 ANTI-RIDES POWER SPF 30",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-de-jour-extra-fermete-q10-anti-rides-power-spf-30-40059001924790040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900192479"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900242914",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY PROTECT & CARE 72H",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900242914"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-femme-spray-protect-and-care-72h-40059002429140040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900363756",
+    "official_name": "SPRAY SOLAIRE COLORÉ PROTECT & HYDRATE KIDS FPS 50+",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900363756"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/spray-solaire-colore-protect-and-hydrate-kids-fps-50plus-40059003637560040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900485120",
+    "official_name": "EAU MICELLAIRE APAISANTE PEAUX SENSIBLES",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900485120"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/eau-micellaire-apaisante-peaux-sensibles-40059004851200040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900516893",
+    "official_name": "DÉMAQUILLANT YEUX ECLAT WATERPROOF",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900516893"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/demaquillant-yeux-ultra-sensible-40059005168930040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900545589",
+    "official_name": "SOIN DE NUIT APAISANT Q10 ANTI-RIDES SENSITIVE",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-de-nuit-apaisant-q10-anti-rides-sensitive-40059005455890040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900545589"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900573032",
+    "official_name": "TONIQUE DOUCEUR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900573032"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/tonique-douceur-40059005730320040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900573209",
+    "official_name": "SOIN JOUR FRAICHEUR PEAUX NORMALES SPF15",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900573209"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-jour-fraicheur-peaux-normales-spf15-40059005732090040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900573230",
+    "official_name": "DÉMAQUILLANT YEUX EFFICACITÉ WATERPROOF",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900573230"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/demaquillant-yeux-sensibles-40059005732300040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900573285",
+    "official_name": "SOIN JOUR DOUCEUR PEAUX SECHES SPF15",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-jour-douceur-peaux-seches-spf15-40059005732850040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900573285"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900597243",
+    "official_name": "LAIT SOLAIRE SENSITIVE PROTECTION IMMÉDIATE FPS 50+",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/lait-solaire-sensitive-protection-immediate-fps-50plus-40059005972430040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900597243"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900683397",
+    "official_name": "CREME NETTOYANTE DOUCEUR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/creme-nettoyante-douceur-40059006833970040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900683397"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900766021",
+    "official_name": "NATURALLY GOOD SOIN ANTI-ÂGE TOUS TYPES DE PEAUX",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900766021"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-jour-anti-age-40059007660210040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900977953",
+    "official_name": "GEL NETTOYANT DERMA SKIN CLEAR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/gel-nettoyant-derma-skin-clear-40059009779530040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900977953"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04005900978035",
+    "official_name": "NIVEA GOMMAGE DERMA SKIN CLEAR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/nivea-gommage-derma-skin-clear-40059009780350040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4005900978035"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000016498",
+    "official_name": "NIVEA SÉRUM EFFET LIFTANT AU BAKUCHIOL",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/nivea-serum-effet-liftant-au-bakuchiol-40060000164980040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000016498"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000024141",
+    "official_name": "CRÈME VISAGE POWER 2 EN 1 ANTI-TACHES ET ANTI-ÂGE SPF30",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-visage-power-2-en-1-anti-taches-et-anti-%c3%a2ge-spf30-40060000241410040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000024141"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000068145",
+    "official_name": "CRÈME CORPS ANTI-VERGETURES ET TACHES LUMINOUS 630",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-corps-anti-vergetures-et-taches-luminous-630-40060000681450040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000068145"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000078991",
+    "official_name": "LAIT CORPS NOURRISSANT",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/lait-corps-nourrissant-40060000789910040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000078991"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000102757",
+    "official_name": "CRÈME REPAIR & CARE PEAUX SENSIBLES",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000102757"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/cr%c3%a8me-repair-and-care-peaux-sensibles-40060001027570040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000123257",
+    "official_name": "SÉRUM PURIFIANT & APAISANT DERMA SKIN CLEAR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000123257"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/serum-purifiant-and-apaisant-derma-skin-clear-40060001232570040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000142258",
+    "official_name": "LAIT SOLAIRE PROTECT & HYDRATE KIDS FPS 50+",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/lait-solaire-protect-and-hydrate-kids-fps-50plus-40060001422580040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000142258"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000155913",
+    "official_name": "NIVEA SOFT DAILY UV CRÈME HYDRATANTE FPS15",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/nivea-soft-daily-uv-cr%c3%a8me-hydratante-fps15-40060001559130040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000155913"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000156002",
+    "official_name": "Fluide Jour Anti UV Quotidien FPS50+ 30 ml",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/fluide-jour-anti-uv-quotidien-fps50plus--30-ml-40060001560020040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000156002"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000163437",
+    "official_name": "SOIN Q10 FLUIDE ANTI-UV QUOTIDIEN FPS50 40 ML",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/soin-q10-fluide-anti-uv-quotidien-fps50-40-ml-40060001634370040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000163437"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000168524",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT FEMME SPRAY DERMA CONTROL DEFEND",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000168524"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-femme-spray-derma-control-defend-40060001685240040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000170886",
+    "official_name": "Gel douche soin Defend Derma Control",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000170886"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/gel-douche-soin-defend-derma-control-40060001708860040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000172712",
+    "official_name": "EAU MICELLAIRE DERMA SKIN CLEAR",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/eau-micellaire-derma-skin-clear-40060001727120040.html"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000172712"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-04006000173924",
+    "official_name": "DÉODORANT ANTI-TRANSPIRANT BILLE DERMA CONTROL DEFEND",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/4006000173924"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.nivea.fr/produits/deodorant-anti-transpirant-bille-derma-control-defend-40060001739240040.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197184124",
+    "official_name": "Tea Tree Skin Clearing Facial Wash",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/tea-tree-skin-clearing-facial-wash.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197197568",
+    "official_name": "Vitamin E Gentle Face Wash",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/vitamin-e-gentle-face-wash.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197252588",
+    "official_name": "Hemp Rescuing Face Protector",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/hemp-rescuing-face-protector.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197269623",
+    "official_name": "Vitamin E Moisturising Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/vitamin-e-moisturising-toner.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197546403",
+    "official_name": "Hemp Hand Protector",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/hemp-hand-protector.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197607326",
+    "official_name": "Seaweed Oil-Control Gel Cream",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/seaweed-oil-control-gel-cream.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197868918",
+    "official_name": "Ginger Scalp Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/ginger-scalp-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197932367",
+    "official_name": "Camomile Sumptuous Makeup Cleansing Butter",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/camomile-sumptuous-makeup-cleansing-butter.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197939359",
+    "official_name": "Maca Root & Aloe Fresh Kick Deodorant",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/maca-root-aloe-fresh-kick-deodorant.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197941512",
+    "official_name": "Hemp Foot Protector",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/hemp-foot-protector.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197941734",
+    "official_name": "British Rose Body Scrub",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/body-scrub-british-rose.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197957780",
+    "official_name": "Guarana & Coffee Energising Cleanser for Men",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/guarana-coffee-energising-cleanser-for-men.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05028197978839",
+    "official_name": "Ginger Anti-dandruff Shampoo",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.thebodyshop.com/products/ginger-anti-dandruff-shampoo.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-05060422297346",
+    "official_name": "Vitamin B, C and E Moisturizer",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.theinkeylist.com/products/vitamin-b-c-e-moisturizer.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-06106615191004",
+    "official_name": "AHA 30% + BHA 2% Peeling Solution",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://theordinary.com/en-us/aha-30-bha-2-peeling-solution-exfoliator-100400.html"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08800307373157",
+    "official_name": "Azelaic Acid CICA Skin Soothing Moisturizer",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/azelaic-acid-cica-skin-soothing-moisturizer.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08806443052901",
+    "official_name": "Salicylic Acid Cleanser",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.theinkeylist.com/products/salicylic-acid-cleanser.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809416470054",
+    "official_name": "BHA Blackhead Power Liquid",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809416470054"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/bha-blackhead-power-liquid.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809416470184",
+    "official_name": "Hyaluronic Acid Hydra Power Essence",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809416470184"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/hyaluronic-acid-hydra-power-essence.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809416470511",
+    "official_name": "Low pH Good Morning Gel Cleanser",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809416470511"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/low-ph-good-morning-gel-cleanser.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809416471655",
+    "official_name": "Two in One Poreless Power Liquid",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://alshaheera.com/en/store/products/329457/two-in-one-poreless-power-liquid-100-ml"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/two-in-one-poreless-power-liquid.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809416471655"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809576260120",
+    "official_name": "Centella Toning Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.skin1004.com/products/skin1004-madagascar-centella-toning-toner.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809576261059",
+    "official_name": "Hyalu-Cica Blue Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809576261172",
+    "official_name": "Centella Ampoule",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809598451926",
+    "official_name": "Hydrium Triple Hyaluronic Moisturizing Cleanser",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/triple-hyaluronic-moisturizing-cleanser.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809598451926"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809598452053",
+    "official_name": "Advanced Snail Radiance Dual Essence",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/advanced-snail-radiance-dual-essence.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809598452053"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809598453388",
+    "official_name": "Lip Sleep - Balancium Ceramide Lip Butter Sleeping Mask",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/lip-sleep-balancium-ceramide-lip-butter-sleeping-mask.js"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809598453388"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809598453661",
+    "official_name": "Salicylic Acid Daily Gentle Cleanser",
+    "variants": 1,
+    "gtin_variants": 1,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_approved_v4",
+        "url": "https://world.openbeautyfacts.org/product/8809598453661"
+      },
+      {
+        "field": "reference_approved_v4",
+        "url": "https://www.cosrx.com/products/salicylic-acid-daily-gentle-cleanser.js"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640734342",
+    "official_name": "Peach 77 Niacin Conditioning Milk",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/peach-77-niacin-conditioning-milk-1-1.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640734731",
+    "official_name": "Heartleaf 77 Clear Pad",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/heartleaf-77-toner-pad-160ml.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640735622",
+    "official_name": "Heartleaf Quercetinol Pore Deep Cleansing Foam",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/heartleaf-quercetinol-pore-deep-cleansing-foam.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640735790",
+    "official_name": "Heartleaf Pore Control Cleansing Oil",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/heartleaf-pore-control-cleansing-oil-200ml.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640736025",
+    "official_name": "Heartleaf 77 Soothing Toner",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/heartleaf-77-soothing-toner.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640736148",
+    "official_name": "Rice Enzyme Brightening Cleansing Powder",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/rice-enzyme-brightening-cleansing-powder.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640737848",
+    "official_name": "PDRN Hyaluronic Acid Capsule 100 Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/pdrn-hyaluronic-acid-capsule-100-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809640739019",
+    "official_name": "Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum.json"
+      }
+    ],
+    "before_identity_payload": false
+  },
+  {
+    "external_ref": "OBF-08809738316146",
+    "official_name": "Revive Eye Serum : Ginseng + Retinal",
+    "variants": 0,
+    "gtin_variants": 0,
+    "approved_formulas": 0,
+    "sources": [
+      {
+        "field": "reference_identity_approved_v4",
+        "url": "https://beautyofjoseon.com/products/revive-eye-serum-ginseng-retinal.json"
+      }
+    ],
+    "before_identity_payload": false
+  }
+]

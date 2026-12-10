@@ -75,4 +75,16 @@ export interface FormulaVersion {
   ingredients: { position: number; inci_name: string; is_active: boolean }[];
 }
 export type ReferenceVariant = LookupVariant & ReferenceStructured;
-export interface Reference { variants: ReferenceVariant[]; alerts: LookupAlert[] }
+/** Product identity can be retrieved without inventing a package variant or formula. */
+export interface ReferenceProduct {
+  product_id: string;
+  external_ref: string;
+  official_name: string | null;
+  brand: string | null;
+  identity_status: 'verified' | 'candidate_unverified' | 'retired';
+  regulatory_class: string;
+  category: string | null;
+  scope: 'commercial_identity_only';
+  sources: { url: string; title: string | null; last_verified_at: string | null }[];
+}
+export interface Reference { product?: ReferenceProduct | null; variants: ReferenceVariant[]; alerts: LookupAlert[] }

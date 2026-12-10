@@ -12,7 +12,7 @@ import { VerdictBadge } from '../../ui/VerdictCard';
 import { selectReferenceFormula } from '@syn/scan-signals';
 import { CosmeticAssessmentCard } from '../../ui/CosmeticAssessmentCard';
 import { usePalette } from '../../ui/theme';
-import { referencePresentation } from '../../scan/referencePresentation';
+import { referencePresentation, retrievedIdentity } from '../../scan/referencePresentation';
 
 export default function Result() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -24,6 +24,7 @@ export default function Result() {
   if (!rec?.verdict || !rec.build) return <Screen><Card><T>{navigation.missing}</T><Button title={navigation.home} onPress={()=>router.replace('/')} /></Card></Screen>;
   const v = rec.verdict;
   const variant = rec.build.variant;
+  const identity = retrievedIdentity(rec.reference?.product, lang);
   const used = rec.build.used;
   const scope = referencePresentation(variant, rec.reference?.variants.length ?? 0, rec.identifiedBy === 'barcode' && rec.barcode?.checkDigitValid === true, lang);
   // Not in our reference, but named by a regulator's alert: show the name exactly as the authority published it.
@@ -47,11 +48,13 @@ export default function Result() {
               : <><T muted style={{ fontSize: 12 }}>{t.result.yourScan}</T><T style={{ fontSize: 13, textAlign: 'center' }}>{yourScan}</T></>}
           </View>
         </View>
-        <T bold style={{ fontSize: 18 }}>{variant?.official_name ?? used.productName ?? alertName ?? t.result.unknownProduct}</T>
+        <T bold style={{ fontSize: 18 }}>{variant?.official_name ?? identity?.official_name ?? used.productName ?? alertName ?? t.result.unknownProduct}</T>
         <T muted style={{ fontSize: 13 }}>
-          {[variant?.brand, scope.status ?? (variant && t.status[variant.verification_status]), rec.barcode?.gtin14 ?? rec.barcode?.raw].filter(Boolean).join(' · ')}
+          {[variant?.brand ?? identity?.brand, scope.status ?? (variant ? t.status[variant.verification_status] : identity?.status), rec.barcode?.gtin14 ?? rec.barcode?.raw].filter(Boolean).join(' · ')}
         </T>
         {scope.explanation && <T style={{ fontSize: 14 }}>{scope.explanation}</T>}
+        {!variant && identity && <T style={{ fontSize: 14 }}>{identity.explanation}</T>}
+        {identity?.sources.map(source => <T key={source.url} accessibilityRole="link" style={{ fontSize: 13 }} onPress={() => Linking.openURL(source.url)}>{source.title ?? source.url}</T>)}
         <VerdictBadge verdict={v.verdict} />
         {banners.map((a) => (
           <View key={a} accessibilityRole="alert" style={{ backgroundColor: p.banner, borderRadius: 10, padding: 10 }}>

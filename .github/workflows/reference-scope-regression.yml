@@ -7,6 +7,7 @@ on:
       - 'syn/apps/mobile/**'
       - 'syn/packages/**'
       - 'syn/supabase/**'
+      - 'syn/web-reference-retrieval/**'
       - '.github/workflows/reference-scope-regression.yml'
 permissions:
   contents: read
@@ -37,6 +38,8 @@ jobs:
       - run: npm test
         working-directory: syn
       - run: npm run typecheck -w @syn/mobile -w @syn/scan-signals
+        working-directory: syn
+      - run: node --test web-reference-retrieval/test/identity-search.test.mjs
         working-directory: syn
       - run: pip install pytest 'psycopg[binary]'
       - run: python -m pytest supabase/tests/test_public_rpc.py -q

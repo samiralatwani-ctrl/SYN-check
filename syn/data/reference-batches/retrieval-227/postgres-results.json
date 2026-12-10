@@ -1,0 +1,64 @@
+{
+  "scope": "all columns and live PK/UNIQUE/CHECK/FK constraints of eight reference tables; external FK parents represented by ID stubs; no auth/RLS clone",
+  "restore_checks": {
+    "sources": {
+      "rows": 295,
+      "exact_rowset": true
+    },
+    "evidence": {
+      "rows": 274,
+      "exact_rowset": true
+    },
+    "products": {
+      "rows": 1075,
+      "exact_rowset": true
+    },
+    "evidence_sources": {
+      "rows": 413,
+      "exact_rowset": true
+    },
+    "brands": {
+      "rows": 11,
+      "exact_rowset": true
+    },
+    "ingredients": {
+      "rows": 115,
+      "exact_rowset": true
+    },
+    "formula_versions": {
+      "rows": 11,
+      "exact_rowset": true
+    },
+    "product_variants": {
+      "rows": 114,
+      "exact_rowset": true
+    }
+  },
+  "production_writes": 0,
+  "live_constraints_recreated": 36,
+  "after": {
+    "products": 1132,
+    "verified": 227
+  },
+  "new_identity_searches_passed": 109,
+  "repeat_rejected_by_preimage_guard": true,
+  "source_counts": {
+    "sources": 404,
+    "evidence": 383,
+    "evidence_sources": 522
+  },
+  "retrieval": {
+    "all_products_passed": 227,
+    "names_searchable": 227,
+    "missing_variant_cards_recovered": 118,
+    "legacy_arrays_unchanged": 227,
+    "source_metadata_only": true,
+    "function_acl_owner_security_preserved": true,
+    "unknown_candidate_retired_blocked": true,
+    "formula_approvals_added": 0,
+    "production_writes": 0,
+    "dependency_scope": "formula/image/GTIN-alert helper outputs replayed from read-only production snapshots; function SQL and restored reference tables executed in PostgreSQL 16.2"
+  },
+  "restore_verified": true,
+  "release_sql_sha256": "190c07d09875133ccdc4f9ff892f09b8444204a7022121bc7fbfe546c40a8ada"
+}
