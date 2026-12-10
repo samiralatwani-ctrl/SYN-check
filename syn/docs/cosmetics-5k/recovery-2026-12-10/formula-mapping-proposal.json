@@ -1,0 +1,1403 @@
+[
+  {
+    "external_ref": "IQB-0851",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+    "formula_code": "01M4520",
+    "raw_sha256": "6c6c10065b89a2810dd8d8e6160928ca9773016a634614419a607a2e1ac3a035",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "AQUA/WATER/EAU"
+      },
+      {
+        "position": 2,
+        "inci_label": "GLYCERIN"
+      },
+      {
+        "position": 3,
+        "inci_label": "C15-19 ALKANE"
+      },
+      {
+        "position": 4,
+        "inci_label": "CI 77891/TITANIUM DIOXIDE"
+      },
+      {
+        "position": 5,
+        "inci_label": "CI 77492/IRON OXIDES"
+      },
+      {
+        "position": 6,
+        "inci_label": "DIMETHICONE"
+      },
+      {
+        "position": 7,
+        "inci_label": "DICAPRYLYL CARBONATE"
+      },
+      {
+        "position": 8,
+        "inci_label": "LAURYL PEG-9 POLYDIMETHYLSILOXYETHYL DIMETHICONE"
+      },
+      {
+        "position": 9,
+        "inci_label": "BUTYLENE GLYCOL"
+      },
+      {
+        "position": 10,
+        "inci_label": "UNDECANE"
+      },
+      {
+        "position": 11,
+        "inci_label": "PENTYLENE GLYCOL"
+      },
+      {
+        "position": 12,
+        "inci_label": "ACRYLATES/DIMETHICONE COPOLYMER"
+      },
+      {
+        "position": 13,
+        "inci_label": "SQUALANE"
+      },
+      {
+        "position": 14,
+        "inci_label": "DIMETHICONE/PEG-10/15 CROSSPOLYMER"
+      },
+      {
+        "position": 15,
+        "inci_label": "CI 77491/IRON OXIDES"
+      },
+      {
+        "position": 16,
+        "inci_label": "TRIDECANE"
+      },
+      {
+        "position": 17,
+        "inci_label": "PARFUM/FRAGRANCE"
+      },
+      {
+        "position": 18,
+        "inci_label": "SODIUM CHLORIDE"
+      },
+      {
+        "position": 19,
+        "inci_label": "SILICA"
+      },
+      {
+        "position": 20,
+        "inci_label": "CI 77499/IRON OXIDES"
+      },
+      {
+        "position": 21,
+        "inci_label": "FRUCTOSE"
+      },
+      {
+        "position": 22,
+        "inci_label": "STEARALKONIUM HECTORITE"
+      },
+      {
+        "position": 23,
+        "inci_label": "GLYCERYL CAPRYLATE"
+      },
+      {
+        "position": 24,
+        "inci_label": "TROMETHAMINE"
+      },
+      {
+        "position": 25,
+        "inci_label": "TOCOPHERYL ACETATE"
+      },
+      {
+        "position": 26,
+        "inci_label": "ETHYLHEXYLGLYCERIN"
+      },
+      {
+        "position": 27,
+        "inci_label": "TRIETHOXYCAPRYLYLSILANE"
+      },
+      {
+        "position": 28,
+        "inci_label": "ESCIN"
+      },
+      {
+        "position": 29,
+        "inci_label": "CARBOMER"
+      },
+      {
+        "position": 30,
+        "inci_label": "PROPYLENE CARBONATE"
+      },
+      {
+        "position": 31,
+        "inci_label": "ALUMINUM HYDROXIDE"
+      },
+      {
+        "position": 32,
+        "inci_label": "ALOE BARBADENSIS LEAF JUICE POWDER"
+      },
+      {
+        "position": 33,
+        "inci_label": "SODIUM ACETYLATED HYALURONATE"
+      },
+      {
+        "position": 34,
+        "inci_label": "DISODIUM EDTA"
+      },
+      {
+        "position": 35,
+        "inci_label": "CAPRYLIC/CAPRIC TRIGLYCERIDE"
+      },
+      {
+        "position": 36,
+        "inci_label": "HYDROXYACETOPHENONE"
+      },
+      {
+        "position": 37,
+        "inci_label": "AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT"
+      },
+      {
+        "position": 38,
+        "inci_label": "PAPAIN"
+      },
+      {
+        "position": 39,
+        "inci_label": "CURCUMA LONGA (TURMERIC) ROOT EXTRACT"
+      },
+      {
+        "position": 40,
+        "inci_label": "MICA"
+      },
+      {
+        "position": 41,
+        "inci_label": "SODIUM LACTATE"
+      },
+      {
+        "position": 42,
+        "inci_label": "XANTHAN GUM"
+      },
+      {
+        "position": 43,
+        "inci_label": "MUSA SAPIENTUM (BANANA) FRUIT EXTRACT"
+      },
+      {
+        "position": 44,
+        "inci_label": "DIPROPYLENE GLYCOL"
+      },
+      {
+        "position": 45,
+        "inci_label": "1,2-HEXANEDIOL"
+      },
+      {
+        "position": 46,
+        "inci_label": "CAPRYLYL GLYCOL"
+      },
+      {
+        "position": 47,
+        "inci_label": "MARRUBIUM VULGARE EXTRACT"
+      },
+      {
+        "position": 48,
+        "inci_label": "SODIUM CITRATE"
+      },
+      {
+        "position": 49,
+        "inci_label": "CARAMEL"
+      },
+      {
+        "position": 50,
+        "inci_label": "COCO-GLUCOSIDE"
+      },
+      {
+        "position": 51,
+        "inci_label": "ALGIN"
+      },
+      {
+        "position": 52,
+        "inci_label": "DIPSACUS SYLVESTRIS EXTRACT"
+      },
+      {
+        "position": 53,
+        "inci_label": "PHENETHYL ALCOHOL"
+      },
+      {
+        "position": 54,
+        "inci_label": "TOCOPHEROL"
+      },
+      {
+        "position": 55,
+        "inci_label": "FURCELLARIA LUMBRICALIS EXTRACT"
+      },
+      {
+        "position": 56,
+        "inci_label": "CITRIC ACID"
+      },
+      {
+        "position": 57,
+        "inci_label": "ARBUTUS UNEDO FRUIT EXTRACT"
+      },
+      {
+        "position": 58,
+        "inci_label": "POTASSIUM SORBATE"
+      },
+      {
+        "position": 59,
+        "inci_label": "PALMITOYL TRIPEPTIDE-1"
+      },
+      {
+        "position": 60,
+        "inci_label": "MARIS SAL/SEA SALT/SEL MARIN"
+      },
+      {
+        "position": 61,
+        "inci_label": "PALMITOYL TETRAPEPTIDE-7"
+      },
+      {
+        "position": 62,
+        "inci_label": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL"
+      },
+      {
+        "position": 63,
+        "inci_label": "CI 14700/RED 4."
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0651",
+    "source_url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html",
+    "formula_code": null,
+    "raw_sha256": "74ecd011edafaf0d2041fe0bc958bcd2c395352e08fb668b790dd926874d113a",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "Aqua/Water/Eau"
+      },
+      {
+        "position": 2,
+        "inci_label": "Glycerin"
+      },
+      {
+        "position": 3,
+        "inci_label": "Butylene Glycol"
+      },
+      {
+        "position": 4,
+        "inci_label": "Myristoyl Pentapeptide-17"
+      },
+      {
+        "position": 5,
+        "inci_label": "Biotinoyl Tripeptide-1"
+      },
+      {
+        "position": 6,
+        "inci_label": "Oligopeptide-2"
+      },
+      {
+        "position": 7,
+        "inci_label": "Acetyl Tetrapeptide-3"
+      },
+      {
+        "position": 8,
+        "inci_label": "Caffeine"
+      },
+      {
+        "position": 9,
+        "inci_label": "Panthenol"
+      },
+      {
+        "position": 10,
+        "inci_label": "Arginine"
+      },
+      {
+        "position": 11,
+        "inci_label": "Glycine"
+      },
+      {
+        "position": 12,
+        "inci_label": "Glycoproteins"
+      },
+      {
+        "position": 13,
+        "inci_label": "Larix Europaea Wood Extract"
+      },
+      {
+        "position": 14,
+        "inci_label": "Trifolium Pratense (Clover) Flower Extract"
+      },
+      {
+        "position": 15,
+        "inci_label": "Camellia Sinensis Leaf Extract"
+      },
+      {
+        "position": 16,
+        "inci_label": "Dextran"
+      },
+      {
+        "position": 17,
+        "inci_label": "Maltodextrin"
+      },
+      {
+        "position": 18,
+        "inci_label": "Zinc Chloride"
+      },
+      {
+        "position": 19,
+        "inci_label": "Hydroxyethylcellulose"
+      },
+      {
+        "position": 20,
+        "inci_label": "Xanthan Gum"
+      },
+      {
+        "position": 21,
+        "inci_label": "Trisodium Ethylenediamine Disuccinate"
+      },
+      {
+        "position": 22,
+        "inci_label": "Polysorbate 20"
+      },
+      {
+        "position": 23,
+        "inci_label": "Sodium Metabisulfite"
+      },
+      {
+        "position": 24,
+        "inci_label": "Salicylic Acid"
+      },
+      {
+        "position": 25,
+        "inci_label": "Caprylyl Glycol"
+      },
+      {
+        "position": 26,
+        "inci_label": "1,2-Hexanediol"
+      },
+      {
+        "position": 27,
+        "inci_label": "Sodium Benzoate"
+      },
+      {
+        "position": 28,
+        "inci_label": "Benzoic Acid"
+      },
+      {
+        "position": 29,
+        "inci_label": "Ethylhexylglycerin"
+      },
+      {
+        "position": 30,
+        "inci_label": "Phenoxyethanol"
+      },
+      {
+        "position": 31,
+        "inci_label": "Chlorphenesin"
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0920",
+    "source_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+    "formula_code": null,
+    "raw_sha256": "10e51e470f84f258fd410806e440fe257500a88cf7ae76da1ccc1a921db39091",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "Aqua (Water)"
+      },
+      {
+        "position": 2,
+        "inci_label": "Glycerin"
+      },
+      {
+        "position": 3,
+        "inci_label": "Lactococcus Ferment Lysate"
+      },
+      {
+        "position": 4,
+        "inci_label": "Copper Tripeptide-1"
+      },
+      {
+        "position": 5,
+        "inci_label": "Acetyl Hexapeptide-8"
+      },
+      {
+        "position": 6,
+        "inci_label": "Pentapeptide-18"
+      },
+      {
+        "position": 7,
+        "inci_label": "Palmitoyl Tripeptide-1"
+      },
+      {
+        "position": 8,
+        "inci_label": "Palmitoyl Tetrapeptide-7"
+      },
+      {
+        "position": 9,
+        "inci_label": "Palmitoyl Tripeptide-38"
+      },
+      {
+        "position": 10,
+        "inci_label": "Dipeptide Diaminobutyroyl Benzylamide Diacetate"
+      },
+      {
+        "position": 11,
+        "inci_label": "Acetylarginyltryptophyl Diphenylglycine"
+      },
+      {
+        "position": 12,
+        "inci_label": "Sodium Hyaluronate Crosspolymer"
+      },
+      {
+        "position": 13,
+        "inci_label": "Sodium Hyaluronate"
+      },
+      {
+        "position": 14,
+        "inci_label": "Allantoin"
+      },
+      {
+        "position": 15,
+        "inci_label": "Glycine"
+      },
+      {
+        "position": 16,
+        "inci_label": "Alanine"
+      },
+      {
+        "position": 17,
+        "inci_label": "Serine"
+      },
+      {
+        "position": 18,
+        "inci_label": "Valine"
+      },
+      {
+        "position": 19,
+        "inci_label": "Isoleucine"
+      },
+      {
+        "position": 20,
+        "inci_label": "Proline"
+      },
+      {
+        "position": 21,
+        "inci_label": "Threonine"
+      },
+      {
+        "position": 22,
+        "inci_label": "Histidine"
+      },
+      {
+        "position": 23,
+        "inci_label": "Phenylalanine"
+      },
+      {
+        "position": 24,
+        "inci_label": "Arginine"
+      },
+      {
+        "position": 25,
+        "inci_label": "Aspartic Acid"
+      },
+      {
+        "position": 26,
+        "inci_label": "Trehalose"
+      },
+      {
+        "position": 27,
+        "inci_label": "Fructose"
+      },
+      {
+        "position": 28,
+        "inci_label": "Glucose"
+      },
+      {
+        "position": 29,
+        "inci_label": "Maltose"
+      },
+      {
+        "position": 30,
+        "inci_label": "Urea"
+      },
+      {
+        "position": 31,
+        "inci_label": "Sodium Pca"
+      },
+      {
+        "position": 32,
+        "inci_label": "Pca"
+      },
+      {
+        "position": 33,
+        "inci_label": "Sodium Lactate"
+      },
+      {
+        "position": 34,
+        "inci_label": "Citric Acid"
+      },
+      {
+        "position": 35,
+        "inci_label": "Hydroxypropyl Cyclodextrin"
+      },
+      {
+        "position": 36,
+        "inci_label": "Sodium Chloride"
+      },
+      {
+        "position": 37,
+        "inci_label": "Sodium Hydroxide"
+      },
+      {
+        "position": 38,
+        "inci_label": "Butylene Glycol"
+      },
+      {
+        "position": 39,
+        "inci_label": "Pentylene Glycol"
+      },
+      {
+        "position": 40,
+        "inci_label": "Acacia Senegal Gum"
+      },
+      {
+        "position": 41,
+        "inci_label": "Xanthan Gum"
+      },
+      {
+        "position": 42,
+        "inci_label": "Carbomer"
+      },
+      {
+        "position": 43,
+        "inci_label": "Polysorbate 20"
+      },
+      {
+        "position": 44,
+        "inci_label": "Dimethyl Isosorbide"
+      },
+      {
+        "position": 45,
+        "inci_label": "Sodium Benzoate"
+      },
+      {
+        "position": 46,
+        "inci_label": "Caprylyl Glycol"
+      },
+      {
+        "position": 47,
+        "inci_label": "Ethylhexylglycerin"
+      },
+      {
+        "position": 48,
+        "inci_label": "Phenoxyethanol"
+      },
+      {
+        "position": 49,
+        "inci_label": "Chlorphenesin"
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0918",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html",
+    "formula_code": "V4234A",
+    "raw_sha256": "be529f14a8beeedbaa744308176bb0a021127ed4103afaa115257be97864e191",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "AQUA/WATER/EAU"
+      },
+      {
+        "position": 2,
+        "inci_label": "SQUALANE"
+      },
+      {
+        "position": 3,
+        "inci_label": "HEXYL LAURATE"
+      },
+      {
+        "position": 4,
+        "inci_label": "GLYCERIN"
+      },
+      {
+        "position": 5,
+        "inci_label": "PENTYLENE GLYCOL"
+      },
+      {
+        "position": 6,
+        "inci_label": "PROPANEDIOL"
+      },
+      {
+        "position": 7,
+        "inci_label": "SILYBUM MARIANUM SEED OIL"
+      },
+      {
+        "position": 8,
+        "inci_label": "BUTYLENE GLYCOL"
+      },
+      {
+        "position": 9,
+        "inci_label": "ETHYLENE/PROPYLENE/STYRENE COPOLYMER"
+      },
+      {
+        "position": 10,
+        "inci_label": "PARFUM/FRAGRANCE"
+      },
+      {
+        "position": 11,
+        "inci_label": "FRUCTOSE"
+      },
+      {
+        "position": 12,
+        "inci_label": "TROMETHAMINE"
+      },
+      {
+        "position": 13,
+        "inci_label": "CARBOMER"
+      },
+      {
+        "position": 14,
+        "inci_label": "HYDROXYACETOPHENONE"
+      },
+      {
+        "position": 15,
+        "inci_label": "AVENA SATIVA (OAT) KERNEL EXTRACT"
+      },
+      {
+        "position": 16,
+        "inci_label": "ESCIN"
+      },
+      {
+        "position": 17,
+        "inci_label": "TOCOPHERYL ACETATE"
+      },
+      {
+        "position": 18,
+        "inci_label": "ETHYLHEXYLGLYCERIN"
+      },
+      {
+        "position": 19,
+        "inci_label": "ALOE BARBADENSIS LEAF JUICE POWDER"
+      },
+      {
+        "position": 20,
+        "inci_label": "SODIUM ACETYLATED HYALURONATE"
+      },
+      {
+        "position": 21,
+        "inci_label": "THEOBROMA CACAO (COCOA) EXTRACT"
+      },
+      {
+        "position": 22,
+        "inci_label": "CAPRYLIC/CAPRIC TRIGLYCERIDE"
+      },
+      {
+        "position": 23,
+        "inci_label": "AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT"
+      },
+      {
+        "position": 24,
+        "inci_label": "LEONTOPODIUM ALPINUM FLOWER/LEAF EXTRACT"
+      },
+      {
+        "position": 25,
+        "inci_label": "DISODIUM EDTA"
+      },
+      {
+        "position": 26,
+        "inci_label": "MALTODEXTRIN"
+      },
+      {
+        "position": 27,
+        "inci_label": "XANTHAN GUM"
+      },
+      {
+        "position": 28,
+        "inci_label": "BUTYLENE/ETHYLENE/STYRENE COPOLYMER"
+      },
+      {
+        "position": 29,
+        "inci_label": "CURCUMA LONGA (TURMERIC) ROOT EXTRACT"
+      },
+      {
+        "position": 30,
+        "inci_label": "PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES"
+      },
+      {
+        "position": 31,
+        "inci_label": "MELISSA OFFICINALIS LEAF EXTRACT"
+      },
+      {
+        "position": 32,
+        "inci_label": "CARAMEL"
+      },
+      {
+        "position": 33,
+        "inci_label": "HIPPOPHAE RHAMNOIDES KERNEL EXTRACT"
+      },
+      {
+        "position": 34,
+        "inci_label": "SODIUM LACTATE"
+      },
+      {
+        "position": 35,
+        "inci_label": "MUSA SAPIENTUM (BANANA) FRUIT EXTRACT"
+      },
+      {
+        "position": 36,
+        "inci_label": "OENOTHERA BIENNIS (EVENING PRIMROSE) FLOWER/LEAF/STEM EXTRACT"
+      },
+      {
+        "position": 37,
+        "inci_label": "HARUNGANA MADAGASCARIENSIS EXTRACT"
+      },
+      {
+        "position": 38,
+        "inci_label": "KALANCHOE PINNATA LEAF EXTRACT"
+      },
+      {
+        "position": 39,
+        "inci_label": "MANGIFERA INDICA (MANGO) LEAF EXTRACT"
+      },
+      {
+        "position": 40,
+        "inci_label": "SODIUM BENZOATE"
+      },
+      {
+        "position": 41,
+        "inci_label": "CITRIC ACID"
+      },
+      {
+        "position": 42,
+        "inci_label": "CENTAUREA CYANUS FLOWER EXTRACT"
+      },
+      {
+        "position": 43,
+        "inci_label": "TOCOPHEROL"
+      },
+      {
+        "position": 44,
+        "inci_label": "HEDYCHIUM CORONARIUM ROOT EXTRACT"
+      },
+      {
+        "position": 45,
+        "inci_label": "COCO-GLUCOSIDE"
+      },
+      {
+        "position": 46,
+        "inci_label": "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE"
+      },
+      {
+        "position": 47,
+        "inci_label": "DIPSACUS SYLVESTRIS EXTRACT"
+      },
+      {
+        "position": 48,
+        "inci_label": "GLYCINE SOJA (SOYBEAN) OIL"
+      },
+      {
+        "position": 49,
+        "inci_label": "ARUNDO DONAX STEM EXTRACT"
+      },
+      {
+        "position": 50,
+        "inci_label": "JANIA RUBENS EXTRACT"
+      },
+      {
+        "position": 51,
+        "inci_label": "POTASSIUM SORBATE"
+      },
+      {
+        "position": 52,
+        "inci_label": "SODIUM CITRATE"
+      },
+      {
+        "position": 53,
+        "inci_label": "MALPIGHIA EMARGINATA (ACEROLA) SEED EXTRACT"
+      },
+      {
+        "position": 54,
+        "inci_label": "ARBUTUS UNEDO FRUIT EXTRACT"
+      },
+      {
+        "position": 55,
+        "inci_label": "PALMITOYL TRIPEPTIDE-1"
+      },
+      {
+        "position": 56,
+        "inci_label": "CI 14700/RED 4"
+      },
+      {
+        "position": 57,
+        "inci_label": "PALMITOYL TETRAPEPTIDE-7."
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0923",
+    "source_url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html",
+    "formula_code": "V4467A",
+    "raw_sha256": "5048b50dd49b08108a5405d3e717698381290580f8785a1bc6194057ab065547",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "AQUA/WATER/EAU"
+      },
+      {
+        "position": 2,
+        "inci_label": "C9-12 ALKANE"
+      },
+      {
+        "position": 3,
+        "inci_label": "GLYCERIN"
+      },
+      {
+        "position": 4,
+        "inci_label": "UNDECANE"
+      },
+      {
+        "position": 5,
+        "inci_label": "CETEARYL ISONONANOATE"
+      },
+      {
+        "position": 6,
+        "inci_label": "ISONONYL ISONONANOATE"
+      },
+      {
+        "position": 7,
+        "inci_label": "PENTYLENE GLYCOL"
+      },
+      {
+        "position": 8,
+        "inci_label": "TRIDECANE"
+      },
+      {
+        "position": 9,
+        "inci_label": "PROPANEDIOL"
+      },
+      {
+        "position": 10,
+        "inci_label": "SILYBUM MARIANUM SEED OIL"
+      },
+      {
+        "position": 11,
+        "inci_label": "SQUALANE"
+      },
+      {
+        "position": 12,
+        "inci_label": "BUTYLENE GLYCOL"
+      },
+      {
+        "position": 13,
+        "inci_label": "FRUCTOSE"
+      },
+      {
+        "position": 14,
+        "inci_label": "ETHYLENE/PROPYLENE/STYRENE COPOLYMER"
+      },
+      {
+        "position": 15,
+        "inci_label": "PARFUM/FRAGRANCE"
+      },
+      {
+        "position": 16,
+        "inci_label": "TROMETHAMINE"
+      },
+      {
+        "position": 17,
+        "inci_label": "HYDROXYACETOPHENONE"
+      },
+      {
+        "position": 18,
+        "inci_label": "AVENA SATIVA (OAT) KERNEL EXTRACT"
+      },
+      {
+        "position": 19,
+        "inci_label": "TOCOPHERYL ACETATE"
+      },
+      {
+        "position": 20,
+        "inci_label": "ESCIN"
+      },
+      {
+        "position": 21,
+        "inci_label": "CARBOMER"
+      },
+      {
+        "position": 22,
+        "inci_label": "ETHYLHEXYLGLYCERIN"
+      },
+      {
+        "position": 23,
+        "inci_label": "ALOE BARBADENSIS LEAF JUICE POWDER"
+      },
+      {
+        "position": 24,
+        "inci_label": "SODIUM ACETYLATED HYALURONATE"
+      },
+      {
+        "position": 25,
+        "inci_label": "THEOBROMA CACAO (COCOA) EXTRACT"
+      },
+      {
+        "position": 26,
+        "inci_label": "CAPRYLIC/CAPRIC TRIGLYCERIDE"
+      },
+      {
+        "position": 27,
+        "inci_label": "AESCULUS HIPPOCASTANUM (HORSE CHESTNUT) EXTRACT"
+      },
+      {
+        "position": 28,
+        "inci_label": "LEONTOPODIUM ALPINUM FLOWER/LEAF EXTRACT"
+      },
+      {
+        "position": 29,
+        "inci_label": "BUTYLENE/ETHYLENE/STYRENE COPOLYMER"
+      },
+      {
+        "position": 30,
+        "inci_label": "DISODIUM EDTA"
+      },
+      {
+        "position": 31,
+        "inci_label": "MALTODEXTRIN"
+      },
+      {
+        "position": 32,
+        "inci_label": "XANTHAN GUM"
+      },
+      {
+        "position": 33,
+        "inci_label": "CURCUMA LONGA (TURMERIC) ROOT EXTRACT"
+      },
+      {
+        "position": 34,
+        "inci_label": "PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES"
+      },
+      {
+        "position": 35,
+        "inci_label": "MELISSA OFFICINALIS LEAF EXTRACT"
+      },
+      {
+        "position": 36,
+        "inci_label": "CARAMEL"
+      },
+      {
+        "position": 37,
+        "inci_label": "HIPPOPHAE RHAMNOIDES KERNEL EXTRACT"
+      },
+      {
+        "position": 38,
+        "inci_label": "SODIUM LACTATE"
+      },
+      {
+        "position": 39,
+        "inci_label": "MUSA SAPIENTUM (BANANA) FRUIT EXTRACT"
+      },
+      {
+        "position": 40,
+        "inci_label": "OENOTHERA BIENNIS (EVENING PRIMROSE) FLOWER/LEAF/STEM EXTRACT"
+      },
+      {
+        "position": 41,
+        "inci_label": "HARUNGANA MADAGASCARIENSIS EXTRACT"
+      },
+      {
+        "position": 42,
+        "inci_label": "KALANCHOE PINNATA LEAF EXTRACT"
+      },
+      {
+        "position": 43,
+        "inci_label": "MANGIFERA INDICA (MANGO) LEAF EXTRACT"
+      },
+      {
+        "position": 44,
+        "inci_label": "SODIUM BENZOATE"
+      },
+      {
+        "position": 45,
+        "inci_label": "TOCOPHEROL"
+      },
+      {
+        "position": 46,
+        "inci_label": "CITRIC ACID"
+      },
+      {
+        "position": 47,
+        "inci_label": "CENTAUREA CYANUS FLOWER EXTRACT"
+      },
+      {
+        "position": 48,
+        "inci_label": "HEDYCHIUM CORONARIUM ROOT EXTRACT"
+      },
+      {
+        "position": 49,
+        "inci_label": "COCO-GLUCOSIDE"
+      },
+      {
+        "position": 50,
+        "inci_label": "DIPSACUS SYLVESTRIS EXTRACT"
+      },
+      {
+        "position": 51,
+        "inci_label": "ARUNDO DONAX STEM EXTRACT"
+      },
+      {
+        "position": 52,
+        "inci_label": "JANIA RUBENS EXTRACT"
+      },
+      {
+        "position": 53,
+        "inci_label": "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE"
+      },
+      {
+        "position": 54,
+        "inci_label": "POTASSIUM SORBATE"
+      },
+      {
+        "position": 55,
+        "inci_label": "SODIUM CITRATE"
+      },
+      {
+        "position": 56,
+        "inci_label": "MALPIGHIA EMARGINATA (ACEROLA) SEED EXTRACT"
+      },
+      {
+        "position": 57,
+        "inci_label": "ARBUTUS UNEDO FRUIT EXTRACT"
+      },
+      {
+        "position": 58,
+        "inci_label": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL"
+      },
+      {
+        "position": 59,
+        "inci_label": "PALMITOYL TRIPEPTIDE-1"
+      },
+      {
+        "position": 60,
+        "inci_label": "CI 14700/RED 4"
+      },
+      {
+        "position": 61,
+        "inci_label": "PALMITOYL TETRAPEPTIDE-7."
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0621",
+    "source_url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html",
+    "formula_code": "C1473G",
+    "raw_sha256": "8bcf68b29aad99324d6f80b352704e5158c9feed6da5d6dc339c5eb2f979003a",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "AQUA/WATER/EAU"
+      },
+      {
+        "position": 2,
+        "inci_label": "C12-15 ALKYL BENZOATE"
+      },
+      {
+        "position": 3,
+        "inci_label": "PENTYLENE GLYCOL"
+      },
+      {
+        "position": 4,
+        "inci_label": "BUTYLENE GLYCOL"
+      },
+      {
+        "position": 5,
+        "inci_label": "DIMETHICONE"
+      },
+      {
+        "position": 6,
+        "inci_label": "POTASSIUM CETYL PHOSPHATE"
+      },
+      {
+        "position": 7,
+        "inci_label": "HYDROGENATED COCO-GLYCERIDES"
+      },
+      {
+        "position": 8,
+        "inci_label": "CETEARYL ALCOHOL"
+      },
+      {
+        "position": 9,
+        "inci_label": "GLYCERYL MYRISTATE"
+      },
+      {
+        "position": 10,
+        "inci_label": "CETYL ALCOHOL"
+      },
+      {
+        "position": 11,
+        "inci_label": "STEARYL ALCOHOL"
+      },
+      {
+        "position": 12,
+        "inci_label": "STEARYL HEPTANOATE"
+      },
+      {
+        "position": 13,
+        "inci_label": "GLYCERIN"
+      },
+      {
+        "position": 14,
+        "inci_label": "ADANSONIA DIGITATA SEED OIL"
+      },
+      {
+        "position": 15,
+        "inci_label": "CETEARYL GLUCOSIDE"
+      },
+      {
+        "position": 16,
+        "inci_label": "PARFUM/FRAGRANCE"
+      },
+      {
+        "position": 17,
+        "inci_label": "ALLANTOIN"
+      },
+      {
+        "position": 18,
+        "inci_label": "SESAMUM INDICUM (SESAME) SEED OIL"
+      },
+      {
+        "position": 19,
+        "inci_label": "TETRASODIUM EDTA"
+      },
+      {
+        "position": 20,
+        "inci_label": "BUTYROSPERMUM PARKII (SHEA) BUTTER"
+      },
+      {
+        "position": 21,
+        "inci_label": "DEHYDROACETIC ACID"
+      },
+      {
+        "position": 22,
+        "inci_label": "LECITHIN"
+      },
+      {
+        "position": 23,
+        "inci_label": "SODIUM PCA"
+      },
+      {
+        "position": 24,
+        "inci_label": "TAPIOCA STARCH"
+      },
+      {
+        "position": 25,
+        "inci_label": "LIMONENE"
+      },
+      {
+        "position": 26,
+        "inci_label": "BUTYROSPERMUM PARKII (SHEA) BUTTER UNSAPONIFIABLES"
+      },
+      {
+        "position": 27,
+        "inci_label": "PALMITOYL MYRISTYL SERINATE"
+      },
+      {
+        "position": 28,
+        "inci_label": "CARAMEL"
+      },
+      {
+        "position": 29,
+        "inci_label": "MORUS ALBA ROOT EXTRACT"
+      },
+      {
+        "position": 30,
+        "inci_label": "CITRONELLOL"
+      },
+      {
+        "position": 31,
+        "inci_label": "LINALOOL"
+      },
+      {
+        "position": 32,
+        "inci_label": "TOCOPHEROL"
+      },
+      {
+        "position": 33,
+        "inci_label": "CITRAL"
+      },
+      {
+        "position": 34,
+        "inci_label": "EUGENOL"
+      },
+      {
+        "position": 35,
+        "inci_label": "BENZYL BENZOATE"
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  },
+  {
+    "external_ref": "IQB-0966",
+    "source_url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html",
+    "formula_code": "01V4621",
+    "raw_sha256": "2f7d109f6d1447010c8bf729cd482d4b905816cf69c7a055612ce68cde33dcf3",
+    "positions": [
+      {
+        "position": 1,
+        "inci_label": "AQUA/WATER/EAU"
+      },
+      {
+        "position": 2,
+        "inci_label": "PROPANEDIOL"
+      },
+      {
+        "position": 3,
+        "inci_label": "SQUALANE"
+      },
+      {
+        "position": 4,
+        "inci_label": "NIACINAMIDE"
+      },
+      {
+        "position": 5,
+        "inci_label": "PENTYLENE GLYCOL"
+      },
+      {
+        "position": 6,
+        "inci_label": "GLYCERIN"
+      },
+      {
+        "position": 7,
+        "inci_label": "BORON NITRIDE"
+      },
+      {
+        "position": 8,
+        "inci_label": "MALTODEXTRIN"
+      },
+      {
+        "position": 9,
+        "inci_label": "C14-22 ALCOHOLS"
+      },
+      {
+        "position": 10,
+        "inci_label": "CAFFEINE"
+      },
+      {
+        "position": 11,
+        "inci_label": "CAPRYLYL/CAPRYL GLUCOSIDE"
+      },
+      {
+        "position": 12,
+        "inci_label": "HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER"
+      },
+      {
+        "position": 13,
+        "inci_label": "POLYACRYLATE CROSSPOLYMER-6"
+      },
+      {
+        "position": 14,
+        "inci_label": "1,2-HEXANEDIOL"
+      },
+      {
+        "position": 15,
+        "inci_label": "PARFUM/FRAGRANCE"
+      },
+      {
+        "position": 16,
+        "inci_label": "TOCOPHERYL ACETATE"
+      },
+      {
+        "position": 17,
+        "inci_label": "ETHYLHEXYLGLYCERIN"
+      },
+      {
+        "position": 18,
+        "inci_label": "ORIGANUM MAJORANA LEAF EXTRACT"
+      },
+      {
+        "position": 19,
+        "inci_label": "C12-20 ALKYL GLUCOSIDE"
+      },
+      {
+        "position": 20,
+        "inci_label": "ESCIN"
+      },
+      {
+        "position": 21,
+        "inci_label": "CAPRYLHYDROXAMIC ACID"
+      },
+      {
+        "position": 22,
+        "inci_label": "AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER"
+      },
+      {
+        "position": 23,
+        "inci_label": "CURCUMA LONGA (TURMERIC) ROOT EXTRACT"
+      },
+      {
+        "position": 24,
+        "inci_label": "PERSEA GRATISSIMA (AVOCADO) OIL UNSAPONIFIABLES"
+      },
+      {
+        "position": 25,
+        "inci_label": "POLYSORBATE 60"
+      },
+      {
+        "position": 26,
+        "inci_label": "SORBITAN ISOSTEARATE"
+      },
+      {
+        "position": 27,
+        "inci_label": "CARAMEL"
+      },
+      {
+        "position": 28,
+        "inci_label": "MARRUBIUM VULGARE EXTRACT"
+      },
+      {
+        "position": 29,
+        "inci_label": "PHENETHYL ALCOHOL"
+      },
+      {
+        "position": 30,
+        "inci_label": "ANTHRISCUS SYLVESTRIS EXTRACT"
+      },
+      {
+        "position": 31,
+        "inci_label": "FURCELLARIA LUMBRICALIS EXTRACT"
+      },
+      {
+        "position": 32,
+        "inci_label": "T-BUTYL ALCOHOL"
+      },
+      {
+        "position": 33,
+        "inci_label": "SODIUM HYDROXIDE"
+      },
+      {
+        "position": 34,
+        "inci_label": "CITRIC ACID"
+      },
+      {
+        "position": 35,
+        "inci_label": "MARIS SAL/SEA SALT/SEL MARIN."
+      }
+    ],
+    "status": "proposed_lexical_mapping_only",
+    "chemical_identity_review": "pending",
+    "reference_approved": false
+  }
+]

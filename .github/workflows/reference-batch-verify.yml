@@ -4,7 +4,7 @@ on:
     branches: [syn/cosmetics-5k]
     paths:
       - 'syn/data/reference-batches/**'
-      - 'syn/tools/cosmetics_5k/check_approved_batch.py'
+      - 'syn/tools/cosmetics_5k/**'
       - '.github/workflows/reference-batch-verify.yml'
 permissions:
   contents: read

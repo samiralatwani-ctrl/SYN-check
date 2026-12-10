@@ -1,0 +1,72 @@
+{
+  "scope": "reference-table projection; not full Supabase/auth/RLS/mobile",
+  "preimage_sha256": "c910d24176b58722fdac288471270825e1fedc2f162b212444b16e6e7e1a2e86",
+  "checks": {
+    "wrong_database_rejected": true,
+    "replay_without_duplicate_rows_or_evidence": true,
+    "all_1075_existing_product_projection_rows_unchanged": true,
+    "nine_identity_results_without_barcode_promotion": true,
+    "no_new_variants_created": true,
+    "transaction_rollback_restores_post_import_state": true
+  },
+  "before": {
+    "products": 1075,
+    "verified": 118
+  },
+  "after": {
+    "products": 1084,
+    "verified": 127
+  },
+  "retrieval_results": [
+    {
+      "external_ref": "OBF-00769915190045",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915190373",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915190588",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915190670",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915193954",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00020714015459",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00020714382742",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00192333102749",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00062600621757",
+      "search_found": true,
+      "has_gtin": false
+    }
+  ],
+  "postgres_version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "new_identity_records_in_isolated_database": 9,
+  "production_writes": 0,
+  "new_verified_gtins": 0,
+  "new_approved_formulas": 0
+}

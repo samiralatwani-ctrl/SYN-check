@@ -1,0 +1,30 @@
+[
+  {
+    "saved_file_name": "SYN-US-eCFR-2026-12-08.zip",
+    "bytes": 140022,
+    "sha256": "2a906b5c82d0a11a437b7c6849fbee695772c4a7b8597b464db9c2f98550dfeb",
+    "original_github_artifact_id": 16214068142,
+    "preserved_outside_temporary_runner": true
+  },
+  {
+    "saved_file_name": "SYN-EU-Annexes-2026-12-08.zip",
+    "bytes": 125032,
+    "sha256": "561068446bd1ed8e1931a9f74b8f83a31db79a999a17f588935c3a056cb51536",
+    "original_github_artifact_id": 16210616509,
+    "preserved_outside_temporary_runner": true
+  },
+  {
+    "saved_file_name": "SYN-EU-Glossary-2026-12-08.zip",
+    "bytes": 494430,
+    "sha256": "fc51361e8430960614d6dc39da508ddb164f04eab6e3996c5a8fcf299997d09c",
+    "original_github_artifact_id": 16207267942,
+    "preserved_outside_temporary_runner": true
+  },
+  {
+    "saved_file_name": "SYN-Check-Recovered-OBF-Full-2026-12-10.zip",
+    "bytes": 27438778,
+    "sha256": "e598f9e0ba0ac7cd334f6a64f22b3c11b04213ecce9cf6faf3edfc2752b8f063",
+    "original_github_artifact_id": null,
+    "preserved_outside_temporary_runner": true
+  }
+]

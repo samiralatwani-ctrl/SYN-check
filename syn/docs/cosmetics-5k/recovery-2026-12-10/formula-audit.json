@@ -1,0 +1,180 @@
+{
+  "formula_records": 11,
+  "product_identities": 10,
+  "missing_mapping": 7,
+  "repeated_text_groups": [
+    {
+      "external_ref": "IQB-0920",
+      "formula_ids": [
+        "0b222c93-5e18-4fbd-bde1-ac587785d611",
+        "f5825760-4426-49fc-b40b-cae174153115"
+      ],
+      "action": "review_variant_provenance_do_not_delete"
+    }
+  ],
+  "decisions": [
+    {
+      "formula_id": "734f4288-5db4-4f2f-a863-0f80755179b6",
+      "external_ref": "IQB-0607",
+      "source_url": "https://www.sallyhansen.com/en-us/nail-care/double-duty-strengthening-base-and-top-coat",
+      "raw_text_sha256": "e2fa17db7c80e176a388e87aa4ce267a26e92869d6fc0be35bcb1a769721b6a2",
+      "mapped_ingredients": 12,
+      "decision": "hold_for_review",
+      "reasons": [
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "be9b6e72-5234-4ba8-bf71-dfd783ce1feb",
+      "external_ref": "IQB-0620",
+      "source_url": "https://www.rimmellondon.com/en-gb/nails/nail-polishes/60-seconds-super-shine-nail-polish",
+      "raw_text_sha256": "aacfda8f3db4b4f5982f6973f989599ea4659222cbcdf4329ab68c717fd5b1c8",
+      "mapped_ingredients": 39,
+      "decision": "hold_for_review",
+      "reasons": [
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "020f687c-28a7-4498-b24b-762ae098aa22",
+      "external_ref": "IQB-0621",
+      "source_url": "https://www.clarinsusa.com/en/hand-and-nail-moisturizing-treatment-cream/CS00330098.html",
+      "raw_text_sha256": "8bcf68b29aad99324d6f80b352704e5158c9feed6da5d6dc339c5eb2f979003a",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "843d519b-04a3-49f2-bd33-e5a20bb2aa9f",
+      "external_ref": "IQB-0651",
+      "source_url": "https://theordinary.com/en-gb/multi-peptide-lash-brow-serum-100111.html",
+      "raw_text_sha256": "74ecd011edafaf0d2041fe0bc958bcd2c395352e08fb668b790dd926874d113a",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "d0c83392-5d96-4a65-9588-e0be1b4aaffb",
+      "external_ref": "IQB-0851",
+      "source_url": "https://www.clarinsusa.com/en/double-serum-foundation/CS01581782.html",
+      "raw_text_sha256": "6c6c10065b89a2810dd8d8e6160928ca9773016a634614419a607a2e1ac3a035",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "570dc4d2-69cc-4c79-a284-eb11571ee9ab",
+      "external_ref": "IQB-0917",
+      "source_url": "https://www.cosrx.com/collections/all/products/the-6-peptide-skin-booster-serum",
+      "raw_text_sha256": "fd8c169d8becb778d6c98730e5d2c45fd096637afa611b57e090996409590b9a",
+      "mapped_ingredients": 45,
+      "decision": "hold_for_review",
+      "reasons": [
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "df1e270b-e1a0-48e2-94a8-5b84f14fd4c3",
+      "external_ref": "IQB-0918",
+      "source_url": "https://www.clarinsusa.com/en/double-serum-anti-aging-serum/CS00928365.html",
+      "raw_text_sha256": "be529f14a8beeedbaa744308176bb0a021127ed4103afaa115257be97864e191",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "0b222c93-5e18-4fbd-bde1-ac587785d611",
+      "external_ref": "IQB-0920",
+      "source_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+      "raw_text_sha256": "10e51e470f84f258fd410806e440fe257500a88cf7ae76da1ccc1a921db39091",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "f5825760-4426-49fc-b40b-cae174153115",
+      "external_ref": "IQB-0920",
+      "source_url": "https://theordinary.com/en-sa/multi-peptide-copper-peptides-1-serum-100625.html",
+      "raw_text_sha256": "10e51e470f84f258fd410806e440fe257500a88cf7ae76da1ccc1a921db39091",
+      "mapped_ingredients": 49,
+      "decision": "hold_for_review",
+      "reasons": [
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "ff04f2af-6314-461c-83b2-410834ee02fd",
+      "external_ref": "IQB-0923",
+      "source_url": "https://www.clarinsusa.com/en/double-serum%C2%AE-light-texture---firming-smoothing-anti-aging-concentrate/CS01431918.html",
+      "raw_text_sha256": "5048b50dd49b08108a5405d3e717698381290580f8785a1bc6194057ab065547",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    },
+    {
+      "formula_id": "e0ce14cd-e688-476d-9e81-40004f98d618",
+      "external_ref": "IQB-0966",
+      "source_url": "https://www.clarinsusa.com/en/double-serum-eye-anti-aging-concentrate/80121206.html",
+      "raw_text_sha256": "2f7d109f6d1447010c8bf729cd482d4b905816cf69c7a055612ce68cde33dcf3",
+      "mapped_ingredients": 0,
+      "decision": "hold_for_review",
+      "reasons": [
+        "ingredient_mapping_missing",
+        "retail_market_unconfirmed",
+        "retail_gtin_unconfirmed"
+      ],
+      "scientific_approval": false,
+      "production_write": false
+    }
+  ],
+  "newly_approved": 0,
+  "production_writes": 0
+}
