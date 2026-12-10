@@ -1,0 +1,71 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @syn/mobile@1.0.0 export:web
+> node scripts/prepare-web-wasm.mjs && expo export --platform web
+
+Prepared local ZXing reader WASM
+Using src/app as the root directory for Expo Router.
+Expo Autolinking module resolution enabled
+Starting Metro Bundler
+
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:26) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Web Bundled 1444ms node_modules/expo-router/entry.js (1004 modules)
+
+› Assets (25):
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/100Thin/IBMPlexSansArabic_100Thin.05287ff85e3898cad7f75a0d2feca90c.ttf (232KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/200ExtraLight/IBMPlexSansArabic_200ExtraLight.5ce2a364d467e8bedde3d4404fcfb3c5.ttf (232KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/300Light/IBMPlexSansArabic_300Light.ef8d0db460ac27257564b5079bdba9b0.ttf (229KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/400Regular/IBMPlexSansArabic_400Regular.ba73b8c18f3ecabea995bfe7535607e1.ttf (227KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/500Medium/IBMPlexSansArabic_500Medium.daa38886b4ccd0f6e51cf6d2f5c6fb92.ttf (232KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/600SemiBold/IBMPlexSansArabic_600SemiBold.719a0ad23789571b3e5f40f95e50c791.ttf (234KB)
+../../node_modules/@expo-google-fonts/ibm-plex-sans-arabic/700Bold/IBMPlexSansArabic_700Bold.db14cbdd87f0e4ad48c703f5313038f3.ttf (236KB)
+../../node_modules/expo-router/assets/arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png (9.5KB)
+../../node_modules/expo-router/assets/error.d1ea1496f9057eb392d5bbf3732a61b7.png (469B)
+../../node_modules/expo-router/assets/file.19eeb73b9593a38f8e9f418337fc7d10.png (138B)
+../../node_modules/expo-router/assets/forward.d8b800c443b8972542883e0b9de2bdc6.png (188B)
+../../node_modules/expo-router/assets/pkg.ab19f4cbc543357183a20571f68380a3.png (364B)
+../../node_modules/expo-router/assets/react-navigation/elements/back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png (653B)
+../../node_modules/expo-router/assets/react-navigation/elements/back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png (207B)
+../../node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png (4 variations | 425B)
+../../node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7.png (4 variations | 235B)
+../../node_modules/expo-router/assets/react-navigation/elements/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png (928B)
+../../node_modules/expo-router/assets/sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png (465B)
+../../node_modules/expo-router/assets/unmatched.20e71bdf79e3a97bf55fd9e164041578.png (4.8KB)
+
+› web bundles (18):
+_expo/static/js/web/__common-e4e5530fbc003c543c51be915343688b.js (438KB)
+_expo/static/js/web/__expo-metro-runtime-8c088df87a31e4e6accd81c554ec290d.js (3.8KB)
+_expo/static/js/web/_layout-bae144f2340c1703bc4c6ddb02f735c2.js (34KB)
+_expo/static/js/web/[gtin]-bf0682e64090ac7a17c775d956c08b72.js (1.2KB)
+_expo/static/js/web/[id]-49a68518b334b627640f81d59245973b.js (812B)
+_expo/static/js/web/[id]-837d98cd4c015408e78f17f46495da52.js (19KB)
+_expo/static/js/web/[id]-b00958db22ec3dd162297c80763da98a.js (7.7KB)
+_expo/static/js/web/[id]-dc00a31d1907e85c597cca3146f3c74e.js (12KB)
+_expo/static/js/web/[ref]-1f65e9a51887c8ead0a23a97c9382a10.js (4.2KB)
+_expo/static/js/web/[ref]-f432dbeab36141e50d68df990049d08b.js (4.6KB)
+_expo/static/js/web/about-method-a515976f9b6e61df1a7bd679adf696bd.js (8.1KB)
+_expo/static/js/web/entry-1f94e051fb33846f291ce2022124e32c.js (1.1MB)
+_expo/static/js/web/explore-bd39e49c5a64da68493eb1f392003e6a.js (4.7KB)
+_expo/static/js/web/history-ed422fc71c60318be61b25e44d325b8c.js (5.4KB)
+_expo/static/js/web/index-3df49e6b3ab9e2d63560f8333de3491f.js (1.5KB)
+_expo/static/js/web/index-a765dedb8c20f9366318403e21d51252.js (34KB)
+_expo/static/js/web/label-scan-6e5a0891693040db1410d92399de7532.js (1.7KB)
+_expo/static/js/web/settings-a1599444d6f7745c3d9c49162841aa92.js (2KB)
+
+› Files (3):
+favicon.ico (15KB)
+index.html (1.4KB)
+metadata.json (49B)
+
+Exported: dist

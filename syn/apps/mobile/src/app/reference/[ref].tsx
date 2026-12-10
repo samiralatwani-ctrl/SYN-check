@@ -1,7 +1,7 @@
-import { useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Linking } from 'react-native';
-import type { Reference } from '@syn/scan-signals';
+import { publishedReference, type Reference } from '@syn/scan-signals';
 import { repo } from '../../data/repo';
 import { useI18n } from '../../i18n';
 import { retrievedIdentity } from '../../scan/referencePresentation';
@@ -41,6 +41,7 @@ export default function ReferenceDetail() {
       <T>{copy.category}: {identity.category ?? identity.regulatory_class}</T>
       <T>{copy.variants}: {reference?.variants.length ?? 0}</T>
       <T>{identity.explanation}</T><T>{copy.limited}</T>
+      {publishedReference(ref) && <Button title={lang === 'ar' ? 'صوّر المكونات وقارن بالمرجع' : lang === 'tr' ? 'İçerikleri fotoğraflayıp karşılaştır' : 'Photograph ingredients and compare'} onPress={() => router.push({ pathname: '/compare/[ref]', params: { ref } })} />}
       {identity.sources.map(source => <T key={source.url} accessibilityRole="link" onPress={() => Linking.openURL(source.url)}>{source.title ?? source.url}</T>)}
     </>}
   </Card></Screen>;

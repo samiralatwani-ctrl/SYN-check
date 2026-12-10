@@ -4,13 +4,13 @@ import { Platform, View } from 'react-native';
 import { repo } from '../data/repo';
 import { useI18n } from '../i18n';
 import { pickLabelPhoto, takeLabelPhoto, type Photo } from '../scan/photo';
-import { addLabel } from '../scan/session';
+import { addLabel, startReferenceLabel } from '../scan/session';
 import { Button } from './Button';
 import { T } from './T';
 import { usePalette } from './theme';
 
 /** Label photo -> server reading -> confirmation screen. `sessionId` attaches the label to an earlier barcode scan. */
-export function LabelCapture({ sessionId }: { sessionId?: string }) {
+export function LabelCapture({ sessionId, referenceRef }: { sessionId?: string; referenceRef?: string }) {
   const { t } = useI18n();
   const p = usePalette();
   const [busy, setBusy] = useState(false);
@@ -25,7 +25,8 @@ export function LabelCapture({ sessionId }: { sessionId?: string }) {
     try {
       const photo = await get();
       if (!photo) return;
-      const s = await addLabel(sessionId ?? null, photo);
+      const selected = !sessionId && referenceRef ? await startReferenceLabel(referenceRef) : null;
+      const s = await addLabel(sessionId ?? selected?.id ?? null, photo);
       router.push({ pathname: '/confirm/[id]', params: { id: s.id } });
     } catch {
       setError(t.label.error);
@@ -38,6 +39,7 @@ export function LabelCapture({ sessionId }: { sessionId?: string }) {
   return (
     <View style={{ gap: 8 }}>
       <T muted style={{ fontSize: 13 }}>{t.label.hint}</T>
+      <T muted style={{ fontSize: 13 }}>{t.dir === 'rtl' ? 'لمقارنة المكونات يجب أن تظهر القائمة كاملة واسم المنتج بوضوح.' : 'For ingredient comparison, show the complete list and product name clearly.'}</T>
       {busy ? <Button title={t.label.reading} busy /> : (
         <>
           {Platform.OS !== 'web' && <Button title={t.label.take} onPress={() => run(takeLabelPhoto)} />}

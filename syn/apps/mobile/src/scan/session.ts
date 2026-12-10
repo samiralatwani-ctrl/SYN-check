@@ -2,7 +2,7 @@ import { rememberBarcode } from './historyStore';
 import { interpretScan, type ScannedCode, type Symbology } from '@syn/gs1';
 import type { ExtractionResult } from '@syn/label-extraction';
 import { evaluate, type Verdict } from '@syn/rules-engine';
-import { buildScan, enrichCosmeticReference, type LabelInput, type Reference, type ScanBuild } from '@syn/scan-signals';
+import { buildScan, enrichCosmeticReference, publishedReference, publishedReferenceForGtin, type LabelInput, type Reference, type ScanBuild } from '@syn/scan-signals';
 import { repo } from '../data/repo';
 
 /**
@@ -18,6 +18,8 @@ export interface ScanSession {
   confirmed: LabelInput['confirmed'];
   labelConfirmed: boolean;
   confirmedIngredientText?: string;
+  comparisonRef?: string;
+  manufacturerBarcodeRef?: string;
   reference: Reference | null;
   identifiedBy: 'barcode' | 'label_name' | null;
   nameMatches: number;            // products matching the label name (0, 1 or more)
@@ -71,6 +73,16 @@ export async function startBarcode(symbology: Symbology, data: string): Promise<
     const lookup = await repo.lookupGtin(s.barcode.gtin14);
     s.reference = s.demo ? lookup : await enrichCosmeticReference(lookup, (ref) => repo.productReference(ref));
     s.identifiedBy = 'barcode';
+    const declared = !s.demo && !lookup.variants.length && s.barcode.checkDigitValid ? publishedReferenceForGtin(s.barcode.gtin14) : undefined;
+    if (declared) {
+      try {
+        const detail = await repo.productReference(declared.external_ref);
+        if (detail.product?.identity_status === 'verified' && detail.product.external_ref === declared.external_ref
+          && detail.product.official_name === publishedReference(declared.external_ref)?.official_name) {
+          s.reference = detail; s.comparisonRef = declared.external_ref; s.manufacturerBarcodeRef = declared.external_ref;
+        }
+      } catch { /* Optional source enrichment cannot invalidate the original scan. */ }
+    }
   }
   reevaluate(s);
   // History is opt-in; failure to store history must not invalidate a completed scan.
@@ -88,6 +100,17 @@ export async function addLabel(sessionId: string | null, photo: { base64: string
   s.labelConfirmed = false;
   s.confirmedIngredientText = undefined;
   s.confirmed = {};
+  return s;
+}
+
+/** Explicit reference selection is context for text comparison, never proof of the photographed pack. */
+export async function startReferenceLabel(externalRef: string) {
+  if (!publishedReference(externalRef)) throw new Error('Published list unavailable');
+  const reference = await repo.productReference(externalRef);
+  if (reference.product?.identity_status !== 'verified' || reference.product.external_ref !== externalRef) throw new Error('Identity reference unavailable');
+  const s = newSession();
+  s.comparisonRef = externalRef;
+  s.reference = reference;
   return s;
 }
 

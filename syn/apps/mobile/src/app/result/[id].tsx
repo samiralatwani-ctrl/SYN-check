@@ -9,7 +9,8 @@ import { ReasonRow } from '../../ui/ReasonRow';
 import { Card, Screen } from '../../ui/Screen';
 import { T } from '../../ui/T';
 import { VerdictBadge } from '../../ui/VerdictCard';
-import { selectReferenceFormula } from '@syn/scan-signals';
+import { selectReferenceFormula, publishedIdentityMatches, publishedReference, publishedReferenceForGtin } from '@syn/scan-signals';
+import { PublishedComparisonCard } from '../../ui/PublishedComparisonCard';
 import { CosmeticAssessmentCard } from '../../ui/CosmeticAssessmentCard';
 import { usePalette } from '../../ui/theme';
 import { referencePresentation, retrievedIdentity } from '../../scan/referencePresentation';
@@ -26,6 +27,17 @@ export default function Result() {
   const variant = rec.build.variant;
   const identity = retrievedIdentity(rec.reference?.product, lang);
   const used = rec.build.used;
+  const comparisonRef = rec.comparisonRef ?? rec.reference?.product?.external_ref ?? variant?.external_ref;
+  const confirmedName = rec.confirmed.product_name?.value;
+  const comparisonIdentity = !!comparisonRef && (confirmedName?.trim() ? publishedIdentityMatches(comparisonRef, confirmedName)
+    : rec.identifiedBy === 'barcode' && rec.barcode?.checkDigitValid === true && (variant?.identity_barcode_verified === true || rec.manufacturerBarcodeRef === comparisonRef));
+  const hasPublishedList = !!publishedReference(comparisonRef);
+  const manufacturerBarcode = rec.manufacturerBarcodeRef && rec.barcode?.gtin14 ? publishedReferenceForGtin(rec.barcode.gtin14) : undefined;
+  const manufacturerScope = {
+    ar:'ارتباط الباركود بالمنتج منشور مباشرة لدى الشركة. هذا لا يثبت أصالة القطعة أو مطابقة تركيبتها؛ أكمل تصوير الملصق.',
+    en:'The barcode-to-product link is published directly by the manufacturer. Pack authenticity and its formula remain unconfirmed; photograph the label.',
+    tr:'Barkod-ürün bağlantısı üretici tarafından yayımlanmış. Ambalajın orijinalliği ve formülü doğrulanmadı; etiketi fotoğraflayın.',
+  }[lang];
   const scope = referencePresentation(variant, rec.reference?.variants.length ?? 0, rec.identifiedBy === 'barcode' && rec.barcode?.checkDigitValid === true, lang);
   // Not in our reference, but named by a regulator's alert: show the name exactly as the authority published it.
   const alertName = rec.reference?.alerts.find((a) => a.lot_scope === 'all_batches')?.product_text;
@@ -34,7 +46,10 @@ export default function Result() {
 
   return (
     <Screen>
+      {hasPublishedList && <PublishedComparisonCard externalRef={comparisonRef} identityConfirmed={comparisonIdentity}
+        listConfirmed={rec.labelConfirmed && !!rec.confirmedIngredientText} text={rec.confirmedIngredientText} />}
       <Card>
+        {hasPublishedList && <T bold>{lang==='ar'?'فحص العبوة والتشغيلة — نتيجة مستقلة':lang==='tr'?'Ambalaj ve parti kontrolü — ayrı sonuç':'Pack and batch check — separate result'}</T>}
         <View style={{ flexDirection: 'row', gap: 10 }}>
           <View style={{ flex: 1, aspectRatio: 1, borderRadius: 12, borderWidth: 1, borderColor: p.line, borderStyle: 'dashed',
             alignItems: 'center', justifyContent: 'center', padding: 8 }}>
@@ -53,7 +68,8 @@ export default function Result() {
           {[variant?.brand ?? identity?.brand, scope.status ?? (variant ? t.status[variant.verification_status] : identity?.status), rec.barcode?.gtin14 ?? rec.barcode?.raw].filter(Boolean).join(' · ')}
         </T>
         {scope.explanation && <T style={{ fontSize: 14 }}>{scope.explanation}</T>}
-        {!variant && identity && <T style={{ fontSize: 14 }}>{identity.explanation}</T>}
+        {!variant && identity && <T style={{ fontSize: 14 }}>{manufacturerBarcode ? manufacturerScope : identity.explanation}</T>}
+        {manufacturerBarcode && <T accessibilityRole="link" onPress={()=>Linking.openURL(manufacturerBarcode.source_url)}>{manufacturerBarcode.variant_title} · {manufacturerBarcode.gtin14}</T>}
         {identity?.sources.map(source => <T key={source.url} accessibilityRole="link" style={{ fontSize: 13 }} onPress={() => Linking.openURL(source.url)}>{source.title ?? source.url}</T>)}
         <VerdictBadge verdict={v.verdict} />
         {banners.map((a) => (
@@ -62,6 +78,9 @@ export default function Result() {
           </View>
         ))}
       </Card>
+
+      {!hasPublishedList && <PublishedComparisonCard externalRef={comparisonRef} identityConfirmed={comparisonIdentity}
+        listConfirmed={rec.labelConfirmed && !!rec.confirmedIngredientText} text={rec.confirmedIngredientText} />}
 
       {variant?.regulatory_class === 'cosmetic' && (
         <CosmeticAssessmentCard key={rec.id + ':' + (rec.confirmedIngredientText ?? '')}
@@ -74,7 +93,7 @@ export default function Result() {
 
       <Card>
         <T bold style={{ fontSize: 17 }}>{t.result.reasons}</T>
-        {v.reasons.map((r, i) => <ReasonRow key={`${r.signal.type}-${i}`} reason={r} description={r.signal.type === 'barcode_lookup' && r.signal.outcome === 'unavailable' ? scope.lookupExplanation : undefined} />)}
+        {v.reasons.map((r, i) => <ReasonRow key={`${r.signal.type}-${i}`} reason={r} description={r.signal.type === 'barcode_lookup' && r.signal.outcome === 'unavailable' ? (manufacturerBarcode ? manufacturerScope : scope.lookupExplanation) : undefined} />)}
         {v.missing.length > 0 && (
           <View style={{ gap: 4, marginTop: 6 }}>
             <T bold>{t.result.missingTitle}</T>
