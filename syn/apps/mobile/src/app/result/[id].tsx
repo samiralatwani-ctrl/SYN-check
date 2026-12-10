@@ -162,8 +162,8 @@ export default function Result() {
       <Button title={navigation.fresh} variant="ghost" onPress={()=>router.replace('/')} />
       <Button title={t.result.whatNow} onPress={() => router.push({ pathname: '/next-steps/[id]', params: { id: rec.id } })} />
       {(decision.color === 'red' || decision.color === 'yellow') &&
-        <Button title={t.report.button} variant="ghost" onPress={() => router.push({ pathname: '/report/[id]', params: { id: rec.id } })} />}
-      <T muted style={{ fontSize: 12, textAlign: 'center' }}>{t.result.method}: {v.methodVersion} · {v.methodSha256.slice(0, 8)} · {v.step}</T>
+        <Button title={decision.color==='red'?t.report.button:lang==='ar'?'طلب استكمال معلومات المرجع':lang==='tr'?'Referans bilgisi talep et':'Request reference information'} variant="ghost" onPress={() => router.push({ pathname: '/report/[id]', params: { id: rec.id } })} />}
+      <T muted style={{ fontSize: 12, textAlign: 'center' }}>{t.result.method}: {decision.policyVersion}{showTechnical?` · ${v.methodVersion} · ${v.methodSha256.slice(0,8)} · ${v.step}`:''}</T>
     </Screen>
   );
 }

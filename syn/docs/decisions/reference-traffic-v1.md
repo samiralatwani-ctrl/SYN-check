@@ -19,7 +19,7 @@ Manufacturer-published lists are shown and assessed immediately for identified p
 
 ## Validation and deployment boundaries
 
-Local JS regression suite: 555 passing, one pre-existing live-report skip. TypeScript checks passed for mobile and scan-signals. Synthetic readiness/notice tests do not represent newly approved production references. Full PostgreSQL migration integration must pass CI before merge. No production data is modified during preparation.
+Local JS regression suite: 556 passing, one pre-existing live-report skip. TypeScript checks passed for mobile and scan-signals. Synthetic readiness/notice tests do not represent newly approved production references. Full PostgreSQL migrations and 23 public RPC integration tests passed CI at b83d6e6c0a6d10ee4e1028c3e5594e6fa1862dd6. The subsequent UI wording and enrichment regression change requires its own CI. Browser QA retrieved the real Drying Lotion manufacturer identity and published ingredients without a pack photo; the reference remained yellow because readiness is incomplete. No production data is modified during preparation.
 
 Revert application behavior by deploying the previous source commit after approval. The readiness migration is additive and can remain unused by previous clients; no rollback deleting evidence or products is required. Before applying to any production database, retain a restorable current backup and obtain approval. No merge or publication is authorized by this development request.
 
