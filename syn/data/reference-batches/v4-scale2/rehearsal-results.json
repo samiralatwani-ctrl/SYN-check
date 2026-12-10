@@ -1,0 +1,207 @@
+{
+  "scope": "reference-table projection; not full Supabase/auth/RLS/mobile",
+  "preimage_sha256": "c910d24176b58722fdac288471270825e1fedc2f162b212444b16e6e7e1a2e86",
+  "checks": {
+    "wrong_database_rejected": true,
+    "replay_without_duplicate_rows_or_evidence": true,
+    "unaffected_preexisting_product_projection_rows_unchanged": true,
+    "all_new_identity_results_without_barcode_promotion": true,
+    "no_new_variants_created": true,
+    "transaction_rollback_restores_post_import_state": true
+  },
+  "before": {
+    "products": 1102,
+    "verified": 191
+  },
+  "after": {
+    "products": 1132,
+    "verified": 227
+  },
+  "retrieval_results": [
+    {
+      "external_ref": "IQB-0940",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "IQB-0972",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "IQB-0984",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00785364010017",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00785364010178",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00785364010277",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00785364010321",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00885238268473",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "IQB-0074",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "IQB-0101",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-05060422297346",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08806443052901",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08800307373157",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640734342",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640734731",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640735622",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640735790",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640736025",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640736148",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640737848",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809640739019",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00020714821234",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00695652145638",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00020714922689",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-05028197939359",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-05028197941512",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-05028197941734",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809576260120",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809576261059",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-08809576261172",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "IQB-0076",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915190342",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915190731",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-06106615191004",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915233551",
+      "search_found": true,
+      "has_gtin": false
+    },
+    {
+      "external_ref": "OBF-00769915234411",
+      "search_found": true,
+      "has_gtin": false
+    }
+  ],
+  "postgres_version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "new_identity_decisions_in_isolated_database": 36,
+  "production_writes": 0,
+  "new_verified_gtins": 0,
+  "new_approved_formulas": 0
+}

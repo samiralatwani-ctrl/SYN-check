@@ -1,0 +1,93 @@
+[
+  {
+    "external_ref": "OBF-00885238268473",
+    "source_url": "https://www.mariobadescu.com/products/drying-lotion.json",
+    "capture_sha256": "2136dfa48a2dd6a320808430a074dffc398e5ddf971655e22084be1cc1820786",
+    "retrieved_at_utc": "2026-12-10T09:55:10.318797+00:00",
+    "publisher_product_id": 8091634270435,
+    "variants": [
+      {
+        "manufacturer_variant_id": 43931449721059,
+        "variant_title": "1 oz / Plastic",
+        "sku": "13029",
+        "raw_barcode": "785364130296",
+        "gtin14": "00785364130296",
+        "arithmetic_valid": true,
+        "imported_gtin_match": false,
+        "association_review": "pending",
+        "physical_pack_verified": false
+      },
+      {
+        "manufacturer_variant_id": 43863990763747,
+        "variant_title": "1 oz / Glass",
+        "sku": "13008",
+        "raw_barcode": "785364130081",
+        "gtin14": "00785364130081",
+        "arithmetic_valid": true,
+        "imported_gtin_match": false,
+        "association_review": "pending",
+        "physical_pack_verified": false
+      }
+    ],
+    "new_approved_gtin_links": 0,
+    "official_name": "Drying Lotion",
+    "imported_gtin14": "00885238268473"
+  },
+  {
+    "external_ref": "IQB-0101",
+    "source_url": "https://www.theinkeylist.com/products/hyaluronic-acid-serum.json",
+    "capture_sha256": "a4b22bb6c9d434c3199a829b932b9f9e995ebeac8ca3e888e2c47788454eec60",
+    "retrieved_at_utc": "2026-12-10T09:55:14.035708+00:00",
+    "publisher_product_id": 5492856848547,
+    "variants": [
+      {
+        "manufacturer_variant_id": 35432168161443,
+        "variant_title": "Default Title",
+        "sku": "IF002CE",
+        "raw_barcode": "5060879820524",
+        "gtin14": "05060879820524",
+        "arithmetic_valid": true,
+        "imported_gtin_match": null,
+        "association_review": "pending",
+        "physical_pack_verified": false
+      }
+    ],
+    "new_approved_gtin_links": 0,
+    "official_name": "Hyaluronic Acid Serum",
+    "imported_gtin14": null
+  },
+  {
+    "external_ref": "OBF-08809640736025",
+    "source_url": "https://anua.com/products/heartleaf-77-soothing-toner.json",
+    "capture_sha256": "88f9b0bec2943c920be3c05f60cee02bfb249eb709a0e006a3a7abf2c91b3f9e",
+    "retrieved_at_utc": "2026-12-10T09:55:18.469379+00:00",
+    "publisher_product_id": 8243545866518,
+    "variants": [
+      {
+        "manufacturer_variant_id": 47704916558102,
+        "variant_title": "250ml",
+        "sku": "AA000043",
+        "raw_barcode": "8809640731433",
+        "gtin14": "08809640731433",
+        "arithmetic_valid": true,
+        "imported_gtin_match": false,
+        "association_review": "pending",
+        "physical_pack_verified": false
+      },
+      {
+        "manufacturer_variant_id": 49735364182294,
+        "variant_title": "500ml",
+        "sku": "AA000051",
+        "raw_barcode": "8809640730221",
+        "gtin14": "08809640730221",
+        "arithmetic_valid": true,
+        "imported_gtin_match": false,
+        "association_review": "pending",
+        "physical_pack_verified": false
+      }
+    ],
+    "new_approved_gtin_links": 0,
+    "official_name": "Heartleaf 77 Soothing Toner",
+    "imported_gtin14": "08809640736025"
+  }
+]

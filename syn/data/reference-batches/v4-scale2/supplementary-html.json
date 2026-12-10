@@ -1,0 +1,24 @@
+[
+  {
+    "external_ref": "OBF-08800307373157",
+    "source_url": "https://anua.com/products/azelaic-acid-cica-skin-soothing-moisturizer",
+    "resolved_url": "https://anua.com/products/azelaic-acid-cica-skin-soothing-moisturizer",
+    "http_status": 200,
+    "sha256": "7903f5e04aaff5e5a31c933c2085b2e6cbb775081eca08c8298f75a9a51618d5",
+    "headings": [
+      "Azelaic Acid CICA Skin Soothing Moisturizer"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:52:06.089285+00:00"
+  },
+  {
+    "external_ref": "OBF-08809640735622",
+    "source_url": "https://anua.com/products/heartleaf-quercetinol-pore-deep-cleansing-foam",
+    "resolved_url": "https://anua.com/products/heartleaf-quercetinol-pore-deep-cleansing-foam",
+    "http_status": 200,
+    "sha256": "bb36bf92b7fc1cce1c4c86a6b20d855a69fe1e9c7acb7ca85ecdc3a553943b87",
+    "headings": [
+      "Heartleaf Quercetinol Pore Deep Cleansing Foam"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:52:10.971581+00:00"
+  }
+]

@@ -24,7 +24,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--preimage', type=Path, required=True)
     parser.add_argument('--batch', type=Path, default=BATCH)
-    parser.add_argument('--seed-batch', type=Path)
+    parser.add_argument('--seed-batch', type=Path, action='append', default=[])
     args = parser.parse_args()
     batch = args.batch
     preimage_bytes = args.preimage.read_bytes()
@@ -80,8 +80,10 @@ def main():
                                            [(p['id'], p['external_ref'], p['official_name'], p['brand_raw'], p['verification_status']) for p in old])
                     c.execute("create function fold(t text) returns text language sql immutable parallel safe as $$ select lower(public.unaccent('public.unaccent'::regdictionary,coalesce(t,''))) $$")
                     c.execute((batch / 'search-products-snapshot.sql').read_text())
-                    if args.seed_batch:
-                        c.execute((args.seed_batch / 'stage-isolated.sql').read_text())
+                    for seed in args.seed_batch:
+                        seed_rows=json.loads((seed / 'reviewed-ledger.json').read_text())
+                        c.execute("select set_config('syn.reviewed_payload',%s,false)",(json.dumps(seed_rows),))
+                        c.execute((seed / 'stage-isolated.sql').read_text())
                     c.execute("select set_config('syn.reviewed_payload',%s,false)",(json.dumps(rows),))
                     baseline = c.execute('select id,external_ref,official_name,brand_raw,verification_status from products order by external_ref').fetchall()
                     evidence_before = c.execute('select count(*) from evidence').fetchone()[0]
