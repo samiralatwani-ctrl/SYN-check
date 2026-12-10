@@ -7,6 +7,8 @@ import type { ReportContacts } from '../../data/types';
 import { useI18n } from '../../i18n';
 import { buildReportMessage } from '../../report/message';
 import { getSession } from '../../scan/session';
+import { decisionForSession } from '../../scan/decision';
+import { decisionWords } from '../../ui/ReferenceDecisionCard';
 import { Button } from '../../ui/Button';
 import { Card, Screen } from '../../ui/Screen';
 import { T } from '../../ui/T';
@@ -31,18 +33,19 @@ export default function Report() {
     const reasons = s.verdict.reasons.filter((r) => !r.ignored && r.signal.outcome !== 'match')
       .map((r) => t.signal[r.signal.type]?.[r.signal.outcome]).filter((x): x is string => !!x);
     const photo = s.label?.photoUri;
+    const decision=s.decision??decisionForSession(s);
     return buildReportMessage({
       lang, productName: s.build.variant?.official_name ?? s.build.used.productName ?? null, brand: s.build.variant?.brand ?? null,
-      gtin14: s.barcode?.gtin14 ?? null, used: s.build.used, verdict: s.verdict, reasonTexts: reasons,
+      gtin14: s.barcode?.gtin14 ?? null, used: s.build.used, verdict: s.verdict, referenceDecision:decision, reasonTexts: [...decision.notes.map(note=>decisionWords[lang][note]),...decision.applicableProofs.map(proof=>`${proof.authority}: ${proof.detail??proof.lot??''} ${proof.sourceUrl}`),...(!decision.identityMatched?reasons:[])],
       purchaseChannel: s.purchaseChannel ? t.channel.options[s.purchaseChannel] : null, country: t.report.country,
       photoUris: attach && photo ? [photo] : [], createdAt: s.createdAt, appName: 'SYN',
-    }, t.verdict[s.verdict.verdict].title);
+    }, decisionWords[lang][decision.code]);
   }, [s, lang, t, attach]);
   if (!s?.verdict || !message) return <Screen><T>—</T></Screen>;
 
   const emails = [...chosen].filter((x) => x.includes('@'));
   const recipients = [...emails, ...(custom.includes('@') ? [custom.trim()] : [])];
-  const toggle = (k: string) => { const n = new Set(chosen); n.has(k) ? n.delete(k) : n.add(k); setChosen(n); };
+  const toggle = (k: string) => { const n = new Set(chosen); if(n.has(k))n.delete(k);else n.add(k); setChosen(n); };
 
   const save = async (channel: 'email' | 'whatsapp') => {
     try {

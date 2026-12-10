@@ -26,3 +26,9 @@ describe('reference-only assessment',()=>{
  it('reference eye color lead stays a caution',()=>{const r=assessReferenceFormula({...formula,names:['HENNA']},context);expect(r.us.level).toBe('caution');expect(r.eu.level).toBe('unverified');expect(r.level).toBe('caution');expect(r.packFormulaConfirmed).toBe(false)});
  it('scientific concern never becomes legal rejection',()=>{const r=assessReferenceFormula({...formula,names:['ISOPROPYL CLOPROSTENATE']},context);expect(r.level).toBe('caution');expect(r.scientific.legalCompliance).toBe('not_assessed')});
 });
+
+it('retains readiness only from exact matching variant enrichment',async()=>{
+ const readiness={reference_approved:true,regulatory_review_complete:true,identifier_verified:true,ingredients_verified:true,package_views_verified:2,variant_resolved:true,review_source_url:'https://example.test/review',reviewed_on:'2026-12-01'};
+ const matched=await enrichCosmeticReference(lookup,async()=>({...ref,variants:[{...v,readiness}]}));expect(matched.variants[0].readiness).toEqual(readiness);
+ const mismatch=await enrichCosmeticReference(lookup,async()=>({...ref,variants:[{...v,variant_id:'other',readiness}]}));expect(mismatch).toBe(lookup);
+});

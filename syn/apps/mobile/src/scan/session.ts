@@ -4,6 +4,8 @@ import type { ExtractionResult } from '@syn/label-extraction';
 import { evaluate, type Verdict } from '@syn/rules-engine';
 import { buildScan, enrichCosmeticReference, publishedReference, publishedReferenceForGtin, type LabelInput, type Reference, type ScanBuild } from '@syn/scan-signals';
 import { repo } from '../data/repo';
+import { decisionForSession } from './decision';
+import type { ReferenceDecision, CosmeticScreenContext } from '@syn/scan-signals';
 
 /**
  * One check of one pack. It may start from a barcode or a label photo; the other can be added later.
@@ -25,6 +27,8 @@ export interface ScanSession {
   nameMatches: number;            // products matching the label name (0, 1 or more)
   build: ScanBuild | null;
   verdict: Verdict | null;
+  decision?: ReferenceDecision;
+  scientificContext?: CosmeticScreenContext;
   purchaseChannel: PurchaseChannel | null;
   reportId: string | null;
 }
@@ -56,6 +60,7 @@ function reevaluate(s: ScanSession) {
     label: s.label && s.labelConfirmed ? { extraction: s.label.extraction, confirmed: s.confirmed, visual: s.label.visual ?? null } : null,
   });
   s.verdict = evaluate({ ...s.build.input, purchaseChannel: s.purchaseChannel ?? undefined });
+  s.decision = decisionForSession(s);
 }
 
 /** Optional question (§5.6). Social media adds a caution note; the verdict itself does not change (D-011). */
@@ -64,6 +69,9 @@ export function setPurchaseChannel(id: string, channel: PurchaseChannel | null) 
   if (!s?.build) return;
   s.purchaseChannel = channel;
   reevaluate(s);
+}
+export function setScientificContext(id:string,context:CosmeticScreenContext) {
+  const s=sessions.get(id);if(!s)return;s.scientificContext=context;reevaluate(s);
 }
 
 export async function startBarcode(symbology: Symbology, data: string): Promise<ScanSession> {

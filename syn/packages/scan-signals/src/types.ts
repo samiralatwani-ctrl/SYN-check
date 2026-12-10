@@ -19,6 +19,7 @@ export interface LookupVariant {
 }
 
 export interface LookupAlert {
+  status?: 'active' | 'withdrawn' | 'unverified';
   authority: string;
   country: string | null;
   product_text: string;
@@ -55,6 +56,7 @@ export interface ReferenceRepo {
 
 /** Structured reference values; present only when an official source gives them (never derived by us). */
 export interface ReferenceStructured {
+  readiness?: ReferenceProduct['readiness'];
   gtin?: string | null;
   size_value?: number | null; size_unit?: string | null;
   concentration_value?: number | null; concentration_unit?: string | null;
@@ -77,6 +79,10 @@ export interface FormulaVersion {
 export type ReferenceVariant = LookupVariant & ReferenceStructured;
 /** Product identity can be retrieved without inventing a package variant or formula. */
 export interface ReferenceProduct {
+  /** Explicit reviewed readiness; absence means incomplete, never inferred from row counts. */
+  readiness?: { reference_approved: boolean; regulatory_review_complete: boolean;
+    identifier_verified: boolean; ingredients_verified: boolean; package_views_verified: number;
+    variant_resolved: boolean; review_source_url: string | null; reviewed_on: string | null };
   product_id: string;
   external_ref: string;
   official_name: string | null;
