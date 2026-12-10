@@ -1,0 +1,41 @@
+[
+  {
+    "external_ref": "OBF-00885238268473",
+    "official_name": "Drying Lotion",
+    "manufacturer_title": "Drying Lotion",
+    "gtin14": "00785364130296",
+    "manufacturer_variant_id": 43931449721059,
+    "variant_title": "1 oz / Plastic",
+    "source_url": "https://www.mariobadescu.com/products/drying-lotion.json",
+    "source_document_sha256": "21f51e835f9c26b507d16a368a284685d3814906e71f2b909123f4d9dde8752e",
+    "source_as_of": "2026-12-10T12:23:08.790669+00:00",
+    "scope": "manufacturer_declared_gtin_to_product",
+    "physical_pack_verified": false
+  },
+  {
+    "external_ref": "OBF-00885238268473",
+    "official_name": "Drying Lotion",
+    "manufacturer_title": "Drying Lotion",
+    "gtin14": "00785364130081",
+    "manufacturer_variant_id": 43863990763747,
+    "variant_title": "1 oz / Glass",
+    "source_url": "https://www.mariobadescu.com/products/drying-lotion.json",
+    "source_document_sha256": "21f51e835f9c26b507d16a368a284685d3814906e71f2b909123f4d9dde8752e",
+    "source_as_of": "2026-12-10T12:23:08.790691+00:00",
+    "scope": "manufacturer_declared_gtin_to_product",
+    "physical_pack_verified": false
+  },
+  {
+    "external_ref": "IQB-0101",
+    "official_name": "Hyaluronic Acid Serum",
+    "manufacturer_title": "Hyaluronic Acid Serum - 30ml",
+    "gtin14": "05060879820524",
+    "manufacturer_variant_id": 35432168161443,
+    "variant_title": "Default Title",
+    "source_url": "https://www.theinkeylist.com/products/hyaluronic-acid-serum.json",
+    "source_document_sha256": "f2fcc7e0313d15d22983a7bc12a72323ec0634a380aa46928af77d6f0d2407ab",
+    "source_as_of": "2026-12-10T12:23:08.790911+00:00",
+    "scope": "manufacturer_declared_gtin_to_product",
+    "physical_pack_verified": false
+  }
+]

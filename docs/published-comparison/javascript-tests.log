@@ -1,0 +1,124 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node scripts/sync-edge-shared.mjs --check && npm run test -w @syn/gs1 -w @syn/rules-engine -w @syn/inci -w @syn/visual -w @syn/label-extraction -w @syn/scan-signals -w @syn/mobile
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @syn/gs1@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/gs1
+
+ ✓ test/gs1.test.ts (18 tests) 7ms
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  15:27:09
+   Duration  488ms (transform 75ms, setup 0ms, collect 72ms, tests 7ms, environment 0ms, prepare 126ms)
+
+
+> @syn/rules-engine@0.1.0 test
+> node scripts/build-method.mjs --check && vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/rules-engine
+
+ ✓ test/cases.test.ts (33 tests) 8ms
+
+ Test Files  1 passed (1)
+      Tests  33 passed (33)
+   Start at  15:27:10
+   Duration  366ms (transform 68ms, setup 0ms, collect 120ms, tests 8ms, environment 0ms, prepare 81ms)
+
+
+> @syn/inci@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/inci
+
+ ✓ test/scaf4.test.ts (20 tests) 9ms
+ ✓ test/eyeColorUS.test.ts (46 tests) 13ms
+ ✓ test/dualReference.test.ts (24 tests) 8ms
+ ✓ test/scientificScreen.test.ts (14 tests) 6ms
+ ✓ test/mercuryUS.test.ts (52 tests) 12ms
+ ✓ test/conditionalUS.test.ts (30 tests) 14ms
+ ✓ test/productAssessmentPreview.test.ts (41 tests) 14ms
+ ✓ test/inci.test.ts (9 tests) 23ms
+ ✓ test/declaredProhibitions.test.ts (17 tests) 6ms
+ ✓ test/regulatoryScreen.test.ts (16 tests) 4ms
+
+ Test Files  10 passed (10)
+      Tests  269 passed (269)
+   Start at  15:27:11
+   Duration  767ms (transform 699ms, setup 0ms, collect 1.29s, tests 108ms, environment 2ms, prepare 1.07s)
+
+
+> @syn/visual@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/visual
+
+ ✓ test/visual.test.ts (4 tests) 51ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:27:12
+   Duration  348ms (transform 53ms, setup 0ms, collect 62ms, tests 51ms, environment 0ms, prepare 57ms)
+
+
+> @syn/label-extraction@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/label-extraction
+
+ ✓ test/validate.test.ts (7 tests) 5ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  15:27:13
+   Duration  323ms (transform 64ms, setup 0ms, collect 76ms, tests 5ms, environment 0ms, prepare 62ms)
+
+
+> @syn/scan-signals@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/packages/scan-signals
+
+ ✓ test/referenceFormula.test.ts (16 tests) 8ms
+ ✓ test/cosmeticAssessment.test.ts (10 tests) 10ms
+ ✓ test/barcode.test.ts (10 tests) 11ms
+ ✓ test/label.test.ts (9 tests) 12ms
+ ✓ test/ingredients.test.ts (11 tests) 13ms
+ ✓ test/publishedComparison.test.ts (39 tests) 32ms
+
+ Test Files  6 passed (6)
+      Tests  95 passed (95)
+   Start at  15:27:14
+   Duration  687ms (transform 626ms, setup 0ms, collect 1.76s, tests 86ms, environment 4ms, prepare 456ms)
+
+
+> @syn/mobile@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /workspace/scratch/411410965e35/comparison-repo/syn/apps/mobile
+
+ ✓ test/browserBarcode.test.ts (15 tests) 10ms
+ ✓ test/report.test.ts (4 tests) 4ms
+ ↓ test/live-report.test.ts (1 test | 1 skipped)
+ ✓ test/historyStore.test.ts (11 tests) 209ms
+ ✓ test/referencePresentation.test.ts (12 tests) 7ms
+ ✓ test/retrievedIdentity.test.ts (14 tests) 7ms
+ ✓ test/published-session.test.ts (15 tests) 17ms
+ ✓ test/session.test.ts (4 tests) 365ms
+
+ Test Files  7 passed | 1 skipped (8)
+      Tests  75 passed | 1 skipped (76)
+   Start at  15:27:15
+   Duration  774ms (transform 900ms, setup 0ms, collect 1.91s, tests 619ms, environment 2ms, prepare 965ms)

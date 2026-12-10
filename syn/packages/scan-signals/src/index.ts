@@ -4,3 +4,4 @@ export { buildScan, nameKey, normalizeBatch, type ConfirmableField, type LabelIn
 export { assessConfirmedCosmetic, type CosmeticScreenContext } from './cosmeticAssessment';
 
 export { enrichCosmeticReference, selectReferenceFormula, assessReferenceFormula } from './referenceFormula';
+export { publishedReferences, publishedReference, publishedIdentityMatches, comparePublishedIngredients, publishedBarcodeLinks, publishedReferenceForGtin } from './publishedComparison';

@@ -30,6 +30,9 @@ function Nav() {
         <Stack.Screen name="about-method" options={{ title: t.about.title }} />
         <Stack.Screen name="history" options={{ title: lang==='ar'?'سجل الفحوصات':lang==='tr'?'Tarama geçmişi':'Scan history' }} />
         <Stack.Screen name="reference/[ref]" options={{ title: lang==='ar'?'المرجع ومصادره':lang==='tr'?'Referans ve kaynakları':'Reference and sources' }} />
+        <Stack.Screen name="compare/[ref]" options={{ title: lang==='ar'?'مقارنة المكونات':lang==='tr'?'İçerik karşılaştırması':'Ingredient comparison' }} />
+        <Stack.Screen name="label-scan" options={{ title: lang==='ar'?'فحص الملصق بالصورة':lang==='tr'?'Etiket fotoğrafı':'Label photo scan' }} />
+        <Stack.Screen name="barcode/[gtin]" options={{ title: lang==='ar'?'استرجاع الباركود':lang==='tr'?'Barkod sorgusu':'Barcode lookup' }} />
         <Stack.Screen name="settings" options={{ title: t.tabs.settings }} />
       </Stack>
     </>
