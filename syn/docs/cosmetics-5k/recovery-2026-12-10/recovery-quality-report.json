@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "raw_bytes": 174687523,
+  "staging": {
+    "input_sha256": "c014f37a56c42c578aa096f48f1d56de5739254f2053ac6b119a67777f45f22d",
+    "processed_at": "2026-12-10T07:54:31.035676+00:00",
+    "candidate_count": 42450,
+    "duplicate_groups": 0,
+    "rejected_rows": 40060,
+    "reason_counts": {
+      "invalid_gtin": 2202,
+      "missing_identity": 37858
+    },
+    "verified_products": 0,
+    "production_writes": 0
+  },
+  "quality": {
+    "candidate_gtin_records": 42450,
+    "with_ingredient_text": 21040,
+    "with_front_image_link": 34587,
+    "with_ingredient_image_link": 19242,
+    "with_all_three_evidence_fields": 13301
+  },
+  "brand_label_count": 11897,
+  "selection": {
+    "selected": 5000,
+    "groups": {
+      "skin": {
+        "available": 2345,
+        "selected": 1800,
+        "target": 1800,
+        "shortfall": 0,
+        "complete_reference_links": 814
+      },
+      "eye_lash_brow": {
+        "available": 745,
+        "selected": 700,
+        "target": 700,
+        "shortfall": 0,
+        "complete_reference_links": 173
+      },
+      "other": {
+        "available": 12696,
+        "selected": 2500,
+        "target": 2500,
+        "shortfall": 0,
+        "complete_reference_links": 2500
+      }
+    },
+    "classification_counts": {
+      "unclassified": 23662,
+      "excluded": 3002,
+      "other": 12696,
+      "eye_lash_brow": 745,
+      "skin": 2345
+    },
+    "ingredients_present": 4255,
+    "image_links_present": 4707,
+    "ingredient_image_links_present": 3801,
+    "iraq_market_tag_present": 7,
+    "verified_products": 0,
+    "production_writes": 0
+  },
+  "limitations": [
+    "Counts refer to unique normalized GTINs, not deduplicated product identities.",
+    "Candidate fields and contributor image links are not independent verification.",
+    "5000 selected candidates are not 5000 approved references.",
+    "Category classification is heuristic and requires review.",
+    "Regulatory extracts remain review material, with no activated rules."
+  ],
+  "production_writes": 0
+}
