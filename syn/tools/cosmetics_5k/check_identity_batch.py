@@ -5,7 +5,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 LEDGER = Path(__file__).resolve().parents[2] / 'data/reference-batches/v4-day2/reviewed-ledger.json'
-HOSTS = {'CeraVe': {'www.cerave.com'}, 'Clarins': {'www.clarinsusa.com'}, 'The Ordinary': {'theordinary.com'}}
+HOSTS = {'CeraVe': {'www.cerave.com'}, 'Clarins': {'www.clarinsusa.com'}, 'The Ordinary': {'theordinary.com'},
+         'Clinique': {'www.clinique.com'}, 'Neutrogena': {'www.neutrogena.com'}}
 
 def validate(rows):
     ids, names = set(), set()

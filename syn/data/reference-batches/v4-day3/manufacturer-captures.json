@@ -1,0 +1,67 @@
+[
+  {
+    "source_url": "https://theordinary.com/en-us/granactive-retinoid-2-emulsion-serum-100419.html",
+    "resolved_url": "https://theordinary.com/en-us/granactive-retinoid-2-emulsion-serum-100419.html",
+    "http_status": 200,
+    "page_sha256": "f38cd6a1fb6014a9894ca99179708f000fab89d919eeea828edef99e8c9232d8",
+    "byte_count": 466991,
+    "headings": [
+      "Promotional Terms & Conditions",
+      "Granactive Retinoid 2% Emulsion",
+      "Granactive Retinoid 2% Emulsion"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:07:01.028428+00:00"
+  },
+  {
+    "source_url": "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100426.html",
+    "resolved_url": "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100426.html",
+    "http_status": 200,
+    "page_sha256": "3ea37d9435558e97193789fd9ac6be9f889f695ea6312287e5a6fdf9226fa92f",
+    "byte_count": 455768,
+    "headings": [
+      "Promotional Terms & Conditions",
+      "Lactic Acid 10% + HA",
+      "Lactic Acid 10% + HA"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:07:05.608405+00:00"
+  },
+  {
+    "source_url": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
+    "resolved_url": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
+    "http_status": 200,
+    "page_sha256": "f76d7ca99e8041cd5f16a095915af8dca42a6d985e627804d0705ced5c5c9c98",
+    "byte_count": 469153,
+    "headings": [
+      "Promotional Terms & Conditions",
+      "Caffeine\u00a0Solution 5% + EGCG Eye Serum",
+      "Caffeine\u00a0Solution 5% + EGCG Eye Serum"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:07:09.316301+00:00"
+  },
+  {
+    "source_url": "https://theordinary.com/en-us/granactive-retinoid-5-in-squalane-serum-100421.html",
+    "resolved_url": "https://theordinary.com/en-us/granactive-retinoid-5-in-squalane-serum-100421.html",
+    "http_status": 200,
+    "page_sha256": "b68dc310f372e792848b80772473ff9e960f2e498e932da70f5d9ebeb5fe4f47",
+    "byte_count": 459667,
+    "headings": [
+      "Promotional Terms & Conditions",
+      "Granactive Retinoid 5% in Squalane",
+      "Granactive Retinoid 5% in Squalane"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:07:13.268461+00:00"
+  },
+  {
+    "source_url": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+    "resolved_url": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+    "http_status": 200,
+    "page_sha256": "13f879d91d20637f9d562b22c2762050edd36528da99cbf1154ad6ded9db40e9",
+    "byte_count": 464918,
+    "headings": [
+      "Promotional Terms & Conditions",
+      "Azelaic Acid Suspension 10%",
+      "Azelaic Acid Suspension 10%"
+    ],
+    "retrieved_at_utc": "2026-12-10T09:07:18.316380+00:00"
+  }
+]
