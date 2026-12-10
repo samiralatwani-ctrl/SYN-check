@@ -7,6 +7,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import re
 from pathlib import Path
 import time
 from urllib.error import HTTPError
@@ -18,7 +19,7 @@ from check_catalogue_batch import HOSTS
 def validate_capture_url(row):
     url=urlsplit(row['source_capture_url'])
     if (url.scheme!='https' or url.hostname!=HOSTS.get(row['brand']) or
-        not url.path.startswith('/products/') or not url.path.endswith('.json') or url.query):
+        not re.match(r'^/(?:en-eu/)?products/[^/]+\.json$',url.path) or url.query):
         raise ValueError('A direct approved manufacturer product JSON URL is required')
 
 

@@ -5,7 +5,7 @@ from check_catalogue_batch import validate
 
 class ManufacturerCatalogueTests(unittest.TestCase):
     def setUp(self):
-        self.row = dict(external_ref='TEST', family_key='clinique:cleanser', brand='Clinique',
+        self.row = dict(external_ref='TEST', family_key='clinique:cleanser', brand='Clinique',official_name='Cleanser',
             source_url='https://www.clinique.com/products/cleanser',
             source_capture_url='https://www.clinique.com/products/cleanser.json',
             resolved_capture_url='https://www.clinique.com/products/cleanser.json',
