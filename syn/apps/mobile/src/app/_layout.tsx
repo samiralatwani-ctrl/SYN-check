@@ -29,6 +29,7 @@ function Nav() {
         <Stack.Screen name="explore" options={{ title: t.explore.title }} />
         <Stack.Screen name="about-method" options={{ title: t.about.title }} />
         <Stack.Screen name="history" options={{ title: lang==='ar'?'سجل الفحوصات':lang==='tr'?'Tarama geçmişi':'Scan history' }} />
+        <Stack.Screen name="reference/[ref]" options={{ title: lang==='ar'?'المرجع ومصادره':lang==='tr'?'Referans ve kaynakları':'Reference and sources' }} />
         <Stack.Screen name="settings" options={{ title: t.tabs.settings }} />
       </Stack>
     </>
