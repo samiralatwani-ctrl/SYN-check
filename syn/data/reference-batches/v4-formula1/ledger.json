@@ -1,0 +1,2743 @@
+[
+  {
+    "external_ref": "IQB-0064",
+    "official_name": "Acne Facial Cleanser",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/acne-facial-cleanser",
+    "source_document_sha256": "cfbaeee9d68fd2ef596c5df604e0a8611d7de5d335e4732f22f8018de5735410",
+    "source_heading": [
+      "",
+      "Acne Facial Cleanser"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:13.388369+00:00",
+    "raw_text": "Water (Aqua/Eau), Glycerin, Triethanolamine, Propylene Glycol, Aloe Barbadensis Leaf Juice, Sodium Laureth Sulfate, Isopropyl Alcohol, Salicylic Acid, Dimethicone, Carbomer, Fragrance (Parfum), Diazolidinyl Urea, Chamomilla Recutita (Matricaria) Extract, Thymus Vulgaris (Thyme) Extract, Methylparaben, Sodium Hyaluronate, Phenoxyethanol, Propylparaben, Citric Acid, Potassium Sorbate, Sodium Benzoate, Benzyl Benzoate.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 4,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 5,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 6,
+        "published_name": "Sodium Laureth Sulfate"
+      },
+      {
+        "position": 7,
+        "published_name": "Isopropyl Alcohol"
+      },
+      {
+        "position": 8,
+        "published_name": "Salicylic Acid"
+      },
+      {
+        "position": 9,
+        "published_name": "Dimethicone"
+      },
+      {
+        "position": 10,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 11,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 12,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 13,
+        "published_name": "Chamomilla Recutita (Matricaria) Extract"
+      },
+      {
+        "position": 14,
+        "published_name": "Thymus Vulgaris (Thyme) Extract"
+      },
+      {
+        "position": 15,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 16,
+        "published_name": "Sodium Hyaluronate"
+      },
+      {
+        "position": 17,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 18,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 19,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 20,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 21,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 22,
+        "published_name": "Benzyl Benzoate"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0112",
+    "official_name": "Aloe Vera Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/aloe-vera-toner",
+    "source_document_sha256": "b2603b2739121aa1e9f04f3b77334335ce5e3d54f1b39bdce304762d26418ff5",
+    "source_heading": [
+      "",
+      "Aloe Vera Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:18.071895+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Caprylyl Glycol, Phenoxyethanol, Hexylene Glycol, Methylparaben, Citric Acid, Potassium Sorbate, Sodium Benzoate, Propylene Glycol, Yellow 5 (CI 19140), Red 40 (CI 16035), Blue 1 (CI 42090).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 5,
+        "published_name": "Hexylene Glycol"
+      },
+      {
+        "position": 6,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 7,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 8,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 9,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 10,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 11,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 12,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 13,
+        "published_name": "Blue 1 (CI 42090)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0126",
+    "official_name": "Alpha Grapefruit Cleansing Lotion Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/alpha-grapefruit-cleansing-lotion",
+    "source_document_sha256": "5f6a661d6e8b14f7f7d9b4c7c6556e3f2ac233431f5655e0eddf55e388314a69",
+    "source_heading": [
+      "",
+      "Alpha Grapefruit Cleansing Lotion Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:22.144724+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Propylene Glycol, Citrus Grandis Fruit Extract, Polysorbate 20, Fucus Vesiculosus (Bladderwrack) Extract, 1,2-Hexanediol, Caprylyl Glycol, Citrus Limon (Lemon) Fruit Extract, Tilia Cordata Flower Extract, Fragrance (Parfum), Citric Acid, Potassium Sorbate, Sodium Benzoate, Tropolone, Sodium Chloride, Sodium Sulfate, Yellow 5 (CI 19140), Red 4 (CI 14700).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Citrus Grandis Fruit Extract"
+      },
+      {
+        "position": 5,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 6,
+        "published_name": "Fucus Vesiculosus (Bladderwrack) Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "1"
+      },
+      {
+        "position": 8,
+        "published_name": "2-Hexanediol"
+      },
+      {
+        "position": 9,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 10,
+        "published_name": "Citrus Limon (Lemon) Fruit Extract"
+      },
+      {
+        "position": 11,
+        "published_name": "Tilia Cordata Flower Extract"
+      },
+      {
+        "position": 12,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 13,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 14,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 15,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 16,
+        "published_name": "Tropolone"
+      },
+      {
+        "position": 17,
+        "published_name": "Sodium Chloride"
+      },
+      {
+        "position": 18,
+        "published_name": "Sodium Sulfate"
+      },
+      {
+        "position": 19,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 20,
+        "published_name": "Red 4 (CI 14700)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0140",
+    "official_name": "Cucumber Cleansing Lotion Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/cucumber-cleansing-lotion",
+    "source_document_sha256": "10a6a007f0f037a7f7b07fd4f17c642db1bae8a515f1fc2e0b9978b4113706e7",
+    "source_heading": [
+      "",
+      "Cucumber Cleansing Lotion Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:28.870522+00:00",
+    "raw_text": "Water (Aqua/Eau), Isopropyl Alcohol, Propylene Glycol, Polysorbate 20, Fragrance (Parfum), Cucumis Sativus (Cucumber) Extract, Citronellol, Alpha-Isomethyl Ionone, Yellow 5 (CI 19140), Red 40 (CI 16035), Blue 1 (CI 42090).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Isopropyl Alcohol"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 5,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 6,
+        "published_name": "Cucumis Sativus (Cucumber) Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 8,
+        "published_name": "Alpha-Isomethyl Ionone"
+      },
+      {
+        "position": 9,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 10,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 11,
+        "published_name": "Blue 1 (CI 42090)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0153",
+    "official_name": "Drying Mask",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/drying-mask",
+    "source_document_sha256": "34b96245b92d4169934007fc70959c6975033d12cddacafe1c8d00c388c8fb46",
+    "source_heading": [
+      "",
+      "Drying Mask"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:33.514988+00:00",
+    "raw_text": "Water (Aqua/Eau), Kaolin, Calamine, Propylene Glycol, Ichthammol, Sulfur, Triticum Vulgare (Wheat) Starch, Titanium Dioxide (CI 77891), Zinc Oxide, Cellulose Gum, Sorbitol, Polysorbate 80, Sodium Chloride, Fragrance (Parfum), Methylparaben, Cucumis Sativus (Cucumber) Extract, Yellow 5 (CI 19140), Blue 1 (CI 42090).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Kaolin"
+      },
+      {
+        "position": 3,
+        "published_name": "Calamine"
+      },
+      {
+        "position": 4,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 5,
+        "published_name": "Ichthammol"
+      },
+      {
+        "position": 6,
+        "published_name": "Sulfur"
+      },
+      {
+        "position": 7,
+        "published_name": "Triticum Vulgare (Wheat) Starch"
+      },
+      {
+        "position": 8,
+        "published_name": "Titanium Dioxide (CI 77891)"
+      },
+      {
+        "position": 9,
+        "published_name": "Zinc Oxide"
+      },
+      {
+        "position": 10,
+        "published_name": "Cellulose Gum"
+      },
+      {
+        "position": 11,
+        "published_name": "Sorbitol"
+      },
+      {
+        "position": 12,
+        "published_name": "Polysorbate 80"
+      },
+      {
+        "position": 13,
+        "published_name": "Sodium Chloride"
+      },
+      {
+        "position": 14,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 15,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 16,
+        "published_name": "Cucumis Sativus (Cucumber) Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 18,
+        "published_name": "Blue 1 (CI 42090)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0166",
+    "official_name": "Facial Spray With Aloe, Chamomile and Lavender",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-chamomile-and-lavender",
+    "source_document_sha256": "c937d6e23d528bca43f844e93bced9e5d2d05b587de1d4ba26e50d0e27639bd6",
+    "source_heading": [
+      "",
+      "Facial Spray With Aloe, Chamomile and Lavender"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:37.682403+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Lavandula Angustifolia (Lavender) Flower Water, Propylene Glycol, Polysorbate 20, Propanediol, Potassium Sorbate, Lavandula Angustifolia (Lavender) Oil, Ethylhexylglycerin, Citric Acid, Sodium Benzoate, Benzophenone-4, Chamomilla Recutita (Matricaria) Flower Extract, Fucus Vesiculosus Extract, Phenoxyethanol, 3-O-Ethyl Ascorbic Acid, Thymus Vulgaris (Thyme) Extract, Ext. Violet 2 (CI 60730).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Lavandula Angustifolia (Lavender) Flower Water"
+      },
+      {
+        "position": 4,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 5,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 6,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 7,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 8,
+        "published_name": "Lavandula Angustifolia (Lavender) Oil"
+      },
+      {
+        "position": 9,
+        "published_name": "Ethylhexylglycerin"
+      },
+      {
+        "position": 10,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 11,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 12,
+        "published_name": "Benzophenone-4"
+      },
+      {
+        "position": 13,
+        "published_name": "Chamomilla Recutita (Matricaria) Flower Extract"
+      },
+      {
+        "position": 14,
+        "published_name": "Fucus Vesiculosus Extract"
+      },
+      {
+        "position": 15,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 16,
+        "published_name": "3-O-Ethyl Ascorbic Acid"
+      },
+      {
+        "position": 17,
+        "published_name": "Thymus Vulgaris (Thyme) Extract"
+      },
+      {
+        "position": 18,
+        "published_name": "Ext. Violet 2 (CI 60730)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0178",
+    "official_name": "Facial Spray With Aloe, Cucumber And Green Tea",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-cucumber-and-green-tea",
+    "source_document_sha256": "02b297c1141fc959a0c1c00e91fb6834cb8cc4ddfdcc7bf984750d5c19dfa7e1",
+    "source_heading": [
+      "",
+      "Facial Spray With Aloe, Cucumber And Green Tea"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:42.560515+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Propylene Glycol, Mentha Piperita (Peppermint) Leaf Water, Cucumis Sativus (Cucumber) Fruit Water, Propanediol, Polysorbate 20, Potassium Sorbate, Camellia Sinensis (Green Tea) Leaf Extract, Benzophenone-4, Ethylhexylglycerin, Fragrance (Parfum), Phenoxyethanol, Citric Acid, Sodium Benzoate, Cucumis Sativa (Cucumber) Extract, Fucus Vesiculosus Extract, Hexyl Cinnamal, Limonene, Linalool, Yellow 5 (CI 19140), Blue 1 (CI 42090).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Mentha Piperita (Peppermint) Leaf Water"
+      },
+      {
+        "position": 5,
+        "published_name": "Cucumis Sativus (Cucumber) Fruit Water"
+      },
+      {
+        "position": 6,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 7,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 8,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 9,
+        "published_name": "Camellia Sinensis (Green Tea) Leaf Extract"
+      },
+      {
+        "position": 10,
+        "published_name": "Benzophenone-4"
+      },
+      {
+        "position": 11,
+        "published_name": "Ethylhexylglycerin"
+      },
+      {
+        "position": 12,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 13,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 14,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 15,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 16,
+        "published_name": "Cucumis Sativa (Cucumber) Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Fucus Vesiculosus Extract"
+      },
+      {
+        "position": 18,
+        "published_name": "Hexyl Cinnamal"
+      },
+      {
+        "position": 19,
+        "published_name": "Limonene"
+      },
+      {
+        "position": 20,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 21,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 22,
+        "published_name": "Blue 1 (CI 42090)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0189",
+    "official_name": "Facial Spray With Aloe, Herbs And Rosewater",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-herbs-and-rosewater",
+    "source_document_sha256": "8a214c562629a4ad7572c379bb0529cadf37c129907ab0c9397c8b6595570f81",
+    "source_heading": [
+      "",
+      "Facial Spray With Aloe, Herbs And Rosewater"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:47.091206+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Propylene Glycol, Polysorbate 20, Rosa Damascena Flower Water, Fucus Vesiculosus Extract, Phenoxyethanol, Caprylyl Glycol, Gardenia Florida Fruit Extract, Fragrance (Parfum), Thymus Vulgaris (Thyme) Extract, Hexylene Glycol, Citric Acid, Potassium Sorbate, Sodium Benzoate, Rosa Canina Bud Extract, Geraniol, Citronellol, Red 40 (CI 16035), Yellow 5 (CI 19140).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 5,
+        "published_name": "Rosa Damascena Flower Water"
+      },
+      {
+        "position": 6,
+        "published_name": "Fucus Vesiculosus Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 8,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 9,
+        "published_name": "Gardenia Florida Fruit Extract"
+      },
+      {
+        "position": 10,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 11,
+        "published_name": "Thymus Vulgaris (Thyme) Extract"
+      },
+      {
+        "position": 12,
+        "published_name": "Hexylene Glycol"
+      },
+      {
+        "position": 13,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 14,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 15,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 16,
+        "published_name": "Rosa Canina Bud Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Geraniol"
+      },
+      {
+        "position": 18,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 19,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 20,
+        "published_name": "Yellow 5 (CI 19140)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0198",
+    "official_name": "Facial Spray With Aloe, Sage And Orange Blossom",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/facial-spray-with-aloe-sage-and-orange",
+    "source_document_sha256": "9a57e2acc5bc3000d3977bf37d2bd0d8f9dc05d85618d9d2bf55c23666572947",
+    "source_heading": [
+      "",
+      "Facial Spray With Aloe, Sage And Orange Blossom"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:51.379871+00:00",
+    "raw_text": "Water (Aqua/Eau), Propylene Glycol, Aloe Barbadensis Leaf Juice, Salvia Officinalis (Sage) Flower/Leaf/Stem Water, Citrus Aurantium Amara (Bitter Orange) Flower Water, Propanediol, Fragrance (Parfum), Potassium Sorbate, Ethylhexylglycerin, Citric Acid, Sodium Benzoate, Salvia Officinalis (Sage) Leaf Extract, Benzophenone-4, Phenoxyethanol, Fucus Vesiculosus Extract, Thymus Vulgaris (Thyme) Extract, Hexyl Cinnamal, Limonene, Linalool, Yellow 5 (CI 19140), Red 40 (CI 16035).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 3,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 4,
+        "published_name": "Salvia Officinalis (Sage) Flower/Leaf/Stem Water"
+      },
+      {
+        "position": 5,
+        "published_name": "Citrus Aurantium Amara (Bitter Orange) Flower Water"
+      },
+      {
+        "position": 6,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 7,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 8,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 9,
+        "published_name": "Ethylhexylglycerin"
+      },
+      {
+        "position": 10,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 11,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 12,
+        "published_name": "Salvia Officinalis (Sage) Leaf Extract"
+      },
+      {
+        "position": 13,
+        "published_name": "Benzophenone-4"
+      },
+      {
+        "position": 14,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 15,
+        "published_name": "Fucus Vesiculosus Extract"
+      },
+      {
+        "position": 16,
+        "published_name": "Thymus Vulgaris (Thyme) Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Hexyl Cinnamal"
+      },
+      {
+        "position": 18,
+        "published_name": "Limonene"
+      },
+      {
+        "position": 19,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 20,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 21,
+        "published_name": "Red 40 (CI 16035)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0205",
+    "official_name": "Glycolic Acid Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/glycolic-acid-toner",
+    "source_document_sha256": "34e318aeda27204227378a76b4b976cd0b21d79e3ed0a9e9c9407d7aa58f4ca1",
+    "source_heading": [
+      "",
+      "Glycolic Acid Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:55.354292+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Propylene Glycol, Glycolic Acid, Triethanolamine, Polysorbate 20, Citrus Grandis Fruit Extract, Diazolidinyl Urea, Benzophenone-4, Sodium Sulfite, Methylparaben, Fragrance (Parfum), Hydroxyacetophenone, Sodium Benzoate, Citric Acid, Potassium Sorbate, Propylparaben, Sodium Chloride, Linalool, Hexyl Cinnamal, Limonene, Benzyl Alcohol, Citronellol, Geraniol, Blue 1 (CI 42090), Yellow 5 (CI 19140), Red 28 (CI 45410).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Glycolic Acid"
+      },
+      {
+        "position": 5,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 6,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 7,
+        "published_name": "Citrus Grandis Fruit Extract"
+      },
+      {
+        "position": 8,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 9,
+        "published_name": "Benzophenone-4"
+      },
+      {
+        "position": 10,
+        "published_name": "Sodium Sulfite"
+      },
+      {
+        "position": 11,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 12,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 13,
+        "published_name": "Hydroxyacetophenone"
+      },
+      {
+        "position": 14,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 15,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 16,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 17,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 18,
+        "published_name": "Sodium Chloride"
+      },
+      {
+        "position": 19,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 20,
+        "published_name": "Hexyl Cinnamal"
+      },
+      {
+        "position": 21,
+        "published_name": "Limonene"
+      },
+      {
+        "position": 22,
+        "published_name": "Benzyl Alcohol"
+      },
+      {
+        "position": 23,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 24,
+        "published_name": "Geraniol"
+      },
+      {
+        "position": 25,
+        "published_name": "Blue 1 (CI 42090)"
+      },
+      {
+        "position": 26,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 27,
+        "published_name": "Red 28 (CI 45410)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0212",
+    "official_name": "Glycolic Foaming Cleanser",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/glycolic-foaming-cleanser",
+    "source_document_sha256": "47ff9da8799185ffe9025c837d933291d527ac0788ddfbad44fcf3bb225e2d06",
+    "source_heading": [
+      "",
+      "Glycolic Foaming Cleanser"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:24:59.569770+00:00",
+    "raw_text": "Water (Aqua/Eau), Sodium Lauryl Sulfate, Cocamidopropyl Betaine, Cocamide MEA, Triethanolamine, Propylene Glycol, Glycolic Acid, Diazolidinyl Urea, Fragrance (Parfum), Methylparaben, Propylparaben, Althaea Officinalis (Marshmallow) Root Extract, Achillea Millefolium (Yarrow) Extract, Hypericum Perforatum (St. John's Wort) Flower Extract, Chamomilla Recutita (Matricaria) Extract, Salvia Officinalis (Sage) Leaf Extract, Citral, Linalool, Citronellol, Geraniol, Limonene.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Sodium Lauryl Sulfate"
+      },
+      {
+        "position": 3,
+        "published_name": "Cocamidopropyl Betaine"
+      },
+      {
+        "position": 4,
+        "published_name": "Cocamide MEA"
+      },
+      {
+        "position": 5,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 6,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 7,
+        "published_name": "Glycolic Acid"
+      },
+      {
+        "position": 8,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 9,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 10,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 11,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 12,
+        "published_name": "Althaea Officinalis (Marshmallow) Root Extract"
+      },
+      {
+        "position": 13,
+        "published_name": "Achillea Millefolium (Yarrow) Extract"
+      },
+      {
+        "position": 14,
+        "published_name": "Hypericum Perforatum (St. John's Wort) Flower Extract"
+      },
+      {
+        "position": 15,
+        "published_name": "Chamomilla Recutita (Matricaria) Extract"
+      },
+      {
+        "position": 16,
+        "published_name": "Salvia Officinalis (Sage) Leaf Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Citral"
+      },
+      {
+        "position": 18,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 19,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 20,
+        "published_name": "Geraniol"
+      },
+      {
+        "position": 21,
+        "published_name": "Limonene"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0218",
+    "official_name": "Hydro Moisturizer with Vitamin C",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/hydro-moisturizer-with-vitamin-c",
+    "source_document_sha256": "119cd7f31334a4f04d369d9cf3daca752053d4764249637637e1eb074dbd9335",
+    "source_heading": [
+      "",
+      "Hydro Moisturizer with Vitamin C"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:03.943879+00:00",
+    "raw_text": "Water (Aqua/Eau), Propylene Glycol, Mineral Oil (Paraffinum Liquidum), Squalane, Isopropyl Myristate, Glyceryl Stearate, Cetyl Alcohol, Stearic Acid, Isododecane, Myristyl Lactate, Tocopherol, Methylparaben, Triethanolamine, Myristyl Alcohol, Diazolidinyl Urea, Ascorbic Acid, Propylparaben, Dimethicone Crosspolymer-3, Glycerin, Cymbopogon Schoenanthus Leaf Extract, Phenoxyethanol.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 3,
+        "published_name": "Mineral Oil (Paraffinum Liquidum)"
+      },
+      {
+        "position": 4,
+        "published_name": "Squalane"
+      },
+      {
+        "position": 5,
+        "published_name": "Isopropyl Myristate"
+      },
+      {
+        "position": 6,
+        "published_name": "Glyceryl Stearate"
+      },
+      {
+        "position": 7,
+        "published_name": "Cetyl Alcohol"
+      },
+      {
+        "position": 8,
+        "published_name": "Stearic Acid"
+      },
+      {
+        "position": 9,
+        "published_name": "Isododecane"
+      },
+      {
+        "position": 10,
+        "published_name": "Myristyl Lactate"
+      },
+      {
+        "position": 11,
+        "published_name": "Tocopherol"
+      },
+      {
+        "position": 12,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 13,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 14,
+        "published_name": "Myristyl Alcohol"
+      },
+      {
+        "position": 15,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 16,
+        "published_name": "Ascorbic Acid"
+      },
+      {
+        "position": 17,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 18,
+        "published_name": "Dimethicone Crosspolymer-3"
+      },
+      {
+        "position": 19,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 20,
+        "published_name": "Cymbopogon Schoenanthus Leaf Extract"
+      },
+      {
+        "position": 21,
+        "published_name": "Phenoxyethanol"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0224",
+    "official_name": "Orange Cleansing Soap",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/orange-cleansing-soap",
+    "source_document_sha256": "beaa4308249e59dc529933caf276fffcce8bd4a452ba5a42a94f6ce58ff323da",
+    "source_heading": [
+      "",
+      "Orange Cleansing Soap"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:08.188221+00:00",
+    "raw_text": "Water (Aqua/Eau), Stearic Acid, Caprylic/Capric Triglyceride, Glycerin, Ethylhexyl Palmitate, PEG-8 Stearate, PPG-2 Hydroxyethyl Cocamide, Propylene Glycol, Cetyl Alcohol, Glyceryl Isostearate, Citrus Aurantium Dulcis (Orange) Peel Extract, Triethanolamine, Diazolidinyl Urea, Fragrance (Parfum), Methylparaben, Phenoxyethanol, Propylparaben, Yellow 5 (CI 19140), Yellow 6 (CI 15985), Red 40 (CI 16035), Limonene.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Stearic Acid"
+      },
+      {
+        "position": 3,
+        "published_name": "Caprylic/Capric Triglyceride"
+      },
+      {
+        "position": 4,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 5,
+        "published_name": "Ethylhexyl Palmitate"
+      },
+      {
+        "position": 6,
+        "published_name": "PEG-8 Stearate"
+      },
+      {
+        "position": 7,
+        "published_name": "PPG-2 Hydroxyethyl Cocamide"
+      },
+      {
+        "position": 8,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 9,
+        "published_name": "Cetyl Alcohol"
+      },
+      {
+        "position": 10,
+        "published_name": "Glyceryl Isostearate"
+      },
+      {
+        "position": 11,
+        "published_name": "Citrus Aurantium Dulcis (Orange) Peel Extract"
+      },
+      {
+        "position": 12,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 13,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 14,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 15,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 16,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 17,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 18,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 19,
+        "published_name": "Yellow 6 (CI 15985)"
+      },
+      {
+        "position": 20,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 21,
+        "published_name": "Limonene"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0230",
+    "official_name": "Seaweed Cleansing Lotion Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/seaweed-cleansing-lotion",
+    "source_document_sha256": "c2a92fd7f7abaa99316cfab08ced35afa03006f09357051cdc10dcc0461ed213",
+    "source_heading": [
+      "",
+      "Seaweed Cleansing Lotion Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:12.762389+00:00",
+    "raw_text": "Water (Aqua/Eau), Aloe Barbadensis Leaf Juice, Propylene Glycol, Hamamelis Virginiana (Witch Hazel) Water, PPG-5-Ceteth-20, Fucus Vesiculosus (Bladderwrack) Extract, Caprylyl Glycol, Phenoxyethanol, Hexylene Glycol, Fragrance (Parfum), Citric Acid, Potassium Sorbate, Sodium Benzoate, Benzoic Acid, Sodium Chloride, Benzyl Salicylate, Linalool, Citronellol, Amyl Cinnamal, Hexyl Cinnamal, Geraniol, Yellow 5 (CI 19140), Blue 1 (CI 42090).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Hamamelis Virginiana (Witch Hazel) Water"
+      },
+      {
+        "position": 5,
+        "published_name": "PPG-5-Ceteth-20"
+      },
+      {
+        "position": 6,
+        "published_name": "Fucus Vesiculosus (Bladderwrack) Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 8,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 9,
+        "published_name": "Hexylene Glycol"
+      },
+      {
+        "position": 10,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 11,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 12,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 13,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 14,
+        "published_name": "Benzoic Acid"
+      },
+      {
+        "position": 15,
+        "published_name": "Sodium Chloride"
+      },
+      {
+        "position": 16,
+        "published_name": "Benzyl Salicylate"
+      },
+      {
+        "position": 17,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 18,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 19,
+        "published_name": "Amyl Cinnamal"
+      },
+      {
+        "position": 20,
+        "published_name": "Hexyl Cinnamal"
+      },
+      {
+        "position": 21,
+        "published_name": "Geraniol"
+      },
+      {
+        "position": 22,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 23,
+        "published_name": "Blue 1 (CI 42090)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0235",
+    "official_name": "Special Cleansing Lotion \"C\" Toner",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/special-cleansing-lotion-c",
+    "source_document_sha256": "3f3b7b2b426f760b5b719fbd89fb2265b2c03c9612b81a1f307f32248d175ed1",
+    "source_heading": [
+      "",
+      "Special Cleansing Lotion \"C\" Toner"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:17.349751+00:00",
+    "raw_text": "Water (Aqua/Eau), Isopropyl Alcohol, Propylene Glycol, Talc, Camphor, Polysorbate 20, Methylglucamine, Yellow 5 (CI 19140), Fragrance (Parfum), Sulfur, Cucumis Sativus (Cucumber) Extract, Styrax Benzoin Resin Extract, Liquidambar Styraciflua Resin, Red 40 (CI 16035), Myroxylon Balasmum (Balsam Tolu) Resin, Hydroxyethylcellulose, Aloe Ferox Leaf Juice Powder, Alcohol, Blue 1 (CI 42090), Camphor, Citronellol, Alpha-Isomethyl Ionone, Coumarin.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Isopropyl Alcohol"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Talc"
+      },
+      {
+        "position": 5,
+        "published_name": "Camphor"
+      },
+      {
+        "position": 6,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 7,
+        "published_name": "Methylglucamine"
+      },
+      {
+        "position": 8,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 9,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 10,
+        "published_name": "Sulfur"
+      },
+      {
+        "position": 11,
+        "published_name": "Cucumis Sativus (Cucumber) Extract"
+      },
+      {
+        "position": 12,
+        "published_name": "Styrax Benzoin Resin Extract"
+      },
+      {
+        "position": 13,
+        "published_name": "Liquidambar Styraciflua Resin"
+      },
+      {
+        "position": 14,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 15,
+        "published_name": "Myroxylon Balasmum (Balsam Tolu) Resin"
+      },
+      {
+        "position": 16,
+        "published_name": "Hydroxyethylcellulose"
+      },
+      {
+        "position": 17,
+        "published_name": "Aloe Ferox Leaf Juice Powder"
+      },
+      {
+        "position": 18,
+        "published_name": "Alcohol"
+      },
+      {
+        "position": 19,
+        "published_name": "Blue 1 (CI 42090)"
+      },
+      {
+        "position": 20,
+        "published_name": "Camphor"
+      },
+      {
+        "position": 21,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 22,
+        "published_name": "Alpha-Isomethyl Ionone"
+      },
+      {
+        "position": 23,
+        "published_name": "Coumarin"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0275",
+    "official_name": "A.H.A Botanical Body Soap",
+    "source_url": "https://www.mariobadescu.com/products/aha-botanical-body-soap",
+    "status": "held",
+    "reason": "Incomplete ingredient list"
+  },
+  {
+    "external_ref": "IQB-0940",
+    "official_name": "Super Peptide Serum",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/super-peptide-serum",
+    "source_document_sha256": "91bc00e581c49b469576413e97539c6dafd3aaa4d92b0a3fda6e9b1431aca41d",
+    "source_heading": [
+      "",
+      "Super Peptide Serum"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:26.324300+00:00",
+    "raw_text": "Water (Aqua/Eau), Pentylene Glycol, Propylene Glycol, Glycerin, Butylene Glycol, Aloe Barbadensis Leaf Juice, Phenoxyethanol, Hydroxyethylcellulose, Palmaria Palmata Extract, Caprylyl Glycol, Hydrolyzed Sodium Hyaluronate, Chlorphenesin, Porphyra Umbilicalis (Red Algae) Extract, Salvia Officinalis (Sage) Leaf Extract, Chamomilla Recutita (Matricaria) Extract, Salix Alba (White Willow) Leaf Extract, Camellia Sinenesis Leaf Extract, Hypericum Perforatum (St. John's Wort) Flower Extract, Achillea Millefolium Extract, Carbomer, Sodium Lactate, Polysorbate 20, Sodium Phosphate, Disodium Phosphate, Sodium Hyaluronate, Sodium Nitrate, Sodium Benzoate, Citric Acid, Potassium Sorbate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Pentylene Glycol"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 5,
+        "published_name": "Butylene Glycol"
+      },
+      {
+        "position": 6,
+        "published_name": "Aloe Barbadensis Leaf Juice"
+      },
+      {
+        "position": 7,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 8,
+        "published_name": "Hydroxyethylcellulose"
+      },
+      {
+        "position": 9,
+        "published_name": "Palmaria Palmata Extract"
+      },
+      {
+        "position": 10,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 11,
+        "published_name": "Hydrolyzed Sodium Hyaluronate"
+      },
+      {
+        "position": 12,
+        "published_name": "Chlorphenesin"
+      },
+      {
+        "position": 13,
+        "published_name": "Porphyra Umbilicalis (Red Algae) Extract"
+      },
+      {
+        "position": 14,
+        "published_name": "Salvia Officinalis (Sage) Leaf Extract"
+      },
+      {
+        "position": 15,
+        "published_name": "Chamomilla Recutita (Matricaria) Extract"
+      },
+      {
+        "position": 16,
+        "published_name": "Salix Alba (White Willow) Leaf Extract"
+      },
+      {
+        "position": 17,
+        "published_name": "Camellia Sinenesis Leaf Extract"
+      },
+      {
+        "position": 18,
+        "published_name": "Hypericum Perforatum (St. John's Wort) Flower Extract"
+      },
+      {
+        "position": 19,
+        "published_name": "Achillea Millefolium Extract"
+      },
+      {
+        "position": 20,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 21,
+        "published_name": "Sodium Lactate"
+      },
+      {
+        "position": 22,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 23,
+        "published_name": "Sodium Phosphate"
+      },
+      {
+        "position": 24,
+        "published_name": "Disodium Phosphate"
+      },
+      {
+        "position": 25,
+        "published_name": "Sodium Hyaluronate"
+      },
+      {
+        "position": 26,
+        "published_name": "Sodium Nitrate"
+      },
+      {
+        "position": 27,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 28,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 29,
+        "published_name": "Potassium Sorbate"
+      },
+      {
+        "position": 30,
+        "published_name": "Palmitoyl Tripeptide-1"
+      },
+      {
+        "position": 31,
+        "published_name": "Palmitoyl Tetrapeptide-7"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0972",
+    "official_name": "Brightening Eye Serum",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/brightening-eye-serum",
+    "source_document_sha256": "468b2b8dfcdc9aa55d5650334f2b4ffca4545287327a0075e4f032549095b6ca",
+    "source_heading": [
+      "",
+      "Brightening Eye Serum"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:30.683942+00:00",
+    "raw_text": "Water (Aqua/Eau), Glycerin, Methylheptyl Isostearate, Polyglyceryl-2 Diisostearate, Squalane, Propanediol, Cetearyl Alcohol, Niacinamide, Cetearyl Olivate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Silica, Phenoxyethanol, Butylene Glycol, Sorbitan Olivate, Caprylyl Glycol, Chlorphenesin, Sodium Sulfite, Caffeine, Maltodextrin, Arnica Montana Flower Extract, Centella Asiatica Extract, Carbomer, Polyacrylate-13, Polysorbate 20, Tin Oxide, Sodium Hyaluronate, Xanthan Gum, Polyisobutene, Isohexadecane, Hydroxyethylcellulose, Polysorbate 60, Sorbitan Isostearate, Palmitoyl Pentapeptide-4, Titanium Dioxide (CI 77891), Mica (CI 77019), Iron Oxide Red (CI 77491).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "Methylheptyl Isostearate"
+      },
+      {
+        "position": 4,
+        "published_name": "Polyglyceryl-2 Diisostearate"
+      },
+      {
+        "position": 5,
+        "published_name": "Squalane"
+      },
+      {
+        "position": 6,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 7,
+        "published_name": "Cetearyl Alcohol"
+      },
+      {
+        "position": 8,
+        "published_name": "Niacinamide"
+      },
+      {
+        "position": 9,
+        "published_name": "Cetearyl Olivate"
+      },
+      {
+        "position": 10,
+        "published_name": "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer"
+      },
+      {
+        "position": 11,
+        "published_name": "Silica"
+      },
+      {
+        "position": 12,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 13,
+        "published_name": "Butylene Glycol"
+      },
+      {
+        "position": 14,
+        "published_name": "Sorbitan Olivate"
+      },
+      {
+        "position": 15,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 16,
+        "published_name": "Chlorphenesin"
+      },
+      {
+        "position": 17,
+        "published_name": "Sodium Sulfite"
+      },
+      {
+        "position": 18,
+        "published_name": "Caffeine"
+      },
+      {
+        "position": 19,
+        "published_name": "Maltodextrin"
+      },
+      {
+        "position": 20,
+        "published_name": "Arnica Montana Flower Extract"
+      },
+      {
+        "position": 21,
+        "published_name": "Centella Asiatica Extract"
+      },
+      {
+        "position": 22,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 23,
+        "published_name": "Polyacrylate-13"
+      },
+      {
+        "position": 24,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 25,
+        "published_name": "Tin Oxide"
+      },
+      {
+        "position": 26,
+        "published_name": "Sodium Hyaluronate"
+      },
+      {
+        "position": 27,
+        "published_name": "Xanthan Gum"
+      },
+      {
+        "position": 28,
+        "published_name": "Polyisobutene"
+      },
+      {
+        "position": 29,
+        "published_name": "Isohexadecane"
+      },
+      {
+        "position": 30,
+        "published_name": "Hydroxyethylcellulose"
+      },
+      {
+        "position": 31,
+        "published_name": "Polysorbate 60"
+      },
+      {
+        "position": 32,
+        "published_name": "Sorbitan Isostearate"
+      },
+      {
+        "position": 33,
+        "published_name": "Palmitoyl Pentapeptide-4"
+      },
+      {
+        "position": 34,
+        "published_name": "Titanium Dioxide (CI 77891)"
+      },
+      {
+        "position": 35,
+        "published_name": "Mica (CI 77019)"
+      },
+      {
+        "position": 36,
+        "published_name": "Iron Oxide Red (CI 77491)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0984",
+    "official_name": "Hyaluronic Eye Cream",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/hyaluronic-eye-cream",
+    "source_document_sha256": "ff790d0af18ad7ffad5f3c6e4fbc0066826381b726c60622467ef30056cc919a",
+    "source_heading": [
+      "",
+      "Hyaluronic Eye Cream"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:35.088476+00:00",
+    "raw_text": "Water (Aqua/Eau), Glycerin, Mineral Oil (Paraffinum Liquidum/Huile minérale), Cetearyl Alcohol, Vegetable Oil (Olus/Huile végétale), Aloe Barbadensis Leaf Extract, Carthamus Tinctorius (Safflower) Seed Oil, Petrolatum, Ceteareth-20, Propylene Glycol, Tocopherol, Euphrasia Officinalis Extract, Glyceryl Acrylate/Acrylic Acid Copolymer, Diazolidinyl Urea, Methylparaben, Propylparaben, PVM/MA Copolymer, Hyaluronic Acid, Polyquaternium-4, Tocopheryl Acetate, Sodium Hyaluronate, Phenoxyethanol.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "Mineral Oil (Paraffinum Liquidum/Huile minérale)"
+      },
+      {
+        "position": 4,
+        "published_name": "Cetearyl Alcohol"
+      },
+      {
+        "position": 5,
+        "published_name": "Vegetable Oil (Olus/Huile végétale)"
+      },
+      {
+        "position": 6,
+        "published_name": "Aloe Barbadensis Leaf Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "Carthamus Tinctorius (Safflower) Seed Oil"
+      },
+      {
+        "position": 8,
+        "published_name": "Petrolatum"
+      },
+      {
+        "position": 9,
+        "published_name": "Ceteareth-20"
+      },
+      {
+        "position": 10,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 11,
+        "published_name": "Tocopherol"
+      },
+      {
+        "position": 12,
+        "published_name": "Euphrasia Officinalis Extract"
+      },
+      {
+        "position": 13,
+        "published_name": "Glyceryl Acrylate/Acrylic Acid Copolymer"
+      },
+      {
+        "position": 14,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 15,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 16,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 17,
+        "published_name": "PVM/MA Copolymer"
+      },
+      {
+        "position": 18,
+        "published_name": "Hyaluronic Acid"
+      },
+      {
+        "position": 19,
+        "published_name": "Polyquaternium-4"
+      },
+      {
+        "position": 20,
+        "published_name": "Tocopheryl Acetate"
+      },
+      {
+        "position": 21,
+        "published_name": "Sodium Hyaluronate"
+      },
+      {
+        "position": 22,
+        "published_name": "Phenoxyethanol"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "OBF-00785364010017",
+    "official_name": "Botanical Facial Gel",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/botanical-facial-gel",
+    "source_document_sha256": "ed5603178961615bbfea685ef3e3a8c27ccacd82aba614322d64ea631e19c420",
+    "source_heading": [
+      "",
+      "Botanical Facial Gel"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:39.521735+00:00",
+    "raw_text": "Water (Aqua/Eau), Glycerin, PEG-8 Stearate, PPG-2 Hydroxyethyl Cocamide, Carbomer, Triethanolamine, Fragrance (Parfum), Propylene Glycol, Methylparaben, Diazolidinyl Urea, Propylparaben, Citrus Grandis Fruit Extract, Citronellol, Limonene, Mica (CI 77019),Yellow 5 (CI 19140),Yellow 6 (CI 15985), Red 40 (CI 16035).",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "PEG-8 Stearate"
+      },
+      {
+        "position": 4,
+        "published_name": "PPG-2 Hydroxyethyl Cocamide"
+      },
+      {
+        "position": 5,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 6,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 7,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 8,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 9,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 10,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 11,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 12,
+        "published_name": "Citrus Grandis Fruit Extract"
+      },
+      {
+        "position": 13,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 14,
+        "published_name": "Limonene"
+      },
+      {
+        "position": 15,
+        "published_name": "Mica (CI 77019)"
+      },
+      {
+        "position": 16,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 17,
+        "published_name": "Yellow 6 (CI 15985)"
+      },
+      {
+        "position": 18,
+        "published_name": "Red 40 (CI 16035)"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "OBF-00785364010178",
+    "official_name": "Cleansing Oil",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/cleansing-oil",
+    "source_document_sha256": "f165dbc76cade4b057283300c59cf31889adf3beac9716e361b98219601b5ce1",
+    "source_heading": [
+      "",
+      "Cleansing Oil"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:43.640201+00:00",
+    "raw_text": "Cetyl Ethylhexanoate, Polyglyceryl-10 Dioleate, Isononyl Isononanoate, Polyglyceryl-10 Oleate, Pentaerythrityl Tetraethylhexanoate, Caprylic/Capric Triglyceride, Oryza Sativa (Rice) Bran Oil, Polyglyceryl-2 Oleate, Phenoxyethanol, Water (Aqua/Eau), Oenothera Biennis (Evening Primrose) Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Caprylyl Glycol, Chlorphenesin, Fragrance (Parfum), Tocopherol.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Cetyl Ethylhexanoate"
+      },
+      {
+        "position": 2,
+        "published_name": "Polyglyceryl-10 Dioleate"
+      },
+      {
+        "position": 3,
+        "published_name": "Isononyl Isononanoate"
+      },
+      {
+        "position": 4,
+        "published_name": "Polyglyceryl-10 Oleate"
+      },
+      {
+        "position": 5,
+        "published_name": "Pentaerythrityl Tetraethylhexanoate"
+      },
+      {
+        "position": 6,
+        "published_name": "Caprylic/Capric Triglyceride"
+      },
+      {
+        "position": 7,
+        "published_name": "Oryza Sativa (Rice) Bran Oil"
+      },
+      {
+        "position": 8,
+        "published_name": "Polyglyceryl-2 Oleate"
+      },
+      {
+        "position": 9,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 10,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 11,
+        "published_name": "Oenothera Biennis (Evening Primrose) Oil"
+      },
+      {
+        "position": 12,
+        "published_name": "Simmondsia Chinensis (Jojoba) Seed Oil"
+      },
+      {
+        "position": 13,
+        "published_name": "Caprylyl Glycol"
+      },
+      {
+        "position": 14,
+        "published_name": "Chlorphenesin"
+      },
+      {
+        "position": 15,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 16,
+        "published_name": "Tocopherol"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "OBF-00785364010277",
+    "official_name": "Seaweed Cleansing Soap",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/seaweed-cleansing-soap",
+    "source_document_sha256": "3b6d8f49cd2ff8c0cb653d1cbd712c3b981c900543b40a74cd61a81849b2836e",
+    "source_heading": [
+      "",
+      "Seaweed Cleansing Soap"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:48.478513+00:00",
+    "raw_text": "aqua (water, eau), ascophyllum nodosum powder, benzyl benzoate, benzyl salicylate, caprylic/capric triglyceride, cetyl alcohol, ci 19140 (yellow 5), ci 42090 (blue 1), diazolidinyl urea, fucus vesiculosus (bladderwrack) extract, glycerin, glyceryl acrylate/acrylic acid copolymer, glyceryl isostearate, hexyl cinnamaldehyde, limonene, linalool, methylparaben, parfum (fragrance), peg-8 stearate, ppg-2 hydroxyethyl cocamide, propylene glycol, propylparaben, sodium chloride, sodium laureth sulfate, stearic acid, triethanolamine",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "aqua (water, eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "ascophyllum nodosum powder"
+      },
+      {
+        "position": 3,
+        "published_name": "benzyl benzoate"
+      },
+      {
+        "position": 4,
+        "published_name": "benzyl salicylate"
+      },
+      {
+        "position": 5,
+        "published_name": "caprylic/capric triglyceride"
+      },
+      {
+        "position": 6,
+        "published_name": "cetyl alcohol"
+      },
+      {
+        "position": 7,
+        "published_name": "ci 19140 (yellow 5)"
+      },
+      {
+        "position": 8,
+        "published_name": "ci 42090 (blue 1)"
+      },
+      {
+        "position": 9,
+        "published_name": "diazolidinyl urea"
+      },
+      {
+        "position": 10,
+        "published_name": "fucus vesiculosus (bladderwrack) extract"
+      },
+      {
+        "position": 11,
+        "published_name": "glycerin"
+      },
+      {
+        "position": 12,
+        "published_name": "glyceryl acrylate/acrylic acid copolymer"
+      },
+      {
+        "position": 13,
+        "published_name": "glyceryl isostearate"
+      },
+      {
+        "position": 14,
+        "published_name": "hexyl cinnamaldehyde"
+      },
+      {
+        "position": 15,
+        "published_name": "limonene"
+      },
+      {
+        "position": 16,
+        "published_name": "linalool"
+      },
+      {
+        "position": 17,
+        "published_name": "methylparaben"
+      },
+      {
+        "position": 18,
+        "published_name": "parfum (fragrance)"
+      },
+      {
+        "position": 19,
+        "published_name": "peg-8 stearate"
+      },
+      {
+        "position": 20,
+        "published_name": "ppg-2 hydroxyethyl cocamide"
+      },
+      {
+        "position": 21,
+        "published_name": "propylene glycol"
+      },
+      {
+        "position": 22,
+        "published_name": "propylparaben"
+      },
+      {
+        "position": 23,
+        "published_name": "sodium chloride"
+      },
+      {
+        "position": 24,
+        "published_name": "sodium laureth sulfate"
+      },
+      {
+        "position": 25,
+        "published_name": "stearic acid"
+      },
+      {
+        "position": 26,
+        "published_name": "triethanolamine"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "OBF-00785364010321",
+    "official_name": "Enzyme Cleansing Gel",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/enzyme-cleansing-gel",
+    "source_document_sha256": "811e9ed16f9192c0231fc856f687b0d07de703c5c73948b6d27ac3ea7a139677",
+    "source_heading": [
+      "",
+      "Enzyme Cleansing Gel"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:52.886242+00:00",
+    "raw_text": "Water (Aqua/Eau), Glycerin, Propylene Glycol, PEG-8 Stearate, PPG-2 Hydroxyethyl Cocamide, Carica Papaya (Papaya) Fruit Extract, Carbomer, Fragrance (Parfum), Triethanolamine, Citrus Grandis Fruit Extract, Titanium Dioxide (CI 77891), Methylparaben, Mica (CI 77019), Diazolidinyl Urea, Propylparaben, Yellow 5 (CI 19140), Sodium Chloride, Blue 1 (CI 42090), Red 40 (CI 16035), Linalool, Hexyl Cinnamal, Limonene, Benzyl Alcohol, Citronellol, Geraniol.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "Propylene Glycol"
+      },
+      {
+        "position": 4,
+        "published_name": "PEG-8 Stearate"
+      },
+      {
+        "position": 5,
+        "published_name": "PPG-2 Hydroxyethyl Cocamide"
+      },
+      {
+        "position": 6,
+        "published_name": "Carica Papaya (Papaya) Fruit Extract"
+      },
+      {
+        "position": 7,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 8,
+        "published_name": "Fragrance (Parfum)"
+      },
+      {
+        "position": 9,
+        "published_name": "Triethanolamine"
+      },
+      {
+        "position": 10,
+        "published_name": "Citrus Grandis Fruit Extract"
+      },
+      {
+        "position": 11,
+        "published_name": "Titanium Dioxide (CI 77891)"
+      },
+      {
+        "position": 12,
+        "published_name": "Methylparaben"
+      },
+      {
+        "position": 13,
+        "published_name": "Mica (CI 77019)"
+      },
+      {
+        "position": 14,
+        "published_name": "Diazolidinyl Urea"
+      },
+      {
+        "position": 15,
+        "published_name": "Propylparaben"
+      },
+      {
+        "position": 16,
+        "published_name": "Yellow 5 (CI 19140)"
+      },
+      {
+        "position": 17,
+        "published_name": "Sodium Chloride"
+      },
+      {
+        "position": 18,
+        "published_name": "Blue 1 (CI 42090)"
+      },
+      {
+        "position": 19,
+        "published_name": "Red 40 (CI 16035)"
+      },
+      {
+        "position": 20,
+        "published_name": "Linalool"
+      },
+      {
+        "position": 21,
+        "published_name": "Hexyl Cinnamal"
+      },
+      {
+        "position": 22,
+        "published_name": "Limonene"
+      },
+      {
+        "position": 23,
+        "published_name": "Benzyl Alcohol"
+      },
+      {
+        "position": 24,
+        "published_name": "Citronellol"
+      },
+      {
+        "position": 25,
+        "published_name": "Geraniol"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "OBF-00885238268473",
+    "official_name": "Drying Lotion",
+    "brand": "Mario Badescu",
+    "source_url": "https://www.mariobadescu.com/products/drying-lotion",
+    "source_document_sha256": "7d74dfdae45e67423bdc92e68e510fcaa548d94d5b3a8d854bc5cb6472e46da9",
+    "source_heading": [
+      "",
+      "Drying Lotion"
+    ],
+    "source_locator": "modal-dialog#IngredientsPopupModal",
+    "source_as_of": "2026-12-10T11:25:56.818304+00:00",
+    "raw_text": "Isopropyl Alcohol, Water (Aqua/Eau), Calamine, Camphor, Sulfur, Talc, Zinc Oxide (CI 77947), Titanium Dioxide (CI 77891), Glycerin, Salicylic Acid.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Isopropyl Alcohol"
+      },
+      {
+        "position": 2,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 3,
+        "published_name": "Calamine"
+      },
+      {
+        "position": 4,
+        "published_name": "Camphor"
+      },
+      {
+        "position": 5,
+        "published_name": "Sulfur"
+      },
+      {
+        "position": 6,
+        "published_name": "Talc"
+      },
+      {
+        "position": 7,
+        "published_name": "Zinc Oxide (CI 77947)"
+      },
+      {
+        "position": 8,
+        "published_name": "Titanium Dioxide (CI 77891)"
+      },
+      {
+        "position": 9,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 10,
+        "published_name": "Salicylic Acid"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0074",
+    "official_name": "Caffeine Eye Cream",
+    "brand": "The INKEY List",
+    "source_url": "https://www.theinkeylist.com/products/caffeine-eye-cream",
+    "source_document_sha256": "5984b6e4b906d672fac213624ada387a7a06769f14547ccc717b86d776b21bc0",
+    "source_heading": [
+      "Caffeine Eye Cream | The INKEY List"
+    ],
+    "source_locator": "Ingredients accordion; unique full Water(Aqua...) paragraph (repeated copies identical)",
+    "source_as_of": "2026-12-10T11:26:21.298489+00:00",
+    "raw_text": "Water (Aqua / Eau), Glycerin, Dicaprylyl Carbonate, Propanediol, Polyglyceryl-6 Distearate, Cetyl Alcohol, Glyceryl Behenate, Phenoxyethanol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Jojoba Esters, Albizia Julibrissin Bark Extract, Squalane, Caffeine, Polyglyceryl-3 Beeswax, Phospholipids, Ethylhexylglycerin, Xanthan Gum, Glycine Soja (Soybean) Oil, Polysorbate 60, Sodium Phytate, Glycolipids, Sorbitan Isostearate, Butylene Glycol, Citric Acid, Glycine Soja (Soybean) Sterols, Leuconostoc/Radish Root Ferment Filtrate, Hyaluronic Acid, Sodium Benzoate, Tocopherol, Carbomer, Darutoside, Sodium Lactate, Polysorbate 20, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua / Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 3,
+        "published_name": "Dicaprylyl Carbonate"
+      },
+      {
+        "position": 4,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 5,
+        "published_name": "Polyglyceryl-6 Distearate"
+      },
+      {
+        "position": 6,
+        "published_name": "Cetyl Alcohol"
+      },
+      {
+        "position": 7,
+        "published_name": "Glyceryl Behenate"
+      },
+      {
+        "position": 8,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 9,
+        "published_name": "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer"
+      },
+      {
+        "position": 10,
+        "published_name": "Jojoba Esters"
+      },
+      {
+        "position": 11,
+        "published_name": "Albizia Julibrissin Bark Extract"
+      },
+      {
+        "position": 12,
+        "published_name": "Squalane"
+      },
+      {
+        "position": 13,
+        "published_name": "Caffeine"
+      },
+      {
+        "position": 14,
+        "published_name": "Polyglyceryl-3 Beeswax"
+      },
+      {
+        "position": 15,
+        "published_name": "Phospholipids"
+      },
+      {
+        "position": 16,
+        "published_name": "Ethylhexylglycerin"
+      },
+      {
+        "position": 17,
+        "published_name": "Xanthan Gum"
+      },
+      {
+        "position": 18,
+        "published_name": "Glycine Soja (Soybean) Oil"
+      },
+      {
+        "position": 19,
+        "published_name": "Polysorbate 60"
+      },
+      {
+        "position": 20,
+        "published_name": "Sodium Phytate"
+      },
+      {
+        "position": 21,
+        "published_name": "Glycolipids"
+      },
+      {
+        "position": 22,
+        "published_name": "Sorbitan Isostearate"
+      },
+      {
+        "position": 23,
+        "published_name": "Butylene Glycol"
+      },
+      {
+        "position": 24,
+        "published_name": "Citric Acid"
+      },
+      {
+        "position": 25,
+        "published_name": "Glycine Soja (Soybean) Sterols"
+      },
+      {
+        "position": 26,
+        "published_name": "Leuconostoc/Radish Root Ferment Filtrate"
+      },
+      {
+        "position": 27,
+        "published_name": "Hyaluronic Acid"
+      },
+      {
+        "position": 28,
+        "published_name": "Sodium Benzoate"
+      },
+      {
+        "position": 29,
+        "published_name": "Tocopherol"
+      },
+      {
+        "position": 30,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 31,
+        "published_name": "Darutoside"
+      },
+      {
+        "position": 32,
+        "published_name": "Sodium Lactate"
+      },
+      {
+        "position": 33,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 34,
+        "published_name": "Palmitoyl Tetrapeptide-7"
+      },
+      {
+        "position": 35,
+        "published_name": "Palmitoyl Tripeptide-1"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  },
+  {
+    "external_ref": "IQB-0101",
+    "official_name": "Hyaluronic Acid Serum",
+    "brand": "The INKEY List",
+    "source_url": "https://www.theinkeylist.com/products/hyaluronic-acid-serum",
+    "source_document_sha256": "829071bdc11769b51b468ea989858371bdbc3ce495d8d850159232c932fec58d",
+    "source_heading": [
+      "Hyaluronic Acid Serum - 30ml | The INKEY List"
+    ],
+    "source_locator": "Ingredients accordion; unique full Water(Aqua...) paragraph (repeated copies identical)",
+    "source_as_of": "2026-12-10T11:26:25.060039+00:00",
+    "raw_text": "Water (Aqua/Eau), Propanediol, Sodium Hyaluronate, Glycerin, Butylene Glycol, Phenoxyethanol, Ammonium Acryloyldimethyltaurate/Vp Copolymer, Leuconostoc/Radish Root Ferment Filtrate, Hyaluronic Acid, Carbomer, Sodium Lactate, Polysorbate 20, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1.",
+    "ingredients": [
+      {
+        "position": 1,
+        "published_name": "Water (Aqua/Eau)"
+      },
+      {
+        "position": 2,
+        "published_name": "Propanediol"
+      },
+      {
+        "position": 3,
+        "published_name": "Sodium Hyaluronate"
+      },
+      {
+        "position": 4,
+        "published_name": "Glycerin"
+      },
+      {
+        "position": 5,
+        "published_name": "Butylene Glycol"
+      },
+      {
+        "position": 6,
+        "published_name": "Phenoxyethanol"
+      },
+      {
+        "position": 7,
+        "published_name": "Ammonium Acryloyldimethyltaurate/Vp Copolymer"
+      },
+      {
+        "position": 8,
+        "published_name": "Leuconostoc/Radish Root Ferment Filtrate"
+      },
+      {
+        "position": 9,
+        "published_name": "Hyaluronic Acid"
+      },
+      {
+        "position": 10,
+        "published_name": "Carbomer"
+      },
+      {
+        "position": 11,
+        "published_name": "Sodium Lactate"
+      },
+      {
+        "position": 12,
+        "published_name": "Polysorbate 20"
+      },
+      {
+        "position": 13,
+        "published_name": "Palmitoyl Tetrapeptide-7"
+      },
+      {
+        "position": 14,
+        "published_name": "Palmitoyl Tripeptide-1"
+      }
+    ],
+    "scope": "manufacturer_published_list_as_observed",
+    "source_market": "US website; physical-pack market unconfirmed",
+    "formula_effective_from": null,
+    "gtin_link_verified": false,
+    "physical_pack_formula_verified": false,
+    "review_status": "source_list_captured_pending_variant_and_formula_review",
+    "scientific_approval": false,
+    "production_write": false
+  }
+]
