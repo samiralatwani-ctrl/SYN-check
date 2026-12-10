@@ -203,3 +203,43 @@ def test_identity_barcode_scope_is_independent_and_evidence_bound(conn, case, ex
     assert v['variant_status'] == ('retired' if case == 'retired_variant' else 'candidate_unverified')
     # Scope metadata must not promote the existing conservative pack status.
     assert v['verification_status'] != 'verified'
+
+
+def test_readiness_is_variant_scoped_and_incomplete_by_default(conn):
+    (r,), = anon(conn, "select product_reference('TEST_1')")
+    ready = r['variants'][0]['readiness']
+    assert ready['identifier_verified'] is True
+    assert ready['reference_approved'] is False
+    assert ready['ingredients_verified'] is False
+    assert ready['package_views_verified'] == 0
+    assert ready['regulatory_review_complete'] is False
+    assert ready['reviewed_on'] is None
+
+
+def test_readiness_helper_is_not_publicly_executable(conn):
+    for role in ['anon', 'authenticated']:
+        assert conn.execute("select has_function_privilege(%s,'public.reference_readiness_for(uuid)','execute')", (role,)).fetchone()[0] is False
+
+
+def test_readiness_requires_reviewed_package_formula_images_and_jurisdictions(conn):
+    pid, vid, sid = conn.execute("select product_id,id,gtin_source_id from product_variants limit 1").fetchone()
+    conn.execute("update product_variants set market='US',size_value=30,size_unit='ml' where id=%s", (vid,))
+    for field in ['reference_package_approved','reference_scientific_review','reference_regulatory_review_EU','reference_regulatory_review_US']:
+        eid = conn.execute("insert into evidence(product_id,variant_id,authority_label,field,status,last_verified_at) values (%s,%s,'TEST',%s,'yes',current_date) returning id", (pid,vid,field)).fetchone()[0]
+        conn.execute('insert into evidence_sources values (%s,%s)', (eid,sid))
+    fid = conn.execute("insert into formula_versions(variant_id,source_id,source_date,valid_from,review_status) values (%s,%s,current_date,current_date,'approved') returning id", (vid,sid)).fetchone()[0]
+    iid = conn.execute("insert into ingredients(inci_name) values ('TEST_water') returning id").fetchone()[0]
+    conn.execute('insert into variant_ingredients(formula_version_id,ingredient_id,position) values (%s,%s,1)', (fid,iid))
+    for view in ['front','back']:
+        conn.execute("insert into reference_images(variant_id,storage_path,view,acquisition,source_id,review_status) values (%s,%s,%s,'manufacturer_material',%s,'approved')", (vid,'TEST/'+view,view,sid))
+    def ready():
+        (r,), = anon(conn, "select product_reference('TEST_1')")
+        return r['variants'][0]['readiness']
+    assert all(ready()[key] is True for key in ['reference_approved','ingredients_verified','variant_resolved','regulatory_review_complete','identifier_verified'])
+    assert ready()['package_views_verified'] == 2
+    conn.execute("update formula_versions set review_status='pending' where id=%s", (fid,))
+    assert ready()['ingredients_verified'] is False
+    conn.execute("update evidence set last_verified_at=current_date+1 where field='reference_regulatory_review_US'")
+    assert ready()['regulatory_review_complete'] is False
+    conn.execute("update reference_images set storage_path='TEST/same'")
+    assert ready()['package_views_verified'] == 1

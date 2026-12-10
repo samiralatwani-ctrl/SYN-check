@@ -9,7 +9,7 @@ export async function enrichCosmeticReference(lookup:LookupResult,fetchReference
   const d=detail.variants.length===1?detail.variants[0]:undefined;
   if(!d||d.variant_id!==v.variant_id||d.product_id!==v.product_id||d.external_ref!==v.external_ref||d.verification_status!=='verified'||d.regulatory_class!=='cosmetic'||(d.gtin&&d.gtin!==lookup.gtin))return lookup;
   // Retain the original barcode lookup's identity and alert set. Formula data are additive only.
-  return {...lookup,variants:[{...v,formula_versions:d.formula_versions}]};
+  return {...lookup,variants:[{...v,formula_versions:d.formula_versions,...(d.readiness?{readiness:d.readiness}:{})}]};
  }catch{return lookup;}
 }
 /** One unambiguous, dated reference formula; never claim the scanned pack has this formula. */

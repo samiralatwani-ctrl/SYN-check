@@ -1,5 +1,5 @@
 import type { Verdict } from '@syn/rules-engine';
-import type { ScanBuild } from '@syn/scan-signals';
+import type { ScanBuild, ReferenceDecision } from '@syn/scan-signals';
 
 /**
  * The ready-made report (CLAUDE.md §7 screen 5). It contains the photos and the batch, and is sent only to
@@ -12,6 +12,7 @@ export interface ReportInput {
   gtin14: string | null;
   used: ScanBuild['used'];             // batch / dates as read and confirmed
   verdict: Verdict;
+  referenceDecision?: ReferenceDecision;
   reasonTexts: string[];               // already-translated reason lines, mismatches first
   purchaseChannel?: string | null;     // channel type only (e.g. social media), never a shop or account name
   country?: string | null;             // where it was bought, e.g. "Iraq"
@@ -43,8 +44,10 @@ export function buildReportMessage(r: ReportInput, verdictTitle: string): Report
   const t = L[r.lang];
   const v = (x?: string | null) => x || t.notRead;
   const name = [r.brand, r.productName].filter(Boolean).join(' ') || t.notRead;
+  const decisionVersion=r.referenceDecision?.policyVersion;
+  const neutral=r.referenceDecision&&r.referenceDecision.color!=='red';
   const lines = [
-    t.intro, '',
+    neutral ? ({ar:'أرجو مراجعة بيانات المنتج والمرجع والملاحظات المرفقة.',en:'Please review the product reference information and attached notes.',tr:'Lütfen ürün referansını ve ekli notları inceleyin.'}[r.lang]) : t.intro, '',
     `${t.product}: ${name}`,
     `${t.gtin}: ${v(r.gtin14)}`,
     `${t.batch}: ${v(r.used.batch)}`,
@@ -53,13 +56,13 @@ export function buildReportMessage(r: ReportInput, verdictTitle: string): Report
     r.country ? `${t.country}: ${r.country}` : null,
     r.purchaseChannel ? `${t.channel}: ${r.purchaseChannel}` : null,
     `${t.date}: ${r.createdAt.slice(0, 10)}`, '',
-    `${t.result}: ${verdictTitle} (${r.appName}, ${r.verdict.methodVersion}/${r.verdict.methodSha256.slice(0, 8)})`,
+    `${t.result}: ${verdictTitle} (${r.appName}, ${decisionVersion??r.verdict.methodVersion}/${r.verdict.methodSha256.slice(0, 8)})`,
     `${t.reasons}:`, ...r.reasonTexts.map((x) => `- ${x}`), '',
     r.photoUris.length ? `${t.photos}: ${r.photoUris.length}` : null,
     t.note,
   ].filter((x): x is string => x !== null);
   return {
-    subject: `${t.subj}: ${name}${r.used.batch ? ` — ${t.batch} ${r.used.batch}` : ''}`,
+    subject: `${neutral?({ar:'طلب مراجعة بيانات منتج',en:'Product information review',tr:'Ürün bilgisi incelemesi'}[r.lang]):t.subj}: ${name}${r.used.batch ? ` — ${t.batch} ${r.used.batch}` : ''}`,
     body: lines.join('\n'),
     attachments: r.photoUris,
   };
